@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/ink_drip",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:ink_drip"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

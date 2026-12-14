@@ -1,0 +1,104 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/cliff_lichen",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:cliff_lichen",
+          "condition": {
+            "type": "minecraft:match_tool",
+            "predicate": {
+              "items": "minecraft:shears"
+            }
+          },
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "down": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "up": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "north": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "south": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "west": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 1.0,
+              "add": true,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "finisterrae:cliff_lichen",
+                "state": {
+                  "east": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": -1.0,
+              "add": true
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

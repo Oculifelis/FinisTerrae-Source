@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/knot_eel",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:chorus_tangle",
+    "minecraft:end_highlands"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "max_health": 24.0,
+  "armor": 2.0,
+  "flying_speed": 0.4,
+  "follow_range": 24.0,
+  "keep_distance": 7.0,
+  "hover_height": 2.5,
+  "bolt_range": 16.0,
+  "bolt_windup_ticks": 20,
+  "bolt_cooldown_ticks": 50,
+  "bolt_damage": 3.0,
+  "levitation_ticks": 60
+}

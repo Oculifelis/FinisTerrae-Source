@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "shore_critters"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_bone_moth",
+  "spawners": [
+    {
+      "type": "finisterrae:bone_moth",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      }
+    }
+  ]
+}

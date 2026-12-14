@@ -1,0 +1,18 @@
+{
+  "type": "finisterrae:biome_cover",
+  "biome": "finisterrae:ossarium",
+  "top": {
+    "id": "finisterrae:marrow_nylium"
+  },
+  "under": {
+    "id": "minecraft:end_stone"
+  },
+  "depth": 1,
+  "replace": [
+    "minecraft:end_stone"
+  ],
+  "coverage": 0.38,
+  "scale": 28,
+  "max_y": 84,
+  "salt": 23
+}

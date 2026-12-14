@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:pearlgrass_block",
+    "minecraft:end_stone",
+    "finisterrae:void_sand"
+  ]
+}

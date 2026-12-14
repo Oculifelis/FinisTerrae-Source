@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:opal_koi",
+  "result": {
+    "id": "finisterrae:cooked_opal_koi"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

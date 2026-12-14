@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "finisterrae:lighthouse_lens"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.first_light"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.first_light.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:lighthouse_lens"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/root",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

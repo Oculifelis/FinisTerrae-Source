@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:raft_perch",
+  "result": {
+    "id": "finisterrae:cooked_raft_perch"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

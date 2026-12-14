@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  P",
+    " PS",
+    "P E"
+  ],
+  "key": {
+    "P": "minecraft:popped_chorus_fruit",
+    "S": "minecraft:string",
+    "E": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "finisterrae:void_rod",
+    "count": 1
+  }
+}

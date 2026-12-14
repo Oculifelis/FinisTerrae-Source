@@ -1,0 +1,15 @@
+{
+  "name": "unlock.finisterrae.rifts",
+  "description": "unlock.finisterrae.rifts.desc",
+  "icon": "finisterrae:rift_shard",
+  "grant": [
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/drift_isles"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:rift_shard"
+    }
+  ]
+}

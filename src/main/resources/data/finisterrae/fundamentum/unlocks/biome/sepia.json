@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.sepia",
+  "description": "unlock.finisterrae.biome.sepia.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/sepia"
+    }
+  ]
+}

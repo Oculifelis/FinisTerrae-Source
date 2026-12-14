@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/sepia_shale",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:sepia_shale"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

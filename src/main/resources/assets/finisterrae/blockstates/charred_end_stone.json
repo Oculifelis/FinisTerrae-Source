@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/charred_end_stone"
+      },
+      {
+        "model": "finisterrae:block/charred_end_stone",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/charred_end_stone",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/charred_end_stone",
+        "y": 270
+      }
+    ]
+  }
+}

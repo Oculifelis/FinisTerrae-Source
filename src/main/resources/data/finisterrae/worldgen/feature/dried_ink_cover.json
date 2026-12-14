@@ -1,0 +1,16 @@
+{
+  "type": "finisterrae:biome_cover",
+  "biome": "finisterrae:sepia",
+  "top": {
+    "id": "finisterrae:dried_ink_stone"
+  },
+  "under": {
+    "id": "finisterrae:dried_ink_stone"
+  },
+  "depth": 2,
+  "replace": [
+    "minecraft:end_stone"
+  ],
+  "coverage": 0.55,
+  "scale": 24
+}

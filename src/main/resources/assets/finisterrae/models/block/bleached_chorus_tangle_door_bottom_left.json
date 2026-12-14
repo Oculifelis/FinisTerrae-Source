@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "finisterrae:block/bleached_chorus_tangle_door_bottom",
+    "top": "finisterrae:block/bleached_chorus_tangle_door_top"
+  }
+}

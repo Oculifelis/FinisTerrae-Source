@@ -1,0 +1,15 @@
+{
+  "style": "pearlgrass",
+  "seed": 733,
+  "colors": {
+    "deep": "#0a0414",
+    "mid": "#2a1240",
+    "glow": "#f0d8ff",
+    "accent": "#b46ee6",
+    "accent2": "#e6a0d2"
+  },
+  "fog": "#1c0c2c",
+  "biomes": [
+    "finisterrae:chorus_tangle"
+  ]
+}

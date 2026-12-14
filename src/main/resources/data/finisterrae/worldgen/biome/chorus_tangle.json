@@ -1,0 +1,93 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "creature": [
+            {
+              "type": "finisterrae:void_louse",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 2
+              },
+              "weight": 10
+            }
+          ],
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:reverse_portal"
+        },
+        "probability": 0.005
+      },
+      {
+        "particle": {
+          "type": "minecraft:dust",
+          "color": 14133503,
+          "scale": 0.5
+        },
+        "probability": 0.004
+      },
+      {
+        "particle": {
+          "type": "minecraft:portal"
+        },
+        "probability": 0.002
+      }
+    ],
+    "minecraft:visual/fog_color": "#2a1a32"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_giant_tangle_tree",
+      "finisterrae:shore_tangle_tree",
+      "finisterrae:shore_fallen_trunk",
+      "finisterrae:shore_knot_bush",
+      "finisterrae:shore_tangle_arch",
+      "finisterrae:shore_chorus_spire",
+      "finisterrae:landmark_understory",
+      "finisterrae:landmark_chorus_coil"
+    ],
+    [],
+    [
+      "finisterrae:chorus_end_moss"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_knotted_chorus_a",
+      "finisterrae:patch_knotted_chorus_b",
+      "finisterrae:patch_knotted_chorus_c",
+      "finisterrae:void_kelp",
+      "finisterrae:shore_tangle_creepers",
+      "finisterrae:patch_tangle_sprouts",
+      "finisterrae:patch_curl_fern",
+      "finisterrae:patch_hook_sprouts"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

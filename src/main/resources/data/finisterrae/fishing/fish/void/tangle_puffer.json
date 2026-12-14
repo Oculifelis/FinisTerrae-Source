@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:tangle_puffer_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_highlands"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:tangle_puffer",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.tangle_puffer",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 25.0,
+  "size": {
+    "record_high_cm": 35,
+    "typical_high_cm": 26,
+    "typical_low_cm": 15
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

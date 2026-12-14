@@ -1,0 +1,321 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "finisterrae:block/fallow_root",
+    "bark": "finisterrae:block/fallow_root",
+    "light": "finisterrae:block/fallow_root_light",
+    "hair": "finisterrae:block/fallow_rootlets_tip"
+  },
+  "elements": [
+    {
+      "from": [
+        8.662,
+        15.314,
+        0.15
+      ],
+      "to": [
+        19.662,
+        16.038,
+        4.85
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            2.5,
+            15.276,
+            13.5,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "north": {
+          "uv": [
+            2.5,
+            15.276,
+            13.5,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "east": {
+          "uv": [
+            6,
+            15.276,
+            10.7,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "west": {
+          "uv": [
+            6,
+            15.276,
+            10.7,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            6,
+            13.5,
+            10.7
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            2.5,
+            6,
+            13.5,
+            10.7
+          ],
+          "texture": "#bark"
+        }
+      },
+      "rotation": {
+        "origin": [
+          14.162,
+          15.676,
+          0
+        ],
+        "axis": "z",
+        "angle": 26.565
+      }
+    },
+    {
+      "from": [
+        8.412,
+        15.989,
+        0.3
+      ],
+      "to": [
+        19.412,
+        16.713,
+        4.7
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            2.5,
+            0.0,
+            13.5,
+            0.724
+          ],
+          "texture": "#bark"
+        },
+        "north": {
+          "uv": [
+            2.5,
+            0.0,
+            13.5,
+            0.724
+          ],
+          "texture": "#bark"
+        },
+        "east": {
+          "uv": [
+            6,
+            0.0,
+            10.4,
+            0.724
+          ],
+          "texture": "#bark"
+        },
+        "west": {
+          "uv": [
+            6,
+            0.0,
+            10.4,
+            0.724
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            6,
+            13.5,
+            10.4
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            2.5,
+            6,
+            13.5,
+            10.4
+          ],
+          "texture": "#bark"
+        }
+      },
+      "rotation": {
+        "origin": [
+          13.912,
+          16.351,
+          0
+        ],
+        "axis": "z",
+        "angle": 14.036
+      }
+    },
+    {
+      "from": [
+        9.637,
+        15.418,
+        0.15
+      ],
+      "to": [
+        18.637,
+        16.032,
+        5.85
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            3.5,
+            15.386,
+            12.5,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            15.386,
+            12.5,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "east": {
+          "uv": [
+            6,
+            15.386,
+            11.7,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "west": {
+          "uv": [
+            6,
+            15.386,
+            11.7,
+            16.0
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            6,
+            12.5,
+            11.7
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            3.5,
+            6,
+            12.5,
+            11.7
+          ],
+          "texture": "#bark"
+        }
+      },
+      "rotation": {
+        "origin": [
+          14.137,
+          15.725,
+          0
+        ],
+        "axis": "z",
+        "angle": 26.565
+      }
+    },
+    {
+      "from": [
+        9.426,
+        15.991,
+        0.3
+      ],
+      "to": [
+        18.426,
+        16.605,
+        5.7
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            3.5,
+            0.0,
+            12.5,
+            0.614
+          ],
+          "texture": "#bark"
+        },
+        "north": {
+          "uv": [
+            3.5,
+            0.0,
+            12.5,
+            0.614
+          ],
+          "texture": "#bark"
+        },
+        "east": {
+          "uv": [
+            6,
+            0.0,
+            11.4,
+            0.614
+          ],
+          "texture": "#bark"
+        },
+        "west": {
+          "uv": [
+            6,
+            0.0,
+            11.4,
+            0.614
+          ],
+          "texture": "#bark"
+        },
+        "up": {
+          "uv": [
+            3.5,
+            6,
+            12.5,
+            11.4
+          ],
+          "texture": "#bark"
+        },
+        "down": {
+          "uv": [
+            3.5,
+            6,
+            12.5,
+            11.4
+          ],
+          "texture": "#bark"
+        }
+      },
+      "rotation": {
+        "origin": [
+          13.926,
+          16.298,
+          0
+        ],
+        "axis": "z",
+        "angle": 14.036
+      }
+    }
+  ]
+}

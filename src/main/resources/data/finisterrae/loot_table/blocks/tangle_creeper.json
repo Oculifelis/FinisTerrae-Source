@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/tangle_creeper",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:tangle_creeper"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

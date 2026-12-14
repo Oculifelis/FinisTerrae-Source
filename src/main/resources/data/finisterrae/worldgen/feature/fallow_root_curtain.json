@@ -1,0 +1,44 @@
+{
+  "type": "finisterrae:fallow_root_curtain",
+  "wood": {
+    "id": "finisterrae:fallow_wood",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "chance": 0.14,
+  "crawl": 5,
+  "hang_min": 10,
+  "hang_max": 18,
+  "pair_chance": 0.5,
+  "root": {
+    "id": "finisterrae:fallow_root",
+    "properties": {
+      "facing": "north",
+      "up": "false",
+      "down": "false",
+      "left": "false",
+      "right": "false"
+    }
+  },
+  "rootlet": {
+    "id": "finisterrae:fallow_rootlet",
+    "properties": {
+      "facing": "north",
+      "up": "false",
+      "down": "false",
+      "left": "false",
+      "right": "false"
+    }
+  },
+  "branch": 0.25,
+  "wander": 0.4,
+  "tail": 3,
+  "thick": 0.6,
+  "looks": [
+    {
+      "style": "taproots",
+      "chance": 0.1
+    }
+  ]
+}

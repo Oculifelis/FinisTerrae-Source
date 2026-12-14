@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "void_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:small_end_islands",
+    "finisterrae:rimward_shallows",
+    "finisterrae:drift_isles"
+  ],
+  "spawners": [
+    {
+      "type": "finisterrae:rimhook",
+      "weight": 6,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    }
+  ]
+}

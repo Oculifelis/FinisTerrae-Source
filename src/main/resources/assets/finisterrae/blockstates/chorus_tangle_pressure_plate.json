@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "finisterrae:block/chorus_tangle_pressure_plate"
+    },
+    "powered=true": {
+      "model": "finisterrae:block/chorus_tangle_pressure_plate_down"
+    }
+  }
+}

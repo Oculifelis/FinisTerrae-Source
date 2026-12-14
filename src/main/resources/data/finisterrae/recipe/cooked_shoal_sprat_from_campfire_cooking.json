@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "finisterrae:shoal_sprat",
+  "result": {
+    "id": "finisterrae:cooked_shoal_sprat"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,11 @@
+{
+  "reach": 5.0,
+  "sense_extra": 4.0,
+  "hold_ticks": 100,
+  "pull": 0.5,
+  "bite_ticks": 20,
+  "bite_damage": 2.0,
+  "cooldown_ticks": 60,
+  "shut_ticks": 40,
+  "closed_damage_taken": 0.5
+}

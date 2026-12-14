@@ -1,0 +1,41 @@
+{
+  "type": "finisterrae:strata",
+  "biomes": [
+    "finisterrae:ember_craters"
+  ],
+  "replace": [
+    "minecraft:end_stone"
+  ],
+  "body": {
+    "id": "finisterrae:scorched_end_stone"
+  },
+  "edge": {
+    "id": "finisterrae:scorched_end_stone"
+  },
+  "bands": [
+    {
+      "id": "minecraft:end_stone"
+    },
+    {
+      "id": "minecraft:end_stone"
+    },
+    {
+      "id": "finisterrae:scorched_end_stone"
+    },
+    {
+      "id": "minecraft:end_stone"
+    }
+  ],
+  "band_thickness": 2.5,
+  "dip": 0.32,
+  "wobble": 2.2,
+  "face_depth": 1,
+  "ash": {
+    "id": "finisterrae:ash_layer",
+    "properties": {
+      "layers": "1"
+    }
+  },
+  "ash_cover": 0.08,
+  "min_y": 0
+}

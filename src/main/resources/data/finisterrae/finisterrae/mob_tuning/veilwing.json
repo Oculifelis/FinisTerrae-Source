@@ -1,0 +1,17 @@
+{
+  "max_health": 20.0,
+  "armor": 0.0,
+  "flying_speed": 0.5,
+  "bite_damage": 4.0,
+  "follow_range": 32.0,
+  "cruise_height": 14.0,
+  "cruise_height_spread": 8.0,
+  "circle_radius": 12.0,
+  "wander_range": 32.0,
+  "wander_every_ticks": 900,
+  "swoop_speed": 1.6,
+  "bite_cooldown_ticks": 40,
+  "climb_ticks": 30,
+  "climb_height": 7.0,
+  "give_up_ticks": 400
+}

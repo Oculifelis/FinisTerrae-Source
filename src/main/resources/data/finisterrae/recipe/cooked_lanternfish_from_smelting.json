@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:lanternfish",
+  "result": {
+    "id": "finisterrae:cooked_lanternfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

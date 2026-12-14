@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/underglow_rock",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:underglow_rock"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

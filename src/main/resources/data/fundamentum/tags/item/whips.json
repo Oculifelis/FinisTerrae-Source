@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:spine_whip",
+      "required": false
+    }
+  ]
+}

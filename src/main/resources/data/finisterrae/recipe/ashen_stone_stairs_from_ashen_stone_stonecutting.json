@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "finisterrae:ashen_stone",
+  "result": {
+    "id": "finisterrae:ashen_stone_stairs"
+  }
+}

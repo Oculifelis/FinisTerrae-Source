@@ -1,0 +1,28 @@
+{
+  "type": "finisterrae:landmark",
+  "kind": "brine_terraces",
+  "size": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 12,
+    "max_inclusive": 19
+  },
+  "blocks": {
+    "body": {
+      "id": "finisterrae:brine_crust"
+    },
+    "fill": {
+      "id": "finisterrae:void_brine"
+    }
+  },
+  "plants": [
+    {
+      "id": "finisterrae:salt_anemone"
+    },
+    {
+      "id": "finisterrae:tide_wort"
+    }
+  ],
+  "hanging": [],
+  "plant_chance": 0.15,
+  "hang_chance": 0
+}

@@ -1,0 +1,53 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:white_ash"
+        },
+        "probability": 0.006
+      }
+    ]
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [
+      "finisterrae:ashen_strata"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:landmark_banded_mesa"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "finisterrae:patch_wisp_grass"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

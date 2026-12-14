@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:block_column",
+  "allowed_placement": {
+    "type": "minecraft:matching_block_tag",
+    "tag": "minecraft:air"
+  },
+  "direction": "down",
+  "prioritize_tip": true,
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 6
+            },
+            "weight": 6
+          },
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 6,
+              "max_inclusive": 16
+            },
+            "weight": 3
+          }
+        ]
+      },
+      "provider": {
+        "id": "finisterrae:void_kelp_plant"
+      }
+    },
+    {
+      "height": 1,
+      "provider": {
+        "type": "minecraft:randomized_int",
+        "source": {
+          "id": "finisterrae:void_kelp",
+          "properties": {
+            "age": "0"
+          }
+        },
+        "property": "age",
+        "values": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 18,
+          "max_inclusive": 23
+        }
+      }
+    }
+  ]
+}

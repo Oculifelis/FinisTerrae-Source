@@ -1,0 +1,28 @@
+{
+  "name": "Serpent Hunt",
+  "description": "Slay a void serpent.",
+  "givers": [
+    "finisterrae:void_merchant"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "finisterrae:void_serpent",
+      "count": 1
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "finisterrae:giant_pearl",
+        "count": 2
+      },
+      {
+        "id": "finisterrae:void_iron_block",
+        "count": 1
+      }
+    ],
+    "xp": 120
+  },
+  "group": "finisterrae"
+}

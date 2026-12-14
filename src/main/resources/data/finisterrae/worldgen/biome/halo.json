@@ -1,0 +1,49 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:landmark_hanging_forest",
+      "finisterrae:landmark_halo_garden"
+    ],
+    [],
+    [
+      "finisterrae:pearlgrass_turf"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_pearlgrass",
+      "finisterrae:antipodes_centerpiece",
+      "finisterrae:patch_halo_moss",
+      "finisterrae:patch_star_lily"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

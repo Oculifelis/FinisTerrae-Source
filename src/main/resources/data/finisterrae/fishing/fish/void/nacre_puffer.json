@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:nacre_puffer_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "finisterrae:nacre"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:nacre_puffer",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.nacre_puffer",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 25.0,
+  "size": {
+    "record_high_cm": 32,
+    "typical_high_cm": 24,
+    "typical_low_cm": 14
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

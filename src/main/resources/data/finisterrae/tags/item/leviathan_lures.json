@@ -1,0 +1,10 @@
+{
+  "values": [
+    {
+      "id": "finisterrae:spectral_lure",
+      "required": false
+    },
+    "finisterrae:marrow_oil"
+  ],
+  "replace": false
+}

@@ -1,0 +1,14 @@
+{
+  "buy": {
+    "id": "finisterrae:void_gold",
+    "count": 3
+  },
+  "sell": {
+    "id": "finisterrae:void_astrolabe",
+    "count": 1
+  },
+  "max_uses": 1,
+  "xp": 2,
+  "price_multiplier": 0.05,
+  "always": false
+}

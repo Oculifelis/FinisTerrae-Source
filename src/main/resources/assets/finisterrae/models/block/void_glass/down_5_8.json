@@ -1,0 +1,28 @@
+{
+  "render_type": "minecraft:translucent",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "finisterrae:block/void_glass",
+    "t": "finisterrae:block/void_glass/5_8"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#t",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

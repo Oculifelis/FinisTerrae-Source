@@ -1,0 +1,29 @@
+{
+  "type": "finisterrae:landmark",
+  "kind": "ember_vents",
+  "size": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 5,
+    "max_inclusive": 9
+  },
+  "blocks": {
+    "body": {
+      "id": "finisterrae:charred_end_stone"
+    },
+    "ember": {
+      "id": "finisterrae:ember_crust"
+    }
+  },
+  "plants": [
+    {
+      "id": "finisterrae:coal_moss"
+    },
+    {
+      "id": "finisterrae:smoke_bloom"
+    }
+  ],
+  "hanging": [],
+  "plant_chance": 0.12,
+  "hang_chance": 0,
+  "avoid_structures": "#finisterrae:ashen_landmarks"
+}

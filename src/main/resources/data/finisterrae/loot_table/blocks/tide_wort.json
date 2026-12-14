@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/tide_wort",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:tide_wort"
+        }
+      ],
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      }
+    }
+  ]
+}

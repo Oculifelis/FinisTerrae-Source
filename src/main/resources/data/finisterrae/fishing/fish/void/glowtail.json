@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:glowtail_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "finisterrae:sepia"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:glowtail",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.glowtail",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 29,
+    "typical_high_cm": 22,
+    "typical_low_cm": 13
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

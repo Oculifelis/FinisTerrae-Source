@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.spectral_bell",
+  "description": "unlock.finisterrae.gear.spectral_bell.desc",
+  "icon": "finisterrae:spectral_bell",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:spectral_bell"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:pale_wraith_captain",
+      "min": 1
+    }
+  ]
+}

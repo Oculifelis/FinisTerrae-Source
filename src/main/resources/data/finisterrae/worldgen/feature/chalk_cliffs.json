@@ -1,0 +1,13 @@
+{
+  "type": "finisterrae:chalk_cliffs",
+  "chalk": {
+    "id": "finisterrae:bone_chalk"
+  },
+  "flint": {
+    "id": "finisterrae:black_flint"
+  },
+  "replace": "finisterrae:chalk_replaceable",
+  "edge_distance": 10,
+  "depth": 48,
+  "seam_spacing": 7
+}

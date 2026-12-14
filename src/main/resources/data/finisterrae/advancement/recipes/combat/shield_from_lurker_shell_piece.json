@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lurker_shell_piece": {
+      "conditions": {
+        "items": [
+          {
+            "items": "finisterrae:lurker_shell_piece"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "finisterrae:shield_from_lurker_shell_piece"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lurker_shell_piece"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "finisterrae:shield_from_lurker_shell_piece"
+    ]
+  }
+}

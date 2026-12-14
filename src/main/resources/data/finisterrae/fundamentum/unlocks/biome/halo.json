@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.halo",
+  "description": "unlock.finisterrae.biome.halo.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/halo"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "finisterrae:halo_ring",
+  "shard": {
+    "id": "minecraft:pearlescent_froglight",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "tip": {
+    "id": "minecraft:end_rod",
+    "properties": {
+      "facing": "up"
+    }
+  },
+  "grass": {
+    "id": "finisterrae:pearlgrass_block"
+  },
+  "radius": 18,
+  "height": 9,
+  "shards": 24,
+  "shard_length": 5,
+  "meadow_radius": 21
+}

@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "void_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:small_end_islands",
+    "finisterrae:rimward_shallows",
+    "finisterrae:drift_isles",
+    "finisterrae:the_ebb",
+    "finisterrae:nacre",
+    "finisterrae:sepia"
+  ],
+  "spawners": [
+    {
+      "type": "finisterrae:rift_narwhal",
+      "weight": 3,
+      "count": 1
+    }
+  ]
+}

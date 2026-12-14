@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:sheen_wrasse_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "finisterrae:nacre"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:sheen_wrasse",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.sheen_wrasse",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 48,
+    "typical_high_cm": 36,
+    "typical_low_cm": 21
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

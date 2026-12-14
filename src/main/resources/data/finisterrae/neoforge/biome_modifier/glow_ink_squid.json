@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "shore_critters"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_glow_ink_squid",
+  "spawners": [
+    {
+      "type": "finisterrae:glow_ink_squid",
+      "weight": 10,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 4
+      }
+    }
+  ]
+}

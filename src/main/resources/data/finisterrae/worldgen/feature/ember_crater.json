@@ -1,0 +1,34 @@
+{
+  "type": "finisterrae:ember_crater",
+  "replace": [
+    "minecraft:end_stone",
+    "finisterrae:charred_end_stone",
+    "finisterrae:scorched_end_stone",
+    "finisterrae:ashen_stone"
+  ],
+  "radius": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 5,
+    "max_inclusive": 8
+  },
+  "depth": 0.42,
+  "floor": {
+    "id": "finisterrae:ember_ash"
+  },
+  "rim": {
+    "id": "finisterrae:charred_end_stone"
+  },
+  "scorch": {
+    "id": "finisterrae:scorched_end_stone"
+  },
+  "ash": {
+    "id": "finisterrae:ash_layer",
+    "properties": {
+      "layers": "1"
+    }
+  },
+  "ember_chance": 0.3,
+  "rim_height": 1.0,
+  "ray_reach": 4,
+  "avoid_structures": "#finisterrae:ashen_landmarks"
+}

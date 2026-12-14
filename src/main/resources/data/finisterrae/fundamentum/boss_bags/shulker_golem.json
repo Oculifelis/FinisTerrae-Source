@@ -1,0 +1,6 @@
+{
+  "entity": "finisterrae:shulker_golem",
+  "item": "finisterrae:shulker_golem_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/shulker_golem_bag",
+  "xp": true
+}

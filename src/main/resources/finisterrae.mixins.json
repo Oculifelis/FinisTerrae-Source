@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.finisterrae.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TheEndBiomeSourceMixin",
+    "NoiseBasedChunkGeneratorMixin"
+  ],
+  "client": [
+    "EntityHitboxDebugRendererMixin",
+    "LevelRendererAccessor",
+    "SkyRendererInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

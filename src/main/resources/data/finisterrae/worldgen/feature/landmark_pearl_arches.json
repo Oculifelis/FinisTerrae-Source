@@ -1,0 +1,34 @@
+{
+  "type": "finisterrae:landmark",
+  "kind": "pearl_arches",
+  "size": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 10,
+    "max_inclusive": 17
+  },
+  "blocks": {
+    "body": {
+      "id": "finisterrae:pearlstone"
+    },
+    "top": {
+      "id": "finisterrae:pearlgrass_block"
+    }
+  },
+  "plants": [
+    {
+      "id": "finisterrae:pearlgrass"
+    },
+    {
+      "id": "finisterrae:pearl_puffs"
+    },
+    {
+      "id": "finisterrae:lantern_reed"
+    },
+    {
+      "id": "finisterrae:tall_pearlgrass"
+    }
+  ],
+  "hanging": [],
+  "plant_chance": 0.12,
+  "hang_chance": 0
+}

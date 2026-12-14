@@ -1,0 +1,15 @@
+{
+  "style": "lantern",
+  "seed": 607,
+  "colors": {
+    "deep": "#020205",
+    "mid": "#0e0a18",
+    "glow": "#e8e4d8",
+    "accent": "#d6d0c4",
+    "accent2": "#604696"
+  },
+  "fog": "#090710",
+  "biomes": [
+    "finisterrae:lantern_cliffs"
+  ]
+}

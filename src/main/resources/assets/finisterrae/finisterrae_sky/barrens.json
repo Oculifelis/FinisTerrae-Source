@@ -1,0 +1,15 @@
+{
+  "style": "barrens",
+  "seed": 39,
+  "colors": {
+    "deep": "#060609",
+    "mid": "#1a1820",
+    "glow": "#c8c4d6",
+    "accent": "#968caa",
+    "accent2": "#5a546e"
+  },
+  "fog": "#121117",
+  "biomes": [
+    "minecraft:end_barrens"
+  ]
+}

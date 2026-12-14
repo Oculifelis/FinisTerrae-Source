@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:ash_gar_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_barrens"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:ash_gar",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.ash_gar",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 25.0,
+  "size": {
+    "record_high_cm": 128,
+    "typical_high_cm": 96,
+    "typical_low_cm": 56
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

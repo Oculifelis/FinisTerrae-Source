@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/starscale",
+  "weight": 8,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "max_y": 16
+}

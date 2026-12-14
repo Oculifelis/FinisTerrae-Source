@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.pearlgrass_downs",
+  "description": "unlock.finisterrae.biome.pearlgrass_downs.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/pearlgrass_downs"
+    }
+  ]
+}

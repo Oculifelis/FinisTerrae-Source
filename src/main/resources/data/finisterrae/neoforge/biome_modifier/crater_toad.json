@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_crater_toad",
+  "spawners": [
+    {
+      "type": "finisterrae:crater_toad",
+      "weight": 8,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    }
+  ]
+}

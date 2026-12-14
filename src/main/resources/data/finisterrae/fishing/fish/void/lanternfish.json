@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:lanternfish_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_midlands"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:lanternfish",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.lanternfish",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 24,
+    "typical_high_cm": 18,
+    "typical_low_cm": 10
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

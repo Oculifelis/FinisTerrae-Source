@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.drift_wreck",
+  "description": "unlock.finisterrae.structure.drift_wreck.desc",
+  "icon": "finisterrae:spectral_chorus_planks",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/drift_wreck"
+    }
+  ]
+}

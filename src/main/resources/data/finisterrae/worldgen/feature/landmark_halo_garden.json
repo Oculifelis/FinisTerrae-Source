@@ -1,0 +1,26 @@
+{
+  "type": "finisterrae:landmark",
+  "kind": "halo_garden",
+  "size": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 8,
+    "max_inclusive": 12
+  },
+  "blocks": {
+    "body": {
+      "id": "finisterrae:halo_stone"
+    }
+  },
+  "plants": [
+    {
+      "id": "finisterrae:halo_moss"
+    },
+    {
+      "id": "finisterrae:star_lily"
+    }
+  ],
+  "hanging": [],
+  "plant_chance": 0.2,
+  "hang_chance": 0,
+  "replace": "#finisterrae:landmark_ground"
+}

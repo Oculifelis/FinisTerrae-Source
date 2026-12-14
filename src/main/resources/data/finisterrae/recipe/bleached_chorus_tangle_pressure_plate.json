@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_pressure_plate",
+  "key": {
+    "#": "finisterrae:bleached_chorus_tangle_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "finisterrae:bleached_chorus_tangle_pressure_plate"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "bucket": "finisterrae:rim_eel_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      }
+    ]
+  },
+  "fish": "finisterrae:rim_eel",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.rim_eel",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 112,
+    "typical_high_cm": 84,
+    "typical_low_cm": 49
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

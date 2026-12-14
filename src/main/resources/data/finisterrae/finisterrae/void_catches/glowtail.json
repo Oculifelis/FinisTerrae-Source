@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/glowtail",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:sepia"
+  ]
+}

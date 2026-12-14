@@ -1,0 +1,11 @@
+{
+  "entity": "finisterrae:chain_warden",
+  "item": "finisterrae:chain_warden_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/chain_warden_bag",
+  "xp": true,
+  "always": [
+    {
+      "item": "finisterrae:chain_seal"
+    }
+  ]
+}

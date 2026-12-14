@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "void_lighthouse": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "finisterrae:void_lighthouse"
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "void_lighthouse"
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "finisterrae:giant_clam",
+  "shell": {
+    "id": "finisterrae:nacre_shell"
+  },
+  "pearl": {
+    "id": "finisterrae:giant_pearl"
+  },
+  "min_size": 4,
+  "max_size": 6,
+  "search": 12
+}

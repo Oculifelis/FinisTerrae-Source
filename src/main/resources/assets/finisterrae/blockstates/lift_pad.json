@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "finisterrae:block/lift_pad"
+    },
+    "active=true": {
+      "model": "finisterrae:block/lift_pad_active"
+    }
+  }
+}

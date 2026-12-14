@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "finisterrae:ashen_bricks",
+  "result": {
+    "id": "finisterrae:ashen_brick_wall"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:ink_catfish_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "finisterrae:sepia"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:ink_catfish",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.ink_catfish",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 96,
+    "typical_high_cm": 72,
+    "typical_low_cm": 42
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

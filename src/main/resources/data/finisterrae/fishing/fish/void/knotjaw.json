@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:knotjaw_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_highlands"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:knotjaw",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.knotjaw",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 25.0,
+  "size": {
+    "record_high_cm": 56,
+    "typical_high_cm": 42,
+    "typical_low_cm": 24
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

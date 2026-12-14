@@ -1,0 +1,21 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "shore_critters"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_marrow_mite",
+  "spawners": [
+    {
+      "type": "finisterrae:marrow_mite",
+      "weight": 6,
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      }
+    }
+  ]
+}

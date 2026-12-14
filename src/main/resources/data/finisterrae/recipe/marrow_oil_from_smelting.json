@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "finisterrae:marrow_eel",
+  "result": {
+    "id": "finisterrae:marrow_oil"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

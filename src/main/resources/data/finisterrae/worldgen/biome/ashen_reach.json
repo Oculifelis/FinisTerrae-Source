@@ -1,0 +1,93 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "creature": [
+            {
+              "type": "finisterrae:shore_skitter",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 2,
+                "min_inclusive": 1
+              },
+              "weight": 6
+            }
+          ],
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:dust",
+          "color": 16308458,
+          "scale": 0.35
+        },
+        "probability": 0.008
+      },
+      {
+        "particle": {
+          "type": "minecraft:white_ash"
+        },
+        "probability": 0.03
+      },
+      {
+        "particle": {
+          "type": "minecraft:smoke"
+        },
+        "probability": 0.0015
+      }
+    ],
+    "minecraft:visual/fog_color": "#2e2626"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_salt_pillar",
+      "finisterrae:shore_ashen_ruin",
+      "finisterrae:shore_salt_spikes",
+      "finisterrae:shore_ash_cairn",
+      "finisterrae:shore_salt_vent",
+      "finisterrae:shore_ash_dune",
+      "finisterrae:shore_salt_arch",
+      "finisterrae:landmark_glass_spikes"
+    ],
+    [],
+    [
+      "finisterrae:ashen_ground",
+      "finisterrae:ashen_salt_flats"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_salt_reeds",
+      "finisterrae:void_kelp",
+      "finisterrae:patch_ash_bloom",
+      "finisterrae:patch_salt_buds",
+      "finisterrae:patch_cinder_grass",
+      "finisterrae:patch_ash_thorn",
+      "finisterrae:patch_ember_cup"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

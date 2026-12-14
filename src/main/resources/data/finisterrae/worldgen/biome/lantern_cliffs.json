@@ -1,0 +1,105 @@
+{
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "creature": [
+            {
+              "type": "finisterrae:void_louse",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 4,
+                "min_inclusive": 2
+              },
+              "weight": 10
+            },
+            {
+              "type": "finisterrae:shore_skitter",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 2,
+                "min_inclusive": 1
+              },
+              "weight": 6
+            },
+            {
+              "type": "finisterrae:drift_ray",
+              "count": {
+                "type": "minecraft:uniform",
+                "max_inclusive": 2,
+                "min_inclusive": 1
+              },
+              "weight": 8
+            }
+          ],
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "count": 4,
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:dust",
+          "color": 16757596,
+          "scale": 0.45
+        },
+        "probability": 0.004
+      },
+      {
+        "particle": {
+          "type": "minecraft:firefly"
+        },
+        "probability": 0.002
+      }
+    ],
+    "minecraft:visual/fog_color": "#24201c"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:chalk_cliffs",
+      "finisterrae:sea_stacks"
+    ],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_shingle",
+      "finisterrae:shore_keeper_ruin",
+      "finisterrae:shore_cliff_lanterns",
+      "finisterrae:shore_lantern_post",
+      "finisterrae:shore_chalk_scree",
+      "finisterrae:shore_chalk_arch",
+      "finisterrae:shore_cairn_light",
+      "finisterrae:landmark_bent_cliff_tree"
+    ],
+    [],
+    [
+      "finisterrae:flint_turf"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:void_kelp",
+      "finisterrae:patch_tallow_grass",
+      "finisterrae:patch_tall_tallow_grass",
+      "finisterrae:patch_tallow_thrift",
+      "finisterrae:patch_cliff_bell"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5
+}

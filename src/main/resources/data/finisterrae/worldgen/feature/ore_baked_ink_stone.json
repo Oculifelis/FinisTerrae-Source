@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0.0,
+  "size": 24,
+  "targets": [
+    {
+      "state": {
+        "id": "finisterrae:baked_ink_stone"
+      },
+      "target": {
+        "block": "minecraft:end_stone",
+        "predicate_type": "minecraft:block_match"
+      }
+    }
+  ]
+}

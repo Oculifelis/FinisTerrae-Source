@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "step=1": {
+      "model": "finisterrae:block/tallow_thrift_glow_1"
+    },
+    "step=2": {
+      "model": "finisterrae:block/tallow_thrift_glow_2"
+    },
+    "step=3": {
+      "model": "finisterrae:block/tallow_thrift_glow_3"
+    },
+    "step=4": {
+      "model": "finisterrae:block/tallow_thrift_glow_4"
+    },
+    "step=5": {
+      "model": "finisterrae:block/tallow_thrift_glow_5"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:nacre",
+  "share": [
+    "minecraft:end_midlands",
+    "minecraft:end_highlands"
+  ],
+  "height": [
+    -0.0625,
+    0.4
+  ],
+  "weight": 0.3,
+  "side": "low",
+  "scale": 192,
+  "enabled": true
+}

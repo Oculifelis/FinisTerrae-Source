@@ -1,0 +1,25 @@
+{
+  "type": "finisterrae:landmark",
+  "kind": "pearl_domes",
+  "size": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 6,
+    "max_inclusive": 13
+  },
+  "blocks": {
+    "body": {
+      "id": "finisterrae:nacre"
+    }
+  },
+  "plants": [
+    {
+      "id": "finisterrae:shell_fan"
+    },
+    {
+      "id": "finisterrae:pearl_kelp"
+    }
+  ],
+  "hanging": [],
+  "plant_chance": 0.12,
+  "hang_chance": 0
+}

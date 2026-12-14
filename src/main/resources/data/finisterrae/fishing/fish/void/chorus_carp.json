@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:chorus_carp_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_highlands"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:chorus_carp",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.chorus_carp",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 72,
+    "typical_high_cm": 54,
+    "typical_low_cm": 31
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

@@ -1,0 +1,14 @@
+{
+  "buy": {
+    "id": "minecraft:emerald",
+    "count": 4
+  },
+  "sell": {
+    "id": "finisterrae:spectral_lure",
+    "count": 1
+  },
+  "max_uses": 3,
+  "xp": 2,
+  "price_multiplier": 0.05,
+  "always": false
+}

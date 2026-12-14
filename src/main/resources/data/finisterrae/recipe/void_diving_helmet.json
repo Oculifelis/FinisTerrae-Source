@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "finisterrae:serpent_scale",
+    "L": "finisterrae:lighthouse_lens",
+    "G": "finisterrae:void_gold"
+  },
+  "pattern": [
+    "SGS",
+    "SLS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "finisterrae:void_diving_helmet"
+  }
+}

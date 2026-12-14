@@ -1,0 +1,53 @@
+{
+  "criteria": {
+    "drift_wreck_broken": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "finisterrae:drift_wreck_broken"
+            }
+          }
+        }
+      }
+    },
+    "drift_wreck_sunk": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "finisterrae:drift_wreck_sunk"
+            }
+          }
+        }
+      }
+    },
+    "drift_wreck_wedged": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "finisterrae:drift_wreck_wedged"
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "drift_wreck_broken",
+      "drift_wreck_sunk",
+      "drift_wreck_wedged"
+    ]
+  ]
+}

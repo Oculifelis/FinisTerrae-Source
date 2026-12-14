@@ -1,0 +1,158 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "finisterrae:block/fallow_root",
+    "bark": "finisterrae:block/fallow_root",
+    "light": "finisterrae:block/fallow_root_light",
+    "hair": "finisterrae:block/fallow_rootlets_tip"
+  },
+  "elements": [
+    {
+      "from": [
+        7.448,
+        15.579,
+        0.15
+      ],
+      "to": [
+        12.448,
+        16.006,
+        2.85
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5.5,
+            15.572,
+            10.5,
+            16.0
+          ],
+          "texture": "#light"
+        },
+        "north": {
+          "uv": [
+            5.5,
+            15.572,
+            10.5,
+            16.0
+          ],
+          "texture": "#light"
+        },
+        "east": {
+          "uv": [
+            6,
+            15.572,
+            8.7,
+            16.0
+          ],
+          "texture": "#light"
+        },
+        "west": {
+          "uv": [
+            6,
+            15.572,
+            8.7,
+            16.0
+          ],
+          "texture": "#light"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            6,
+            10.5,
+            8.7
+          ],
+          "texture": "#light"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            6,
+            10.5,
+            8.7
+          ],
+          "texture": "#light"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.948,
+          15.793,
+          0
+        ],
+        "axis": "z",
+        "angle": -14.036
+      }
+    },
+    {
+      "from": [
+        7.5,
+        16.0,
+        0.3
+      ],
+      "to": [
+        12.5,
+        16.428,
+        2.7
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            5.5,
+            0.0,
+            10.5,
+            0.428
+          ],
+          "texture": "#light"
+        },
+        "north": {
+          "uv": [
+            5.5,
+            0.0,
+            10.5,
+            0.428
+          ],
+          "texture": "#light"
+        },
+        "east": {
+          "uv": [
+            6,
+            0.0,
+            8.4,
+            0.428
+          ],
+          "texture": "#light"
+        },
+        "west": {
+          "uv": [
+            6,
+            0.0,
+            8.4,
+            0.428
+          ],
+          "texture": "#light"
+        },
+        "up": {
+          "uv": [
+            5.5,
+            6,
+            10.5,
+            8.4
+          ],
+          "texture": "#light"
+        },
+        "down": {
+          "uv": [
+            5.5,
+            6,
+            10.5,
+            8.4
+          ],
+          "texture": "#light"
+        }
+      }
+    }
+  ]
+}

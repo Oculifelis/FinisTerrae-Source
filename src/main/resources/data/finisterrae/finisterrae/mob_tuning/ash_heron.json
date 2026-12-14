@@ -1,0 +1,9 @@
+{
+  "max_health": 12,
+  "movement_speed": 0.25,
+  "attack_damage": 3,
+  "flee_range": 5,
+  "takeoff_speed": 0.7,
+  "flight_ticks": 60,
+  "takeoff_cooldown_ticks": 100
+}

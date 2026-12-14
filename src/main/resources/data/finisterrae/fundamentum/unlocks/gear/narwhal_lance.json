@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.narwhal_lance",
+  "description": "unlock.finisterrae.gear.narwhal_lance.desc",
+  "icon": "finisterrae:narwhal_lance",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:narwhal_lance"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:rift_narwhal",
+      "min": 1
+    }
+  ]
+}

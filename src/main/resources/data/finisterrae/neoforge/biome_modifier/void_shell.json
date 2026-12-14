@@ -1,0 +1,19 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "void_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": [
+    "finisterrae:the_ebb"
+  ],
+  "spawners": [
+    {
+      "type": "finisterrae:void_shell",
+      "weight": 3,
+      "count": 1
+    }
+  ]
+}

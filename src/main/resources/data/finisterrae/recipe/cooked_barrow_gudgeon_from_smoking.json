@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:barrow_gudgeon",
+  "result": {
+    "id": "finisterrae:cooked_barrow_gudgeon"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

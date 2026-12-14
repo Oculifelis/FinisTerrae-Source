@@ -1,0 +1,42 @@
+{
+  "type": "finisterrae:void_lighthouse",
+  "biomes": "#finisterrae:has_structure/void_lighthouse",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "min_ground": 40,
+  "max_slope": 4,
+  "edge_search": 28,
+  "site_search": 48,
+  "site_tries": 16,
+  "variants": [
+    {
+      "template": "finisterrae:void_lighthouse/a",
+      "anchor": [
+        9,
+        3,
+        9
+      ],
+      "size": [
+        24,
+        44,
+        19
+      ],
+      "weight": 1
+    },
+    {
+      "template": "finisterrae:void_lighthouse/b",
+      "anchor": [
+        14,
+        3,
+        8
+      ],
+      "size": [
+        25,
+        41,
+        17
+      ],
+      "weight": 1
+    }
+  ]
+}

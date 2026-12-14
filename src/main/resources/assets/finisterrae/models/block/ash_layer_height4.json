@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/snow_height4",
+  "textures": {
+    "particle": "finisterrae:block/ash_layer",
+    "texture": "finisterrae:block/ash_layer"
+  }
+}

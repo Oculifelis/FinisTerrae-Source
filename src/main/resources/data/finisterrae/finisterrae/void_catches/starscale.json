@@ -1,0 +1,11 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/starscale",
+  "weight": 4,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "night": true,
+  "moon_phases": [
+    0
+  ]
+}

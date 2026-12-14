@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "finisterrae:block/aether_marble",
+    "top": "finisterrae:block/aether_marble",
+    "side": "finisterrae:block/aether_marble"
+  }
+}

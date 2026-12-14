@@ -1,0 +1,11 @@
+{
+  "reach": 5.0,
+  "hit_reach": 3.5,
+  "tell_ticks": 16,
+  "strike_ticks": 8,
+  "recover_ticks": 18,
+  "cooldown_ticks": 40,
+  "dash_speed": 1.1,
+  "tame_one_in": 4,
+  "ride_speed": 0.12
+}

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:voidslate_stairs",
+    "finisterrae:polished_voidslate_stairs",
+    "finisterrae:voidslate_brick_stairs",
+    "finisterrae:aether_marble_stairs",
+    "finisterrae:void_floor_stairs",
+    "finisterrae:ashen_stone_stairs",
+    "finisterrae:polished_ashen_stone_stairs",
+    "finisterrae:ashen_brick_stairs",
+    "finisterrae:voidslate_roof_tile_stairs"
+  ]
+}

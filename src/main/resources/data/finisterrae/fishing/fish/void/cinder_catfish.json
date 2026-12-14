@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:cinder_catfish_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_barrens"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:cinder_catfish",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.cinder_catfish",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 104,
+    "typical_high_cm": 78,
+    "typical_low_cm": 46
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

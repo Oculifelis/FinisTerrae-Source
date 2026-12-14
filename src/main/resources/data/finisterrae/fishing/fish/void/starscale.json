@@ -1,0 +1,47 @@
+{
+  "bucket": "finisterrae:starscale_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:time_of_day",
+        "ranges": [
+          {
+            "min": 13000,
+            "max": 23000
+          }
+        ]
+      },
+      {
+        "type": "tide:moon_phase",
+        "any_of": [
+          0
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:starscale",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.starscale",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 80,
+    "typical_high_cm": 60,
+    "typical_low_cm": 35
+  },
+  "speed": 1.6,
+  "strength": 1.2
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "finisterrae:block/void_bone_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "finisterrae:block/void_bone"
+    },
+    "axis=z": {
+      "model": "finisterrae:block/void_bone_horizontal",
+      "x": 90
+    }
+  }
+}

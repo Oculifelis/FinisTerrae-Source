@@ -1,0 +1,14 @@
+{
+  "type": "finisterrae:biome_cover",
+  "biome": "finisterrae:ashen_reach",
+  "top": {
+    "id": "finisterrae:ashen_stone"
+  },
+  "under": {
+    "id": "finisterrae:ashen_stone"
+  },
+  "depth": 3,
+  "replace": [
+    "minecraft:end_stone"
+  ]
+}

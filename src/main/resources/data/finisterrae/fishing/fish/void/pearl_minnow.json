@@ -1,0 +1,32 @@
+{
+  "bucket": "finisterrae:pearl_minnow_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      }
+    ]
+  },
+  "fish": "finisterrae:pearl_minnow",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.pearl_minnow",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 19,
+    "typical_high_cm": 14,
+    "typical_low_cm": 8
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

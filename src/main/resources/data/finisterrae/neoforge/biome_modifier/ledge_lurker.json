@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_ledge_lurker",
+  "spawners": [
+    {
+      "type": "finisterrae:ledge_lurker",
+      "weight": 6,
+      "count": 1
+    }
+  ]
+}

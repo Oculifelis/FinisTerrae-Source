@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/tide_skipper",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:the_ebb"
+  ]
+}

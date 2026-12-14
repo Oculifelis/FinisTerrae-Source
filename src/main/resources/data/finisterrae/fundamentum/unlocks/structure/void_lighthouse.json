@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.void_lighthouse",
+  "description": "unlock.finisterrae.structure.void_lighthouse.desc",
+  "icon": "finisterrae:lighthouse_wick",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/void_lighthouse"
+    }
+  ]
+}

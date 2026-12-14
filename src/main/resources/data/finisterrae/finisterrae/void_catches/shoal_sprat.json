@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/shoal_sprat",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:the_ebb"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "finisterrae:drift_landmark",
+  "biomes": "#finisterrae:has_structure/anchor_stone",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "design": "anchor_mooring",
+  "scale": 1.0,
+  "edge_search": 48,
+  "min_ground": 40,
+  "loot": {
+    "cache": "finisterrae:chests/anchor_stone_cache",
+    "cargo": "finisterrae:chests/drift_wreck_cargo"
+  }
+}

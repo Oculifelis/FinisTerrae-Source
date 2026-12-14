@@ -1,0 +1,38 @@
+{
+  "bucket": "finisterrae:saltscale_bucket",
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "tide:dimension",
+        "dimensions": [
+          "minecraft:the_end"
+        ]
+      },
+      {
+        "type": "tide:fluid",
+        "fluid": "void"
+      },
+      {
+        "type": "tide:found_in",
+        "biomes": [
+          "minecraft:end_barrens"
+        ]
+      }
+    ]
+  },
+  "fish": "finisterrae:saltscale",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.saltscale",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 64,
+    "typical_high_cm": 48,
+    "typical_low_cm": 28
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}
