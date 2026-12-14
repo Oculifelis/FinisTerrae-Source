@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "finisterrae:block/sepia_shale_3"
+  }
+}

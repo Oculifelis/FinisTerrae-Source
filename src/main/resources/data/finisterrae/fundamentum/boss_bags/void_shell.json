@@ -1,0 +1,6 @@
+{
+  "entity": "finisterrae:void_shell",
+  "item": "finisterrae:void_shell_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/void_shell_bag",
+  "xp": true
+}

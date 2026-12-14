@@ -1,0 +1,19 @@
+{
+  "max_health": 160.0,
+  "attack_damage": 10.0,
+  "armor": 8.0,
+  "drift_speed": 0.22,
+  "loop_radius": 28.0,
+  "loop_rise": 6.0,
+  "loop_turn": 0.008,
+  "lure_speed": 0.35,
+  "pest_hits": 3,
+  "pest_window_ticks": 1200,
+  "pest_near_radius": 8.0,
+  "pest_near_ticks": 400,
+  "hunt_speed": 0.6,
+  "bite_cooldown_ticks": 30,
+  "recoil_ticks": 12,
+  "calm_distance": 48.0,
+  "angry_ticks": 3600
+}

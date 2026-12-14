@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:ink_sac",
+    "finisterrae:scorched_feather"
+  ],
+  "result": {
+    "id": "minecraft:writable_book"
+  }
+}

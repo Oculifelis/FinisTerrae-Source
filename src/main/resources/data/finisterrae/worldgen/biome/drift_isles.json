@@ -1,0 +1,97 @@
+{
+  "attributes": {
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:falling_dust",
+          "block_state": {
+            "Name": "minecraft:rooted_dirt"
+          }
+        },
+        "probability": 0.004
+      },
+      {
+        "particle": {
+          "type": "minecraft:spore_blossom_air"
+        },
+        "probability": 0.002
+      },
+      {
+        "particle": {
+          "type": "minecraft:end_rod"
+        },
+        "probability": 0.0006
+      }
+    ],
+    "minecraft:visual/fog_color": "#26283a"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_raft",
+      "finisterrae:shore_wreck",
+      "finisterrae:shore_rift_anchor",
+      "finisterrae:shore_drift_roots",
+      "finisterrae:shore_islet",
+      "finisterrae:shore_drift_tree",
+      "finisterrae:shore_floating_spire",
+      "finisterrae:landmark_hanging_gardens"
+    ],
+    [],
+    [
+      "finisterrae:pearlgrass_turf"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_pearlgrass",
+      "finisterrae:patch_tidebloom",
+      "finisterrae:patch_tall_pearlgrass_sparse",
+      "finisterrae:void_kelp",
+      "finisterrae:patch_driftbloom",
+      "finisterrae:patch_sea_thrift"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:shore_skitter",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "finisterrae:drift_ray",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

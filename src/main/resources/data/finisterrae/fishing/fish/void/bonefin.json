@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:bonefin_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "finisterrae:ossarium"
+      ]
+    }
+  ],
+  "fish": "finisterrae:bonefin",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.bonefin",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 48,
+    "typical_high_cm": 36,
+    "typical_low_cm": 21
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

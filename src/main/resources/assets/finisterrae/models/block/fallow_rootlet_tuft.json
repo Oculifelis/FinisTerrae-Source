@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "finisterrae:block/fallow_root_light",
+    "bark": "finisterrae:block/fallow_root_light",
+    "hair": "finisterrae:block/fallow_rootlets_tip"
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        0,
+        0.6
+      ],
+      "to": [
+        13,
+        9,
+        0.6
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            0,
+            13,
+            9
+          ],
+          "texture": "#hair"
+        },
+        "south": {
+          "uv": [
+            3,
+            0,
+            13,
+            9
+          ],
+          "texture": "#hair"
+        }
+      }
+    }
+  ]
+}

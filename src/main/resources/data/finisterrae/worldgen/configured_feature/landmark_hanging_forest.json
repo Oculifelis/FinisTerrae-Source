@@ -1,0 +1,30 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "hanging_forest",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 6,
+      "max_inclusive": 26
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:underglow_rock"
+      },
+      "strand": {
+        "Name": "finisterrae:drift_roots"
+      }
+    },
+    "plants": [],
+    "hanging": [
+      {
+        "Name": "finisterrae:lantern_bulb"
+      },
+      {
+        "Name": "finisterrae:shade_moss"
+      }
+    ],
+    "plant_chance": 0,
+    "hang_chance": 0.08
+  }
+}

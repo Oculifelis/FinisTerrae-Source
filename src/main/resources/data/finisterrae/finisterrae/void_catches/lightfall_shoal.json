@@ -1,0 +1,12 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/lightfall_shoal",
+  "weight": 40,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "requires_mod": "glimmerdeep",
+  "near_structure": {
+    "structure": "finisterrae:lightfall",
+    "radius": 32
+  }
+}

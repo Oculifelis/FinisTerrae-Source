@@ -1,0 +1,40 @@
+{
+  "values": {
+    "#finisterrae:void_mobs": {
+      "resist": {
+        "#fundamentum:element/shadow": 0.5,
+        "#fundamentum:element/arcane": 0.25
+      }
+    },
+    "finisterrae:shulker_golem": {
+      "resist": {
+        "#fundamentum:element/electric": 0.5
+      }
+    },
+    "finisterrae:orrery": {
+      "resist": {
+        "#fundamentum:element/arcane": 0.5,
+        "#fundamentum:element/fire": -0.25
+      }
+    },
+    "finisterrae:chain_warden": {
+      "resist": {
+        "#fundamentum:element/ice": 0.5,
+        "#fundamentum:element/electric": -0.5
+      }
+    },
+    "finisterrae:reliquary_warden": {
+      "resist": {
+        "#fundamentum:element/shadow": 0.75,
+        "#fundamentum:element/fire": -0.5
+      }
+    },
+    "finisterrae:pale_wraith_captain": {
+      "resist": {
+        "#fundamentum:element/ice": 0.5,
+        "#fundamentum:element/water": 0.5,
+        "#fundamentum:element/fire": -0.5
+      }
+    }
+  }
+}

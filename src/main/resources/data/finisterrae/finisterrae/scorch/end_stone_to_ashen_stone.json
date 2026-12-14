@@ -1,0 +1,6 @@
+{
+  "from": "minecraft:end_stone",
+  "to": "finisterrae:ashen_stone",
+  "void_oil": true,
+  "golem_beam": true
+}

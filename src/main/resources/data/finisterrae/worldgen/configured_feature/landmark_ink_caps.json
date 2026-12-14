@@ -1,0 +1,31 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "ink_caps",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 16,
+      "max_inclusive": 34
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:ink_cap"
+      },
+      "stem": {
+        "Name": "minecraft:mushroom_stem"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:quill_grass"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:ink_drip"
+      }
+    ],
+    "plant_chance": 0.12,
+    "hang_chance": 0.15
+  }
+}

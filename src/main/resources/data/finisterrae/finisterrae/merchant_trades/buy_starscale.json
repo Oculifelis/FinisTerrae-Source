@@ -1,0 +1,14 @@
+{
+  "buy": {
+    "id": "finisterrae:starscale",
+    "count": 1
+  },
+  "sell": {
+    "id": "finisterrae:giant_pearl",
+    "count": 1
+  },
+  "max_uses": 4,
+  "xp": 2,
+  "price_multiplier": 0.05,
+  "always": false
+}

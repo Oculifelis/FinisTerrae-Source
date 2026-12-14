@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:drift_isles",
+  "share": [
+    "minecraft:small_end_islands",
+    "minecraft:end_barrens"
+  ],
+  "height": [
+    -10.0,
+    0.0
+  ],
+  "weight": 0.35,
+  "side": "low",
+  "scale": 144,
+  "enabled": true
+}

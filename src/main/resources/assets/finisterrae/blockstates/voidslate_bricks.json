@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/voidslate_bricks"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_2"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_3"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_4"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_5"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_6"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_7"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_8"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_9"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_10"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_11"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_12"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_13"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_14"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_15"
+      },
+      {
+        "model": "finisterrae:block/voidslate_bricks_16"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:sepia",
+  "share": [
+    "minecraft:end_midlands",
+    "minecraft:end_barrens"
+  ],
+  "height": [
+    -0.21875,
+    0.25
+  ],
+  "weight": 0.3,
+  "side": "middle",
+  "scale": 192,
+  "enabled": true
+}

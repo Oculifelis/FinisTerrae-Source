@@ -1,0 +1,33 @@
+{
+  "bucket": "finisterrae:voidmaw_pike_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:below",
+      "y": 20
+    }
+  ],
+  "fish": "finisterrae:voidmaw_pike",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.voidmaw_pike",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 192,
+    "typical_high_cm": 144,
+    "typical_low_cm": 84
+  },
+  "speed": 1.6,
+  "strength": 1.2
+}

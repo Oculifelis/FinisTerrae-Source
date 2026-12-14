@@ -1,0 +1,398 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5"
+        }
+      ],
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4"
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5"
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 90
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 180
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 180
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "y": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "y": 270
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "x": 270
+        }
+      ],
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "x": 270
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "x": 270
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "x": 90
+        }
+      ],
+      "when": {
+        "down": "true"
+      }
+    },
+    {
+      "apply": [
+        {
+          "model": "finisterrae:block/rim_lichen",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_2",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_3",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_4",
+          "uvlock": true,
+          "x": 90
+        },
+        {
+          "model": "finisterrae:block/rim_lichen_5",
+          "uvlock": true,
+          "x": 90
+        }
+      ],
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    }
+  ]
+}

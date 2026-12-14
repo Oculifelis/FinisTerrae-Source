@@ -1,0 +1,15 @@
+{
+  "style": "barrens",
+  "seed": 839,
+  "colors": {
+    "deep": "#120706",
+    "mid": "#3a1710",
+    "glow": "#ffb878",
+    "accent": "#e86a35",
+    "accent2": "#7a2c1c"
+  },
+  "fog": "#2b130e",
+  "biomes": [
+    "finisterrae:ember_craters"
+  ]
+}

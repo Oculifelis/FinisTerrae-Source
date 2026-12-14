@@ -1,0 +1,7 @@
+{
+  "item": "finisterrae:drift_ray_saddle",
+  "entity": "finisterrae:drift_ray",
+  "flying": true,
+  "flight_speed": 1.3,
+  "health": 40
+}

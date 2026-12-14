@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/knotted_chorus_plant_2",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:knotted_chorus_plant_2"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

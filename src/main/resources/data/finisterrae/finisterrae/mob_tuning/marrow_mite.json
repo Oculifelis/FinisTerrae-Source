@@ -1,0 +1,9 @@
+{
+  "max_health": 6,
+  "movement_speed": 0.28,
+  "attack_damage": 3,
+  "drill_ticks": 45,
+  "drill_hit_tick": 19,
+  "cooldown_ticks": 60,
+  "latch_reach": 1.0
+}

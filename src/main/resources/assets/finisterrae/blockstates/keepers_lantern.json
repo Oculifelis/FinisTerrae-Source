@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "finisterrae:block/keepers_lantern"
+    },
+    "hanging=true": {
+      "model": "finisterrae:block/keepers_lantern_hanging"
+    }
+  }
+}

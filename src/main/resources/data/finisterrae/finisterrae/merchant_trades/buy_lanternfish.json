@@ -1,0 +1,14 @@
+{
+  "buy": {
+    "id": "finisterrae:lanternfish",
+    "count": 4
+  },
+  "sell": {
+    "id": "minecraft:emerald",
+    "count": 1
+  },
+  "max_uses": 8,
+  "xp": 2,
+  "price_multiplier": 0.05,
+  "always": true
+}

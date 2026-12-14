@@ -1,0 +1,5 @@
+{
+  "feed_ticks": 60,
+  "sucker_ticks": 8,
+  "feed_chance": 0.01
+}

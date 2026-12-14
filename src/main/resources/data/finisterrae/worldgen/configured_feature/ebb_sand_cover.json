@@ -1,0 +1,16 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "finisterrae:the_ebb",
+    "top": {
+      "Name": "finisterrae:ebb_sand"
+    },
+    "under": {
+      "Name": "finisterrae:ebb_sand"
+    },
+    "depth": 3,
+    "replace": [
+      "minecraft:end_stone"
+    ]
+  }
+}

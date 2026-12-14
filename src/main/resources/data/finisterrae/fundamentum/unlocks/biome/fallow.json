@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.fallow",
+  "description": "unlock.finisterrae.biome.fallow.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/fallow"
+    }
+  ]
+}

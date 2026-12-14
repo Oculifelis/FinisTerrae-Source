@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:void_louse",
+      "required": false
+    },
+    {
+      "id": "finisterrae:marrow_mite",
+      "required": false
+    },
+    {
+      "id": "finisterrae:shore_skitter",
+      "required": false
+    },
+    {
+      "id": "finisterrae:vertebra_crab",
+      "required": false
+    },
+    {
+      "id": "finisterrae:nacre_crab",
+      "required": false
+    },
+    {
+      "id": "finisterrae:ash_moth",
+      "required": false
+    },
+    {
+      "id": "finisterrae:ledge_lurker",
+      "required": false
+    },
+    {
+      "id": "finisterrae:ember_beetle",
+      "required": false
+    }
+  ]
+}

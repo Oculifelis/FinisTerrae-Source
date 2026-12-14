@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/polished_voidslate_wall",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:polished_voidslate_wall"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

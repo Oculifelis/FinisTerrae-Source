@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/riftling",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:drift_isles",
+    "minecraft:small_end_islands"
+  ]
+}

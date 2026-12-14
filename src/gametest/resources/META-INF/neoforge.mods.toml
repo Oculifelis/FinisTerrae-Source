@@ -1,0 +1,15 @@
+modLoader = "javafml"
+license = "LGPL-3.0-or-later"
+
+[[mods]]
+modId = "finisterrae_gametest"
+version = "0"
+displayName = "Finis Terrae fight tests (dev only)"
+description = '''Headless fight tests for the hostile mobs. Loaded only by runGameTestServer -Pgametest=1.'''
+
+[[dependencies.finisterrae_gametest]]
+modId = "finisterrae"
+type = "required"
+versionRange = "*"
+ordering = "AFTER"
+side = "BOTH"

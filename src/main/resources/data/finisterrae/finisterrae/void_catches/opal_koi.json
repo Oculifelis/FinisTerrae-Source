@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/opal_koi",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:nacre"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "finisterrae:void_salt_block"
+  ],
+  "result": {
+    "count": 9,
+    "id": "finisterrae:void_salt"
+  }
+}

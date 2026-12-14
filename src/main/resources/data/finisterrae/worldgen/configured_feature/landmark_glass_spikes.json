@@ -1,0 +1,36 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "glass_spikes",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 18,
+      "max_inclusive": 40
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:fused_ash_glass"
+      },
+      "cover": {
+        "Name": "finisterrae:ash_layer",
+        "Properties": {
+          "layers": "1"
+        }
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:cinder_grass"
+      },
+      {
+        "Name": "finisterrae:ember_cup"
+      },
+      {
+        "Name": "finisterrae:ash_thorn"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.1,
+    "hang_chance": 0
+  }
+}

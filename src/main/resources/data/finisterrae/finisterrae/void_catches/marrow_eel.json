@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/marrow_eel",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:ossarium"
+  ]
+}

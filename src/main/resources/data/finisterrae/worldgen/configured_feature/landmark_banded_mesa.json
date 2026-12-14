@@ -1,0 +1,37 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "banded_mesa",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 10,
+      "max_inclusive": 18
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:strata_stone"
+      },
+      "cover": {
+        "Name": "finisterrae:ash_layer",
+        "Properties": {
+          "layers": "1"
+        }
+      },
+      "snag": {
+        "Name": "finisterrae:bleached_chorus_tangle_log"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:ash_thorn"
+      },
+      {
+        "Name": "finisterrae:wisp_grass"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.1,
+    "hang_chance": 0,
+    "avoid_structures": "#finisterrae:ashen_landmarks"
+  }
+}

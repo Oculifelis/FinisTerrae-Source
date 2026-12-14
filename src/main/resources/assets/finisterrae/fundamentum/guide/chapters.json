@@ -1,0 +1,90 @@
+{
+  "title": "Finis Terrae",
+  "icon": "finisterrae:void_rod",
+  "theme": "fundamentum:end",
+  "chapters": [
+    {
+      "id": "start",
+      "title": "Finis Terrae",
+      "icon": "minecraft:end_stone",
+      "order": 0
+    },
+    {
+      "id": "world",
+      "title": "The Outer End",
+      "icon": "minecraft:end_stone",
+      "order": 1,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "biomes",
+      "title": "Biomes",
+      "icon": "finisterrae:pearlgrass_block",
+      "order": 2,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "structures",
+      "title": "Structures",
+      "icon": "finisterrae:spectral_chorus_planks",
+      "order": 3,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "citadel",
+      "title": "The Void Citadel",
+      "icon": "finisterrae:voidslate_bricks",
+      "order": 4,
+      "unlock": "finisterrae:structure/void_citadel"
+    },
+    {
+      "id": "ghost_ship",
+      "title": "The Ghost Ship",
+      "icon": "finisterrae:ghost_sailcloth",
+      "order": 5,
+      "unlock": "finisterrae:ghost_ship"
+    },
+    {
+      "id": "creatures",
+      "title": "Creatures",
+      "icon": "finisterrae:void_serpent_spawn_egg",
+      "order": 6,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "fishing",
+      "title": "Void Fishing",
+      "icon": "finisterrae:void_rod",
+      "order": 7,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "void_sea",
+      "title": "The Void Sea",
+      "icon": "finisterrae:void_iron_block",
+      "order": 8,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "lighthouse",
+      "title": "Lighthouses and Rifts",
+      "icon": "finisterrae:lighthouse_wick",
+      "order": 9,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "gear",
+      "title": "Rare Gear",
+      "icon": "finisterrae:spine_whip",
+      "order": 10,
+      "unlock": "finisterrae:end"
+    },
+    {
+      "id": "glimmerdeep",
+      "title": "Glimmerdeep",
+      "icon": "finisterrae:prism_lens",
+      "order": 11,
+      "unlock": "finisterrae:link/glimmerdeep"
+    }
+  ]
+}

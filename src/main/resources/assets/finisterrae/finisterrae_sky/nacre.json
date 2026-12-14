@@ -1,0 +1,15 @@
+{
+  "style": "nacre",
+  "seed": 349,
+  "colors": {
+    "deep": "#060818",
+    "mid": "#1e244c",
+    "glow": "#f6eef6",
+    "accent": "#96ecde",
+    "accent2": "#f4aad6"
+  },
+  "fog": "#141937",
+  "biomes": [
+    "finisterrae:nacre"
+  ]
+}

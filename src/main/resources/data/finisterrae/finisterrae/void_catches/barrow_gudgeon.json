@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/barrow_gudgeon",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:pearlgrass_downs"
+  ]
+}

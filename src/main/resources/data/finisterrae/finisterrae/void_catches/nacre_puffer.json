@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/nacre_puffer",
+  "weight": 15,
+  "biomes": [
+    "finisterrae:nacre"
+  ]
+}

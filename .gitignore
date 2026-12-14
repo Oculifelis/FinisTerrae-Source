@@ -1,0 +1,8 @@
+build/
+.gradle/
+.idea/
+run/
+run-server/
+run-gametest/
+*.log
+libs/

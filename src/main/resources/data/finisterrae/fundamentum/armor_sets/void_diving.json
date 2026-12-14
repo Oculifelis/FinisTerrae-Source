@@ -1,0 +1,20 @@
+{
+  "pieces": {
+    "head": "finisterrae:void_diving_helmet",
+    "chest": "finisterrae:void_diving_chestplate",
+    "legs": "finisterrae:void_diving_leggings",
+    "feet": "finisterrae:void_diving_boots"
+  },
+  "tiers": [
+    {
+      "pieces": 2,
+      "flags": ["void_diver_partial"],
+      "attributes": [{"attribute": "minecraft:armor", "amount": 2}]
+    },
+    {
+      "pieces": 4,
+      "flags": ["void_diver"],
+      "attributes": [{"attribute": "minecraft:knockback_resistance", "amount": 0.4}]
+    }
+  ]
+}

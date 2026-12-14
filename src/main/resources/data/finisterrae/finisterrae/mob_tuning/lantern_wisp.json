@@ -1,0 +1,9 @@
+{
+  "max_health": 16.0,
+  "armor": 0.0,
+  "attack_damage": 3.0,
+  "movement_speed": 0.3,
+  "follow_range": 24.0,
+  "bolt_damage": 4,
+  "bolt_cooldown_ticks": 60
+}

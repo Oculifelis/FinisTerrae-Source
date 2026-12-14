@@ -1,0 +1,24 @@
+{
+  "name": "Marrow Harvest",
+  "description": "Bring back four marrow oil from the mites of the Ossarium.",
+  "givers": [
+    "finisterrae:void_merchant"
+  ],
+  "objectives": [
+    {
+      "type": "collect",
+      "item": "finisterrae:marrow_oil",
+      "count": 4
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "finisterrae:serpent_scale",
+        "count": 2
+      }
+    ],
+    "xp": 50
+  },
+  "group": "finisterrae"
+}

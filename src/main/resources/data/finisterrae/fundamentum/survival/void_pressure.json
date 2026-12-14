@@ -1,0 +1,12 @@
+{
+  "min": 0,
+  "max": 100,
+  "start": 100,
+  "respawn": 100,
+  "hud": {
+    "style": "bar",
+    "color": "#6B3FA0",
+    "side": "right",
+    "label": "meter.finisterrae.void_pressure"
+  }
+}

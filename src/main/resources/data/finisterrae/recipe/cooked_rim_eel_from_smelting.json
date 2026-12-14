@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:rim_eel",
+  "result": {
+    "id": "finisterrae:cooked_rim_eel"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

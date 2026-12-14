@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/voidmaw_pike",
+  "weight": 10,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "max_y": 16
+}

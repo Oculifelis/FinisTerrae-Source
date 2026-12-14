@@ -1,0 +1,306 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_node"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "up": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_up"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "down": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_down"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "left": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_left"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "right": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_right"
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "north",
+            "down": "false",
+            "left": "false",
+            "right": "false"
+          },
+          {
+            "facing": "north",
+            "down": "false",
+            "up": "false",
+            "left": "false"
+          },
+          {
+            "facing": "north",
+            "down": "false",
+            "up": "false",
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_tuft"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_node",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "up": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_up",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "down": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_down",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "left": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_left",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "right": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_right",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "east",
+            "down": "false",
+            "left": "false",
+            "right": "false"
+          },
+          {
+            "facing": "east",
+            "down": "false",
+            "up": "false",
+            "left": "false"
+          },
+          {
+            "facing": "east",
+            "down": "false",
+            "up": "false",
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_tuft",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_node",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "up": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_up",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "down": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_down",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "left": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_left",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "right": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_right",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "south",
+            "down": "false",
+            "left": "false",
+            "right": "false"
+          },
+          {
+            "facing": "south",
+            "down": "false",
+            "up": "false",
+            "left": "false"
+          },
+          {
+            "facing": "south",
+            "down": "false",
+            "up": "false",
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_tuft",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_node",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "up": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_up",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "down": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_down",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "left": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_left",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "right": "true"
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_right",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "OR": [
+          {
+            "facing": "west",
+            "down": "false",
+            "left": "false",
+            "right": "false"
+          },
+          {
+            "facing": "west",
+            "down": "false",
+            "up": "false",
+            "left": "false"
+          },
+          {
+            "facing": "west",
+            "down": "false",
+            "up": "false",
+            "right": "false"
+          }
+        ]
+      },
+      "apply": {
+        "model": "finisterrae:block/fallow_rootlet_tuft",
+        "y": 270
+      }
+    }
+  ]
+}

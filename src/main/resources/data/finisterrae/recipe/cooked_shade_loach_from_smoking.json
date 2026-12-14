@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:shade_loach",
+  "result": {
+    "id": "finisterrae:cooked_shade_loach"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

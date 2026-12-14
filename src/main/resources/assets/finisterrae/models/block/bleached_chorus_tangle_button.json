@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "finisterrae:block/bleached_chorus_tangle_planks"
+  }
+}

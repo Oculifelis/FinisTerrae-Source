@@ -1,0 +1,55 @@
+{
+  "attributes": {
+    "minecraft:visual/fog_color": "#3a3448",
+    "minecraft:visual/water_fog_color": "#1d5a66"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3fd2d8"
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:ebb_sand_cover",
+      "finisterrae:ebb_tide_pool"
+    ],
+    [],
+    [
+      "finisterrae:landmark_brine_terraces",
+      "finisterrae:landmark_conch_spires"
+    ],
+    [],
+    [],
+    [],
+    [],
+    [
+      "finisterrae:ebb_cache",
+      "finisterrae:patch_salt_anemone",
+      "finisterrae:patch_tide_wort",
+      "finisterrae:patch_urchin_cluster",
+      "finisterrae:patch_lace_weed"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

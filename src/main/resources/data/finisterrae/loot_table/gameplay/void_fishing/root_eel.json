@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:fishing",
+  "random_sequence": "finisterrae:gameplay/void_fishing/root_eel",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:root_eel"
+        }
+      ]
+    }
+  ]
+}

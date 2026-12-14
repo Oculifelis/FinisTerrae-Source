@@ -1,0 +1,12 @@
+{
+  "max_health": 6,
+  "movement_speed": 0.3,
+  "flying_speed": 0.3,
+  "swarm_radius": 6,
+  "swarm_size": 3,
+  "pressure_per_moth": 0.5,
+  "dust_regrow_ticks": 2400,
+  "light_check_chance": 60,
+  "light_range": 10,
+  "light_min": 8
+}

@@ -1,0 +1,27 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "conch_spires",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 14,
+      "max_inclusive": 42
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:conch_shell"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:urchin_cluster"
+      },
+      {
+        "Name": "finisterrae:lace_weed"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.12,
+    "hang_chance": 0
+  }
+}

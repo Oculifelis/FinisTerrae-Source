@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.salt_mine",
+  "description": "unlock.finisterrae.structure.salt_mine.desc",
+  "icon": "finisterrae:void_salt",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/salt_mine"
+    }
+  ]
+}

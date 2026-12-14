@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/flint_bass",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:lantern_cliffs",
+    "minecraft:end_midlands"
+  ]
+}

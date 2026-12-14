@@ -1,0 +1,10 @@
+{
+  "max_health": 16,
+  "movement_speed": 0.18,
+  "attack_damage": 3,
+  "spit_range": 10,
+  "puff_ticks": 20,
+  "spit_cooldown_ticks": 60,
+  "spit_damage": 3,
+  "fire_seconds": 4
+}

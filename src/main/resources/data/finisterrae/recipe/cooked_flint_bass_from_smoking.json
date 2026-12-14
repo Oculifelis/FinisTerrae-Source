@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:flint_bass",
+  "result": {
+    "id": "finisterrae:cooked_flint_bass"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -1,0 +1,8 @@
+{
+  "buy": {"id": "finisterrae:rift_shard", "count": 6},
+  "sell": {"id": "finisterrae:void_heart", "count": 1},
+  "max_uses": 2,
+  "xp": 1,
+  "price_multiplier": 0.05,
+  "always": false
+}

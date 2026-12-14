@@ -1,0 +1,15 @@
+{
+  "style": "barrens",
+  "seed": 823,
+  "colors": {
+    "deep": "#0b090d",
+    "mid": "#262229",
+    "glow": "#d8ceda",
+    "accent": "#8f8394",
+    "accent2": "#544c59"
+  },
+  "fog": "#1e1b22",
+  "biomes": [
+    "finisterrae:ashen_strata"
+  ]
+}

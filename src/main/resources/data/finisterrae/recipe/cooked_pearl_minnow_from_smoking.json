@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:pearl_minnow",
+  "result": {
+    "id": "finisterrae:cooked_pearl_minnow"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

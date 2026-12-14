@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/barnacle_bream",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:rimward_shallows"
+  ]
+}

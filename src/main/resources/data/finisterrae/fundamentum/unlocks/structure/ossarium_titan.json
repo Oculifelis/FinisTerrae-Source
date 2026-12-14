@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.ossarium_titan",
+  "description": "unlock.finisterrae.structure.ossarium_titan.desc",
+  "icon": "finisterrae:void_bone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/ossarium_titan"
+    }
+  ]
+}

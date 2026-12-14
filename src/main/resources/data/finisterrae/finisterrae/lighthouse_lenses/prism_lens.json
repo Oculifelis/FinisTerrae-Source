@@ -1,0 +1,14 @@
+{
+  "block": "finisterrae:prism_lens",
+  "range_bonus": 32,
+  "beam_colors": [
+    "#ff5a5a",
+    "#ffa44a",
+    "#ffe45a",
+    "#6cf07a",
+    "#4ef0e0",
+    "#5a8cff",
+    "#c46cff"
+  ],
+  "requires_mod": "glimmerdeep"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "finisterrae:item/chained_thrall_spawn_egg"
+  }
+}

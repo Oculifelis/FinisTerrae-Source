@@ -1,0 +1,12 @@
+{
+  "chance": 0.35,
+  "close_reasons": ["lantern", "cleared"],
+  "stay_ticks": 12000,
+  "spawn_radius_min": 6,
+  "spawn_radius_max": 14,
+  "spawn_attempts": 16,
+  "max_height_gap": 12,
+  "max_near": 1,
+  "near_radius": 64,
+  "random_offers": 3
+}

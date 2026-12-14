@@ -1,0 +1,21 @@
+{
+  "sail_ticks": 400,
+  "sail_distance": 96,
+  "sink_ticks": 200,
+  "hold_ticks": 6000,
+  "player_range": 48,
+  "absent_leave_ticks": 200,
+  "list_max_blocks": 3,
+  "low_health": 0.3,
+  "list_step_ticks": 200,
+  "list_slide": 0.04,
+  "wave_interval_ticks": 200,
+  "max_crew_alive": 12,
+  "wave_deckhands": 3,
+  "wave_shades": 1,
+  "wave_wisps": 1,
+  "lanterns": 6,
+  "dock_min_distance": 14,
+  "dock_edge_gap": 8,
+  "bell_cooldown_ticks": 1200
+}

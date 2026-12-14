@@ -1,0 +1,14 @@
+{
+  "hold_depth": 4,
+  "wait_min": 100,
+  "wait_max": 400,
+  "bite_ticks": 30,
+  "tier": 1,
+  "serpent_start": 0.5,
+  "serpent_drain": 0.006,
+  "serpent_reel": 0.08,
+  "serpent_pull": 0.06,
+  "serpent_max_ticks": 200,
+  "snap_damage": 5,
+  "serpent_damage": 3
+}

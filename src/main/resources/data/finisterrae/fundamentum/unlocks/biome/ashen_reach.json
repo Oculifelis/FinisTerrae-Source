@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.ashen_reach",
+  "description": "unlock.finisterrae.biome.ashen_reach.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/ashen_reach"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:golem_plate",
+    "finisterrae:shell_shield",
+    "finisterrae:levitation_gauntlet",
+    "finisterrae:golem_core"
+  ]
+}

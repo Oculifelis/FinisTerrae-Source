@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "finisterrae:block/aether_pillar"
+    },
+    "axis=z": {
+      "model": "finisterrae:block/aether_pillar",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "finisterrae:block/aether_pillar",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

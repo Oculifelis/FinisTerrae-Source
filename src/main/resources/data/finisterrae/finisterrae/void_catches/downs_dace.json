@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/downs_dace",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:pearlgrass_downs"
+  ]
+}

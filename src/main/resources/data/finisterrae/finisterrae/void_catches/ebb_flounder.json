@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/ebb_flounder",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:the_ebb"
+  ]
+}

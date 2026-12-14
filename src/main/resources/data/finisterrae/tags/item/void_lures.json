@@ -1,0 +1,9 @@
+{
+  "values": [
+    "finisterrae:rimhook_fang",
+    {
+      "id": "finisterrae:spectral_lure",
+      "required": false
+    }
+  ]
+}

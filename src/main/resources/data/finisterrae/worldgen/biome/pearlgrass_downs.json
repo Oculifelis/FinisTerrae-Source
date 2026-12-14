@@ -1,0 +1,97 @@
+{
+  "attributes": {
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:dust",
+          "color": 15920127,
+          "scale": 0.5
+        },
+        "probability": 0.006
+      },
+      {
+        "particle": {
+          "type": "minecraft:end_rod"
+        },
+        "probability": 0.0008
+      }
+    ],
+    "minecraft:visual/fog_color": "#2c2a3a"
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#3f76e4"
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_barrow",
+      "finisterrae:shore_lone_tree",
+      "finisterrae:shore_hummock",
+      "finisterrae:shore_pearl_cairn",
+      "finisterrae:shore_dew_pond",
+      "finisterrae:shore_chalk_outcrop",
+      "finisterrae:shore_downs_bush",
+      "finisterrae:landmark_pearl_arches",
+      "finisterrae:landmark_bloom_tree"
+    ],
+    [],
+    [
+      "finisterrae:pearlgrass_turf"
+    ],
+    [],
+    [],
+    [
+      "minecraft:chorus_plant",
+      "finisterrae:patch_pearlgrass",
+      "finisterrae:patch_tidebloom",
+      "finisterrae:void_kelp",
+      "finisterrae:patch_tidebloom_dense",
+      "finisterrae:patch_pearlgrass_meadow",
+      "finisterrae:patch_tall_pearlgrass",
+      "finisterrae:patch_tidebloom_cluster",
+      "finisterrae:patch_pearl_bells",
+      "finisterrae:patch_downs_fern",
+      "finisterrae:patch_pearl_puffs",
+      "finisterrae:patch_lantern_reed"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:void_louse",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 10
+      },
+      {
+        "type": "finisterrae:shore_skitter",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

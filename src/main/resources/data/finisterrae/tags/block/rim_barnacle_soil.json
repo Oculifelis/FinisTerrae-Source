@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:void_sand",
+    "minecraft:end_stone",
+    "finisterrae:black_flint",
+    "finisterrae:pearlgrass_block",
+    "finisterrae:bone_chalk",
+    "finisterrae:void_bone"
+  ]
+}

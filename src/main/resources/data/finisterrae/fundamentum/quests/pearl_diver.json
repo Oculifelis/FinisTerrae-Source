@@ -1,0 +1,24 @@
+{
+  "name": "Pearl Diver",
+  "description": "Bring the merchant three giant pearls from the shell crabs.",
+  "givers": [
+    "finisterrae:void_merchant"
+  ],
+  "objectives": [
+    {
+      "type": "collect",
+      "item": "finisterrae:giant_pearl",
+      "count": 3
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "finisterrae:void_gold",
+        "count": 3
+      }
+    ],
+    "xp": 40
+  },
+  "group": "finisterrae"
+}

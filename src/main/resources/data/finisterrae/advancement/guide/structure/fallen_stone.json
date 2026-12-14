@@ -1,0 +1,42 @@
+{
+  "criteria": {
+    "fallen_stone": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "finisterrae:fallen_stone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "fallen_stone_ember": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "finisterrae:fallen_stone_ember"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "fallen_stone",
+      "fallen_stone_ember"
+    ]
+  ]
+}

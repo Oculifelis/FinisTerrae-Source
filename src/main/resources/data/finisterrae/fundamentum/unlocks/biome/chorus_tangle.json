@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.chorus_tangle",
+  "description": "unlock.finisterrae.biome.chorus_tangle.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/chorus_tangle"
+    }
+  ]
+}

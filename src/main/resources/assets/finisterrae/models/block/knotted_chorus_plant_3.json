@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "finisterrae:block/knotted_chorus_plant_3"
+  }
+}

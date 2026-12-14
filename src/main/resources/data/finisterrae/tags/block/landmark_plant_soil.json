@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "#finisterrae:landmark_ground",
+    "finisterrae:pearlstone",
+    "finisterrae:driftstone",
+    "finisterrae:bloom_cap",
+    "finisterrae:chorus_pith",
+    "finisterrae:streaked_chalk",
+    "finisterrae:chorus_crag",
+    "finisterrae:fused_ash_glass",
+    "finisterrae:strata_stone",
+    "finisterrae:weathered_bone",
+    "finisterrae:ink_cap",
+    "finisterrae:sepia_shale",
+    "finisterrae:nacre",
+    "finisterrae:brine_crust",
+    "finisterrae:conch_shell",
+    "finisterrae:halo_stone",
+    "finisterrae:fallow_loam"
+  ]
+}

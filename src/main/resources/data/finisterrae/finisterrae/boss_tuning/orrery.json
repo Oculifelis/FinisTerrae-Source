@@ -1,0 +1,10 @@
+{
+  "respawn_minutes": 60,
+  "range": 28,
+  "bag": "finisterrae:orrery_bag",
+  "rings": 3,
+  "ring_health": 40,
+  "shard_interval_seconds": 4,
+  "shard_damage": 4,
+  "close_threat_distance": 4
+}

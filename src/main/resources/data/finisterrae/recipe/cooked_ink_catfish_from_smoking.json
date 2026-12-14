@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:ink_catfish",
+  "result": {
+    "id": "finisterrae:cooked_ink_catfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}
