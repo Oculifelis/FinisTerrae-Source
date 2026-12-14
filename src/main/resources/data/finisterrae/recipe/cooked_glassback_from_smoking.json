@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:glassback"
+  },
+  "result": {
+    "id": "finisterrae:cooked_glassback"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

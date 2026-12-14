@@ -1,0 +1,11 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/keepers_lantern_held"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "finisterrae:item/keepers_lantern_model"
+    }
+  }
+}

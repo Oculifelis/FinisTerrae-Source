@@ -1,0 +1,16 @@
+{
+  "type": "finisterrae:drift_landmark",
+  "biomes": "#finisterrae:has_structure/drift_wreck",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "design": "wreck_sunk",
+  "hull_length": 40,
+  "edge_search": 48,
+  "min_ground": 40,
+  "loot": {
+    "captain": "finisterrae:chests/drift_wreck_captain",
+    "hold": "finisterrae:chests/drift_wreck_hold",
+    "cargo": "finisterrae:chests/drift_wreck_cargo"
+  }
+}

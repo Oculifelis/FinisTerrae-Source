@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:ashen_reach",
+  "share": [
+    "minecraft:end_midlands",
+    "minecraft:end_barrens"
+  ],
+  "height": [
+    -0.21875,
+    0.25
+  ],
+  "weight": 0.25,
+  "side": "high",
+  "scale": 176,
+  "enabled": true
+}

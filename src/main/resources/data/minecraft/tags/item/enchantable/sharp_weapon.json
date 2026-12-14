@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:chorus_crook",
+    {
+      "id": "finisterrae:captains_cutlass",
+      "required": false
+    },
+    {
+      "id": "finisterrae:reliquary_mace",
+      "required": false
+    },
+    {
+      "id": "finisterrae:cinder_pick",
+      "required": false
+    }
+  ]
+}

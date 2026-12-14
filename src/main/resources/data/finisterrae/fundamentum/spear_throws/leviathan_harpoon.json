@@ -1,0 +1,7 @@
+{
+  "item": "finisterrae:leviathan_harpoon",
+  "damage": 9,
+  "velocity": 2.6,
+  "charge_ticks": 10,
+  "sneak": true
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:knotjaw"
+  },
+  "result": {
+    "id": "finisterrae:cooked_knotjaw"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

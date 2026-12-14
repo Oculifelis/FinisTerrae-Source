@@ -1,0 +1,19 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "finisterrae:chorus_tangle",
+    "top": {
+      "Name": "finisterrae:end_moss"
+    },
+    "under": {
+      "Name": "minecraft:end_stone"
+    },
+    "depth": 1,
+    "replace": [
+      "minecraft:end_stone"
+    ],
+    "coverage": 0.7,
+    "scale": 14,
+    "salt": 31
+  }
+}

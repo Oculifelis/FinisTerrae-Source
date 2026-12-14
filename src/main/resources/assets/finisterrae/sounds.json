@@ -1,0 +1,2181 @@
+{
+  "entity.chained_thrall.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.chained_thrall.ambient",
+    "sounds": [
+      "finisterrae:entity/chained_thrall/ambient_1",
+      "finisterrae:entity/chained_thrall/ambient_2",
+      "finisterrae:entity/chained_thrall/ambient_3"
+    ]
+  },
+  "entity.chained_thrall.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.chained_thrall.hurt",
+    "sounds": [
+      "finisterrae:entity/chained_thrall/hurt_1",
+      "finisterrae:entity/chained_thrall/hurt_2",
+      "finisterrae:entity/chained_thrall/hurt_3"
+    ]
+  },
+  "entity.chained_thrall.death": {
+    "subtitle": "subtitles.finisterrae.entity.chained_thrall.death",
+    "sounds": [
+      "finisterrae:entity/chained_thrall/death_1",
+      "finisterrae:entity/chained_thrall/death_2"
+    ]
+  },
+  "entity.chained_thrall.attack": {
+    "subtitle": "subtitles.finisterrae.entity.chained_thrall.attack",
+    "sounds": [
+      "finisterrae:entity/chained_thrall/attack_1",
+      "finisterrae:entity/chained_thrall/attack_2",
+      "finisterrae:entity/chained_thrall/attack_3"
+    ]
+  },
+  "entity.husk_knight.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.husk_knight.ambient",
+    "sounds": [
+      "finisterrae:entity/husk_knight/ambient_1",
+      "finisterrae:entity/husk_knight/ambient_2",
+      "finisterrae:entity/husk_knight/ambient_3"
+    ]
+  },
+  "entity.husk_knight.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.husk_knight.hurt",
+    "sounds": [
+      "finisterrae:entity/husk_knight/hurt_1",
+      "finisterrae:entity/husk_knight/hurt_2",
+      "finisterrae:entity/husk_knight/hurt_3"
+    ]
+  },
+  "entity.husk_knight.death": {
+    "subtitle": "subtitles.finisterrae.entity.husk_knight.death",
+    "sounds": [
+      "finisterrae:entity/husk_knight/death_1",
+      "finisterrae:entity/husk_knight/death_2"
+    ]
+  },
+  "entity.husk_knight.attack": {
+    "subtitle": "subtitles.finisterrae.entity.husk_knight.attack",
+    "sounds": [
+      "finisterrae:entity/husk_knight/attack_1",
+      "finisterrae:entity/husk_knight/attack_2",
+      "finisterrae:entity/husk_knight/attack_3"
+    ]
+  },
+  "entity.gloomshell.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.gloomshell.ambient",
+    "sounds": [
+      "finisterrae:entity/gloomshell/ambient_1",
+      "finisterrae:entity/gloomshell/ambient_2",
+      "finisterrae:entity/gloomshell/ambient_3"
+    ]
+  },
+  "entity.gloomshell.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.gloomshell.hurt",
+    "sounds": [
+      "finisterrae:entity/gloomshell/hurt_1",
+      "finisterrae:entity/gloomshell/hurt_2",
+      "finisterrae:entity/gloomshell/hurt_3"
+    ]
+  },
+  "entity.gloomshell.death": {
+    "subtitle": "subtitles.finisterrae.entity.gloomshell.death",
+    "sounds": [
+      "finisterrae:entity/gloomshell/death_1",
+      "finisterrae:entity/gloomshell/death_2"
+    ]
+  },
+  "entity.gloomshell.attack": {
+    "subtitle": "subtitles.finisterrae.entity.gloomshell.attack",
+    "sounds": [
+      "finisterrae:entity/gloomshell/attack_1",
+      "finisterrae:entity/gloomshell/attack_2",
+      "finisterrae:entity/gloomshell/attack_3"
+    ]
+  },
+  "entity.voidslate_sentinel.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_sentinel.ambient",
+    "sounds": [
+      "finisterrae:entity/voidslate_sentinel/ambient_1",
+      "finisterrae:entity/voidslate_sentinel/ambient_2",
+      "finisterrae:entity/voidslate_sentinel/ambient_3"
+    ]
+  },
+  "entity.voidslate_sentinel.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_sentinel.hurt",
+    "sounds": [
+      "finisterrae:entity/voidslate_sentinel/hurt_1",
+      "finisterrae:entity/voidslate_sentinel/hurt_2",
+      "finisterrae:entity/voidslate_sentinel/hurt_3"
+    ]
+  },
+  "entity.voidslate_sentinel.death": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_sentinel.death",
+    "sounds": [
+      "finisterrae:entity/voidslate_sentinel/death_1",
+      "finisterrae:entity/voidslate_sentinel/death_2"
+    ]
+  },
+  "entity.voidslate_sentinel.attack": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_sentinel.attack",
+    "sounds": [
+      "finisterrae:entity/voidslate_sentinel/attack_1",
+      "finisterrae:entity/voidslate_sentinel/attack_2",
+      "finisterrae:entity/voidslate_sentinel/attack_3"
+    ]
+  },
+  "entity.voidslate_beam_sentinel.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_beam_sentinel.ambient",
+    "sounds": [
+      "finisterrae:entity/voidslate_beam_sentinel/ambient_1",
+      "finisterrae:entity/voidslate_beam_sentinel/ambient_2",
+      "finisterrae:entity/voidslate_beam_sentinel/ambient_3"
+    ]
+  },
+  "entity.voidslate_beam_sentinel.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_beam_sentinel.hurt",
+    "sounds": [
+      "finisterrae:entity/voidslate_beam_sentinel/hurt_1",
+      "finisterrae:entity/voidslate_beam_sentinel/hurt_2",
+      "finisterrae:entity/voidslate_beam_sentinel/hurt_3"
+    ]
+  },
+  "entity.voidslate_beam_sentinel.death": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_beam_sentinel.death",
+    "sounds": [
+      "finisterrae:entity/voidslate_beam_sentinel/death_1",
+      "finisterrae:entity/voidslate_beam_sentinel/death_2"
+    ]
+  },
+  "entity.voidslate_beam_sentinel.charge": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_beam_sentinel.charge",
+    "sounds": [
+      "finisterrae:entity/voidslate_beam_sentinel/charge_1"
+    ]
+  },
+  "entity.voidslate_beam_sentinel.beam": {
+    "subtitle": "subtitles.finisterrae.entity.voidslate_beam_sentinel.beam",
+    "sounds": [
+      "finisterrae:entity/voidslate_beam_sentinel/beam_1",
+      "finisterrae:entity/voidslate_beam_sentinel/beam_2"
+    ]
+  },
+  "entity.chain_warden.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.chain_warden.ambient",
+    "sounds": [
+      "finisterrae:entity/chain_warden/ambient_1",
+      "finisterrae:entity/chain_warden/ambient_2",
+      "finisterrae:entity/chain_warden/ambient_3"
+    ]
+  },
+  "entity.chain_warden.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.chain_warden.hurt",
+    "sounds": [
+      "finisterrae:entity/chain_warden/hurt_1",
+      "finisterrae:entity/chain_warden/hurt_2",
+      "finisterrae:entity/chain_warden/hurt_3"
+    ]
+  },
+  "entity.chain_warden.death": {
+    "subtitle": "subtitles.finisterrae.entity.chain_warden.death",
+    "sounds": [
+      "finisterrae:entity/chain_warden/death_1",
+      "finisterrae:entity/chain_warden/death_2"
+    ]
+  },
+  "entity.chain_warden.attack": {
+    "subtitle": "subtitles.finisterrae.entity.chain_warden.attack",
+    "sounds": [
+      "finisterrae:entity/chain_warden/attack_1",
+      "finisterrae:entity/chain_warden/attack_2",
+      "finisterrae:entity/chain_warden/attack_3"
+    ]
+  },
+  "entity.reliquary_warden.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.reliquary_warden.ambient",
+    "sounds": [
+      "finisterrae:entity/reliquary_warden/ambient_1",
+      "finisterrae:entity/reliquary_warden/ambient_2",
+      "finisterrae:entity/reliquary_warden/ambient_3"
+    ]
+  },
+  "entity.reliquary_warden.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.reliquary_warden.hurt",
+    "sounds": [
+      "finisterrae:entity/reliquary_warden/hurt_1",
+      "finisterrae:entity/reliquary_warden/hurt_2",
+      "finisterrae:entity/reliquary_warden/hurt_3"
+    ]
+  },
+  "entity.reliquary_warden.death": {
+    "subtitle": "subtitles.finisterrae.entity.reliquary_warden.death",
+    "sounds": [
+      "finisterrae:entity/reliquary_warden/death_1",
+      "finisterrae:entity/reliquary_warden/death_2"
+    ]
+  },
+  "entity.reliquary_warden.attack": {
+    "subtitle": "subtitles.finisterrae.entity.reliquary_warden.attack",
+    "sounds": [
+      "finisterrae:entity/reliquary_warden/attack_1",
+      "finisterrae:entity/reliquary_warden/attack_2",
+      "finisterrae:entity/reliquary_warden/attack_3"
+    ]
+  },
+  "entity.orrery.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.orrery.ambient",
+    "sounds": [
+      "finisterrae:entity/orrery/ambient_1",
+      "finisterrae:entity/orrery/ambient_2",
+      "finisterrae:entity/orrery/ambient_3"
+    ]
+  },
+  "entity.orrery.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.orrery.hurt",
+    "sounds": [
+      "finisterrae:entity/orrery/hurt_1",
+      "finisterrae:entity/orrery/hurt_2",
+      "finisterrae:entity/orrery/hurt_3"
+    ]
+  },
+  "entity.orrery.death": {
+    "subtitle": "subtitles.finisterrae.entity.orrery.death",
+    "sounds": [
+      "finisterrae:entity/orrery/death_1",
+      "finisterrae:entity/orrery/death_2"
+    ]
+  },
+  "entity.orrery.ring_break": {
+    "subtitle": "subtitles.finisterrae.entity.orrery.ring_break",
+    "sounds": [
+      "finisterrae:entity/orrery/ring_break_1",
+      "finisterrae:entity/orrery/ring_break_2",
+      "finisterrae:entity/orrery/ring_break_3"
+    ]
+  },
+  "entity.orrery.ring_hit": {
+    "subtitle": "subtitles.finisterrae.entity.orrery.ring_hit",
+    "sounds": [
+      "finisterrae:entity/orrery/ring_hit_1",
+      "finisterrae:entity/orrery/ring_hit_2",
+      "finisterrae:entity/orrery/ring_hit_3"
+    ]
+  },
+  "entity.citadel.bolt": {
+    "subtitle": "subtitles.finisterrae.entity.citadel.bolt",
+    "sounds": [
+      "finisterrae:entity/citadel/bolt_1",
+      "finisterrae:entity/citadel/bolt_2",
+      "finisterrae:entity/citadel/bolt_3"
+    ]
+  },
+  "entity.citadel.summon": {
+    "subtitle": "subtitles.finisterrae.entity.citadel.summon",
+    "sounds": [
+      "finisterrae:entity/citadel/summon_1",
+      "finisterrae:entity/citadel/summon_2"
+    ]
+  },
+  "entity.citadel.chain_snap": {
+    "subtitle": "subtitles.finisterrae.entity.citadel.chain_snap",
+    "sounds": [
+      "finisterrae:entity/citadel/chain_snap_1",
+      "finisterrae:entity/citadel/chain_snap_2",
+      "finisterrae:entity/citadel/chain_snap_3"
+    ]
+  },
+  "entity.citadel.chime": {
+    "subtitle": "subtitles.finisterrae.entity.citadel.chime",
+    "sounds": [
+      "finisterrae:entity/citadel/chime_1",
+      "finisterrae:entity/citadel/chime_2",
+      "finisterrae:entity/citadel/chime_3"
+    ]
+  },
+  "entity.citadel.chain_call": {
+    "subtitle": "subtitles.finisterrae.entity.citadel.chain_call",
+    "sounds": [
+      "finisterrae:entity/citadel/chain_call_1",
+      "finisterrae:entity/citadel/chain_call_2"
+    ]
+  },
+  "entity.nacre_crab.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.nacre_crab.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/nacre_crab/ambient_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/nacre_crab/ambient_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/nacre_crab/ambient_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.nacre_crab.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.nacre_crab.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/nacre_crab/hurt_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/nacre_crab/hurt_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/nacre_crab/hurt_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.nacre_crab.death": {
+    "subtitle": "subtitles.finisterrae.entity.nacre_crab.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/nacre_crab/death_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/nacre_crab/death_2",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.vertebra_crab.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.vertebra_crab.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.vertebra_crab.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.vertebra_crab.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.vertebra_crab.death": {
+    "subtitle": "subtitles.finisterrae.entity.vertebra_crab.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/death_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/death_2",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.bell_jelly.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.bell_jelly.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bell_jelly/ambient_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/bell_jelly/ambient_2",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/bell_jelly/ambient_3",
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.bell_jelly.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.bell_jelly.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bell_jelly/hurt_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/bell_jelly/hurt_2",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/bell_jelly/hurt_3",
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.bell_jelly.death": {
+    "subtitle": "subtitles.finisterrae.entity.bell_jelly.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bell_jelly/death_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/bell_jelly/death_2",
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.bone_moth.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.bone_moth.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.bone_moth.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.bone_moth.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.bone_moth.death": {
+    "subtitle": "subtitles.finisterrae.entity.bone_moth.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/death_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/death_2",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.glow_ink_squid.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.glow_ink_squid.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/glow_ink_squid/ambient_1",
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/glow_ink_squid/ambient_2",
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/glow_ink_squid/ambient_3",
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.glow_ink_squid.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.glow_ink_squid.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/glow_ink_squid/hurt_1",
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/glow_ink_squid/hurt_2",
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/glow_ink_squid/hurt_3",
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.glow_ink_squid.death": {
+    "subtitle": "subtitles.finisterrae.entity.glow_ink_squid.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/glow_ink_squid/death_1",
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/glow_ink_squid/death_2",
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.marrow_mite.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.marrow_mite.ambient",
+    "sounds": [
+      "finisterrae:entity/marrow_mite/ambient_1",
+      "finisterrae:entity/marrow_mite/ambient_2",
+      "finisterrae:entity/marrow_mite/ambient_3"
+    ]
+  },
+  "entity.marrow_mite.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.marrow_mite.hurt",
+    "sounds": [
+      "finisterrae:entity/marrow_mite/hurt_1",
+      "finisterrae:entity/marrow_mite/hurt_2",
+      "finisterrae:entity/marrow_mite/hurt_3"
+    ]
+  },
+  "entity.marrow_mite.death": {
+    "subtitle": "subtitles.finisterrae.entity.marrow_mite.death",
+    "sounds": [
+      "finisterrae:entity/marrow_mite/death_1",
+      "finisterrae:entity/marrow_mite/death_2"
+    ]
+  },
+  "entity.marrow_mite.attack": {
+    "subtitle": "subtitles.finisterrae.entity.marrow_mite.attack",
+    "sounds": [
+      "finisterrae:entity/marrow_mite/attack_1",
+      "finisterrae:entity/marrow_mite/attack_2",
+      "finisterrae:entity/marrow_mite/attack_3"
+    ]
+  },
+  "entity.shore_skitter.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.shore_skitter.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/shore_skitter/ambient_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/shore_skitter/ambient_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/shore_skitter/ambient_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.shore_skitter.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.shore_skitter.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/shore_skitter/hurt_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/shore_skitter/hurt_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/shore_skitter/hurt_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.shore_skitter.death": {
+    "subtitle": "subtitles.finisterrae.entity.shore_skitter.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/shore_skitter/death_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/shore_skitter/death_2",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.void_louse.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_louse.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/ambient_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/void_louse/ambient_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/void_louse/ambient_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.void_louse.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_louse.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/hurt_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/void_louse/hurt_2",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/void_louse/hurt_3",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.void_louse.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_louse.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/death_1",
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/void_louse/death_2",
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.void_fish.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_fish.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_fish/ambient_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/void_fish/ambient_2",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/void_fish/ambient_3",
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.void_fish.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_fish.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_fish/hurt_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/void_fish/hurt_2",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/void_fish/hurt_3",
+        "volume": 0.5
+      }
+    ]
+  },
+  "entity.void_fish.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_fish.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_fish/death_1",
+        "volume": 0.5
+      },
+      {
+        "name": "finisterrae:entity/void_fish/death_2",
+        "volume": 0.5
+      }
+    ]
+  },
+  "item.void_fish_bucket.fill": {
+    "subtitle": "subtitles.finisterrae.item.void_fish_bucket.fill",
+    "sounds": [
+      "finisterrae:item/void_fish_bucket/fill_1",
+      "finisterrae:item/void_fish_bucket/fill_2",
+      "finisterrae:item/void_fish_bucket/fill_3"
+    ]
+  },
+  "item.void_fish_bucket.empty": {
+    "subtitle": "subtitles.finisterrae.item.void_fish_bucket.empty",
+    "sounds": [
+      "finisterrae:item/void_fish_bucket/empty_1",
+      "finisterrae:item/void_fish_bucket/empty_2",
+      "finisterrae:item/void_fish_bucket/empty_3"
+    ]
+  },
+  "entity.drift_ray.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.drift_ray.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/drift_ray/ambient_1",
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/drift_ray/ambient_2",
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/drift_ray/ambient_3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.drift_ray.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.drift_ray.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/drift_ray/hurt_1",
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/drift_ray/hurt_2",
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/drift_ray/hurt_3",
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.drift_ray.death": {
+    "subtitle": "subtitles.finisterrae.entity.drift_ray.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/drift_ray/death_1",
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/drift_ray/death_2",
+        "volume": 0.8
+      }
+    ]
+  },
+  "entity.drift_ray.take": {
+    "subtitle": "subtitles.finisterrae.entity.drift_ray.take",
+    "sounds": [
+      "finisterrae:entity/drift_ray/take_1",
+      "finisterrae:entity/drift_ray/take_2",
+      "finisterrae:entity/drift_ray/take_3"
+    ]
+  },
+  "entity.drift_ray.drink": {
+    "subtitle": "subtitles.finisterrae.entity.drift_ray.drink",
+    "sounds": [
+      "finisterrae:entity/drift_ray/drink_1"
+    ]
+  },
+  "entity.veilwing.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.veilwing.ambient",
+    "sounds": [
+      "finisterrae:entity/veilwing/ambient_1",
+      "finisterrae:entity/veilwing/ambient_2",
+      "finisterrae:entity/veilwing/ambient_3"
+    ]
+  },
+  "entity.veilwing.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.veilwing.hurt",
+    "sounds": [
+      "finisterrae:entity/veilwing/hurt_1",
+      "finisterrae:entity/veilwing/hurt_2",
+      "finisterrae:entity/veilwing/hurt_3"
+    ]
+  },
+  "entity.veilwing.death": {
+    "subtitle": "subtitles.finisterrae.entity.veilwing.death",
+    "sounds": [
+      "finisterrae:entity/veilwing/death_1",
+      "finisterrae:entity/veilwing/death_2"
+    ]
+  },
+  "entity.rimhook.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.rimhook.ambient",
+    "sounds": [
+      "finisterrae:entity/rimhook/ambient_1",
+      "finisterrae:entity/rimhook/ambient_2",
+      "finisterrae:entity/rimhook/ambient_3"
+    ]
+  },
+  "entity.rimhook.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.rimhook.hurt",
+    "sounds": [
+      "finisterrae:entity/rimhook/hurt_1",
+      "finisterrae:entity/rimhook/hurt_2",
+      "finisterrae:entity/rimhook/hurt_3"
+    ]
+  },
+  "entity.rimhook.death": {
+    "subtitle": "subtitles.finisterrae.entity.rimhook.death",
+    "sounds": [
+      "finisterrae:entity/rimhook/death_1",
+      "finisterrae:entity/rimhook/death_2"
+    ]
+  },
+  "entity.rimhook.attack": {
+    "subtitle": "subtitles.finisterrae.entity.rimhook.attack",
+    "sounds": [
+      "finisterrae:entity/rimhook/attack_1",
+      "finisterrae:entity/rimhook/attack_2",
+      "finisterrae:entity/rimhook/attack_3"
+    ]
+  },
+  "entity.rune_wisp.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.rune_wisp.ambient",
+    "sounds": [
+      "finisterrae:entity/rune_wisp/ambient_1",
+      "finisterrae:entity/rune_wisp/ambient_2",
+      "finisterrae:entity/rune_wisp/ambient_3"
+    ]
+  },
+  "entity.rune_wisp.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.rune_wisp.hurt",
+    "sounds": [
+      "finisterrae:entity/rune_wisp/hurt_1",
+      "finisterrae:entity/rune_wisp/hurt_2",
+      "finisterrae:entity/rune_wisp/hurt_3"
+    ]
+  },
+  "entity.rune_wisp.death": {
+    "subtitle": "subtitles.finisterrae.entity.rune_wisp.death",
+    "sounds": [
+      "finisterrae:entity/rune_wisp/death_1",
+      "finisterrae:entity/rune_wisp/death_2"
+    ]
+  },
+  "entity.rune_wisp.shoot": {
+    "subtitle": "subtitles.finisterrae.entity.rune_wisp.shoot",
+    "sounds": [
+      "finisterrae:entity/rune_wisp/shoot_1",
+      "finisterrae:entity/rune_wisp/shoot_2",
+      "finisterrae:entity/rune_wisp/shoot_3"
+    ]
+  },
+  "entity.rift_narwhal.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.ambient",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/ambient_1",
+      "finisterrae:entity/rift_narwhal/ambient_2",
+      "finisterrae:entity/rift_narwhal/ambient_3"
+    ]
+  },
+  "entity.rift_narwhal.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.hurt",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/hurt_1",
+      "finisterrae:entity/rift_narwhal/hurt_2",
+      "finisterrae:entity/rift_narwhal/hurt_3"
+    ]
+  },
+  "entity.rift_narwhal.death": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.death",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/death_1",
+      "finisterrae:entity/rift_narwhal/death_2"
+    ]
+  },
+  "entity.rift_narwhal.attack": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.attack",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/attack_1",
+      "finisterrae:entity/rift_narwhal/attack_2",
+      "finisterrae:entity/rift_narwhal/attack_3"
+    ]
+  },
+  "entity.rift_narwhal.charge": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.charge",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/charge_1",
+      "finisterrae:entity/rift_narwhal/charge_2",
+      "finisterrae:entity/rift_narwhal/charge_3"
+    ]
+  },
+  "entity.rift_narwhal.take": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.take",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/take_1",
+      "finisterrae:entity/rift_narwhal/take_2",
+      "finisterrae:entity/rift_narwhal/take_3"
+    ]
+  },
+  "entity.rift_narwhal.blink": {
+    "subtitle": "subtitles.finisterrae.entity.rift_narwhal.blink",
+    "sounds": [
+      "finisterrae:entity/rift_narwhal/blink_1",
+      "finisterrae:entity/rift_narwhal/blink_2"
+    ]
+  },
+  "entity.void_serpent.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.ambient",
+    "sounds": [
+      "finisterrae:entity/void_serpent/ambient_1",
+      "finisterrae:entity/void_serpent/ambient_2",
+      "finisterrae:entity/void_serpent/ambient_3"
+    ]
+  },
+  "entity.void_serpent.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.hurt",
+    "sounds": [
+      "finisterrae:entity/void_serpent/hurt_1",
+      "finisterrae:entity/void_serpent/hurt_2",
+      "finisterrae:entity/void_serpent/hurt_3"
+    ]
+  },
+  "entity.void_serpent.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.death",
+    "sounds": [
+      "finisterrae:entity/void_serpent/death_1",
+      "finisterrae:entity/void_serpent/death_2"
+    ]
+  },
+  "entity.void_serpent.roar": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.roar",
+    "sounds": [
+      "finisterrae:entity/void_serpent/roar_1",
+      "finisterrae:entity/void_serpent/roar_2",
+      "finisterrae:entity/void_serpent/roar_3"
+    ]
+  },
+  "entity.void_serpent.swoop": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.swoop",
+    "sounds": [
+      "finisterrae:entity/void_serpent/swoop_1",
+      "finisterrae:entity/void_serpent/swoop_2",
+      "finisterrae:entity/void_serpent/swoop_3"
+    ]
+  },
+  "entity.void_serpent.bite": {
+    "subtitle": "subtitles.finisterrae.entity.void_serpent.bite",
+    "sounds": [
+      "finisterrae:entity/void_serpent/bite_1",
+      "finisterrae:entity/void_serpent/bite_2"
+    ]
+  },
+  "entity.outer_coil.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.outer_coil.ambient",
+    "sounds": [
+      "finisterrae:entity/outer_coil/ambient_1",
+      "finisterrae:entity/outer_coil/ambient_2",
+      "finisterrae:entity/outer_coil/ambient_3"
+    ]
+  },
+  "entity.outer_coil.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.outer_coil.hurt",
+    "sounds": [
+      "finisterrae:entity/outer_coil/hurt_1",
+      "finisterrae:entity/outer_coil/hurt_2",
+      "finisterrae:entity/outer_coil/hurt_3"
+    ]
+  },
+  "entity.outer_coil.death": {
+    "subtitle": "subtitles.finisterrae.entity.outer_coil.death",
+    "sounds": [
+      "finisterrae:entity/outer_coil/death_1",
+      "finisterrae:entity/outer_coil/death_2"
+    ]
+  },
+  "entity.outer_coil.roar": {
+    "subtitle": "subtitles.finisterrae.entity.outer_coil.roar",
+    "sounds": [
+      "finisterrae:entity/outer_coil/roar_1",
+      "finisterrae:entity/outer_coil/roar_2"
+    ]
+  },
+  "entity.outer_coil.bite": {
+    "subtitle": "subtitles.finisterrae.entity.outer_coil.bite",
+    "sounds": [
+      "finisterrae:entity/outer_coil/bite_1",
+      "finisterrae:entity/outer_coil/bite_2"
+    ]
+  },
+  "entity.void_hunter.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_hunter.ambient",
+    "sounds": [
+      "finisterrae:entity/void_hunter/ambient_1",
+      "finisterrae:entity/void_hunter/ambient_2",
+      "finisterrae:entity/void_hunter/ambient_3"
+    ]
+  },
+  "entity.void_hunter.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_hunter.hurt",
+    "sounds": [
+      "finisterrae:entity/void_hunter/hurt_1",
+      "finisterrae:entity/void_hunter/hurt_2",
+      "finisterrae:entity/void_hunter/hurt_3"
+    ]
+  },
+  "entity.void_hunter.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_hunter.death",
+    "sounds": [
+      "finisterrae:entity/void_hunter/death_1",
+      "finisterrae:entity/void_hunter/death_2"
+    ]
+  },
+  "entity.void_leviathan.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_leviathan.ambient",
+    "sounds": [
+      "finisterrae:entity/void_leviathan/ambient_1",
+      "finisterrae:entity/void_leviathan/ambient_2",
+      "finisterrae:entity/void_leviathan/ambient_3"
+    ]
+  },
+  "entity.void_leviathan.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_leviathan.hurt",
+    "sounds": [
+      "finisterrae:entity/void_leviathan/hurt_1",
+      "finisterrae:entity/void_leviathan/hurt_2",
+      "finisterrae:entity/void_leviathan/hurt_3"
+    ]
+  },
+  "entity.void_leviathan.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_leviathan.death",
+    "sounds": [
+      "finisterrae:entity/void_leviathan/death_1",
+      "finisterrae:entity/void_leviathan/death_2"
+    ]
+  },
+  "entity.void_shell.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_shell.ambient",
+    "sounds": [
+      "finisterrae:entity/void_shell/ambient_1",
+      "finisterrae:entity/void_shell/ambient_2",
+      "finisterrae:entity/void_shell/ambient_3"
+    ]
+  },
+  "entity.void_shell.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_shell.hurt",
+    "sounds": [
+      "finisterrae:entity/void_shell/hurt_1",
+      "finisterrae:entity/void_shell/hurt_2",
+      "finisterrae:entity/void_shell/hurt_3"
+    ]
+  },
+  "entity.void_shell.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_shell.death",
+    "sounds": [
+      "finisterrae:entity/void_shell/death_1",
+      "finisterrae:entity/void_shell/death_2"
+    ]
+  },
+  "entity.void_boss.shatter": {
+    "subtitle": "subtitles.finisterrae.entity.void_boss.shatter",
+    "sounds": [
+      "finisterrae:entity/void_boss/shatter_1",
+      "finisterrae:entity/void_boss/shatter_2"
+    ]
+  },
+  "entity.void_boss.curse": {
+    "subtitle": "subtitles.finisterrae.entity.void_boss.curse",
+    "sounds": [
+      "finisterrae:entity/void_boss/curse_1",
+      "finisterrae:entity/void_boss/curse_2"
+    ]
+  },
+  "entity.void_hunter.call": {
+    "subtitle": "subtitles.finisterrae.entity.void_hunter.call",
+    "sounds": [
+      "finisterrae:entity/void_hunter/call_1",
+      "finisterrae:entity/void_hunter/call_2",
+      "finisterrae:entity/void_hunter/call_3"
+    ]
+  },
+  "entity.void_leviathan.curse": {
+    "subtitle": "subtitles.finisterrae.entity.void_leviathan.curse",
+    "sounds": [
+      "finisterrae:entity/void_leviathan/curse_1",
+      "finisterrae:entity/void_leviathan/curse_2"
+    ]
+  },
+  "entity.void_shell.retrieve": {
+    "subtitle": "subtitles.finisterrae.entity.void_shell.retrieve",
+    "sounds": [
+      "finisterrae:entity/void_shell/retrieve_1",
+      "finisterrae:entity/void_shell/retrieve_2"
+    ]
+  },
+  "entity.void_shell.call": {
+    "subtitle": "subtitles.finisterrae.entity.void_shell.call",
+    "sounds": [
+      "finisterrae:entity/void_shell/call_1",
+      "finisterrae:entity/void_shell/call_2"
+    ]
+  },
+  "entity.shulker_golem.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.ambient",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/ambient_1",
+      "finisterrae:entity/shulker_golem/ambient_2",
+      "finisterrae:entity/shulker_golem/ambient_3"
+    ]
+  },
+  "entity.shulker_golem.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.hurt",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/hurt_1",
+      "finisterrae:entity/shulker_golem/hurt_2",
+      "finisterrae:entity/shulker_golem/hurt_3"
+    ]
+  },
+  "entity.shulker_golem.death": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.death",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/death_1",
+      "finisterrae:entity/shulker_golem/death_2"
+    ]
+  },
+  "entity.shulker_golem.hurt_closed": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.hurt_closed",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/hurt_closed_1",
+      "finisterrae:entity/shulker_golem/hurt_closed_2",
+      "finisterrae:entity/shulker_golem/hurt_closed_3"
+    ]
+  },
+  "entity.shulker_golem.open": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.open",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/open_1",
+      "finisterrae:entity/shulker_golem/open_2"
+    ]
+  },
+  "entity.shulker_golem.close": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.close",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/close_1",
+      "finisterrae:entity/shulker_golem/close_2"
+    ]
+  },
+  "entity.shulker_golem.shoot": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.shoot",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/shoot_1",
+      "finisterrae:entity/shulker_golem/shoot_2",
+      "finisterrae:entity/shulker_golem/shoot_3"
+    ]
+  },
+  "entity.shulker_golem.slam": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.slam",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/slam_1",
+      "finisterrae:entity/shulker_golem/slam_2"
+    ]
+  },
+  "entity.shulker_golem.land": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.land",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/land_1"
+    ]
+  },
+  "entity.shulker_golem.power_up": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.power_up",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/power_up_1"
+    ]
+  },
+  "entity.shulker_golem.power_select": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.power_select",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/power_select_1",
+      "finisterrae:entity/shulker_golem/power_select_2"
+    ]
+  },
+  "entity.shulker_golem.power_down": {
+    "subtitle": "subtitles.finisterrae.entity.shulker_golem.power_down",
+    "sounds": [
+      "finisterrae:entity/shulker_golem/power_down_1"
+    ]
+  },
+  "entity.bone_deckhand.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.bone_deckhand.ambient",
+    "sounds": [
+      "finisterrae:entity/bone_deckhand/ambient_1",
+      "finisterrae:entity/bone_deckhand/ambient_2",
+      "finisterrae:entity/bone_deckhand/ambient_3"
+    ]
+  },
+  "entity.bone_deckhand.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.bone_deckhand.hurt",
+    "sounds": [
+      "finisterrae:entity/bone_deckhand/hurt_1",
+      "finisterrae:entity/bone_deckhand/hurt_2",
+      "finisterrae:entity/bone_deckhand/hurt_3"
+    ]
+  },
+  "entity.bone_deckhand.death": {
+    "subtitle": "subtitles.finisterrae.entity.bone_deckhand.death",
+    "sounds": [
+      "finisterrae:entity/bone_deckhand/death_1",
+      "finisterrae:entity/bone_deckhand/death_2"
+    ]
+  },
+  "entity.bone_deckhand.attack": {
+    "subtitle": "subtitles.finisterrae.entity.bone_deckhand.attack",
+    "sounds": [
+      "finisterrae:entity/bone_deckhand/attack_1",
+      "finisterrae:entity/bone_deckhand/attack_2",
+      "finisterrae:entity/bone_deckhand/attack_3"
+    ]
+  },
+  "entity.deckhand_shade.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.deckhand_shade.ambient",
+    "sounds": [
+      "finisterrae:entity/deckhand_shade/ambient_1",
+      "finisterrae:entity/deckhand_shade/ambient_2",
+      "finisterrae:entity/deckhand_shade/ambient_3"
+    ]
+  },
+  "entity.deckhand_shade.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.deckhand_shade.hurt",
+    "sounds": [
+      "finisterrae:entity/deckhand_shade/hurt_1",
+      "finisterrae:entity/deckhand_shade/hurt_2",
+      "finisterrae:entity/deckhand_shade/hurt_3"
+    ]
+  },
+  "entity.deckhand_shade.death": {
+    "subtitle": "subtitles.finisterrae.entity.deckhand_shade.death",
+    "sounds": [
+      "finisterrae:entity/deckhand_shade/death_1",
+      "finisterrae:entity/deckhand_shade/death_2"
+    ]
+  },
+  "entity.deckhand_shade.attack": {
+    "subtitle": "subtitles.finisterrae.entity.deckhand_shade.attack",
+    "sounds": [
+      "finisterrae:entity/deckhand_shade/attack_1",
+      "finisterrae:entity/deckhand_shade/attack_2",
+      "finisterrae:entity/deckhand_shade/attack_3"
+    ]
+  },
+  "entity.lantern_wisp.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.lantern_wisp.ambient",
+    "sounds": [
+      "finisterrae:entity/lantern_wisp/ambient_1",
+      "finisterrae:entity/lantern_wisp/ambient_2",
+      "finisterrae:entity/lantern_wisp/ambient_3"
+    ]
+  },
+  "entity.lantern_wisp.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.lantern_wisp.hurt",
+    "sounds": [
+      "finisterrae:entity/lantern_wisp/hurt_1",
+      "finisterrae:entity/lantern_wisp/hurt_2",
+      "finisterrae:entity/lantern_wisp/hurt_3"
+    ]
+  },
+  "entity.lantern_wisp.death": {
+    "subtitle": "subtitles.finisterrae.entity.lantern_wisp.death",
+    "sounds": [
+      "finisterrae:entity/lantern_wisp/death_1",
+      "finisterrae:entity/lantern_wisp/death_2"
+    ]
+  },
+  "entity.lantern_wisp.shoot": {
+    "subtitle": "subtitles.finisterrae.entity.lantern_wisp.shoot",
+    "sounds": [
+      "finisterrae:entity/lantern_wisp/shoot_1",
+      "finisterrae:entity/lantern_wisp/shoot_2",
+      "finisterrae:entity/lantern_wisp/shoot_3"
+    ]
+  },
+  "entity.pale_wraith_captain.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.ambient",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/ambient_1",
+      "finisterrae:entity/pale_wraith_captain/ambient_2",
+      "finisterrae:entity/pale_wraith_captain/ambient_3"
+    ]
+  },
+  "entity.pale_wraith_captain.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.hurt",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/hurt_1",
+      "finisterrae:entity/pale_wraith_captain/hurt_2",
+      "finisterrae:entity/pale_wraith_captain/hurt_3"
+    ]
+  },
+  "entity.pale_wraith_captain.death": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.death",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/death_1",
+      "finisterrae:entity/pale_wraith_captain/death_2"
+    ]
+  },
+  "entity.pale_wraith_captain.attack": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.attack",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/attack_1",
+      "finisterrae:entity/pale_wraith_captain/attack_2",
+      "finisterrae:entity/pale_wraith_captain/attack_3"
+    ]
+  },
+  "entity.pale_wraith_captain.hook": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.hook",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/hook_1",
+      "finisterrae:entity/pale_wraith_captain/hook_2"
+    ]
+  },
+  "entity.pale_wraith_captain.cannon_call": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.cannon_call",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/cannon_call_1",
+      "finisterrae:entity/pale_wraith_captain/cannon_call_2"
+    ]
+  },
+  "entity.pale_wraith_captain.cannon_fire": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.cannon_fire",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/cannon_fire_1",
+      "finisterrae:entity/pale_wraith_captain/cannon_fire_2",
+      "finisterrae:entity/pale_wraith_captain/cannon_fire_3"
+    ]
+  },
+  "entity.pale_wraith_captain.tail": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.tail",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/tail_1",
+      "finisterrae:entity/pale_wraith_captain/tail_2",
+      "finisterrae:entity/pale_wraith_captain/tail_3"
+    ]
+  },
+  "entity.pale_wraith_captain.sink": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.sink",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/sink_1",
+      "finisterrae:entity/pale_wraith_captain/sink_2"
+    ]
+  },
+  "entity.pale_wraith_captain.chains": {
+    "subtitle": "subtitles.finisterrae.entity.pale_wraith_captain.chains",
+    "sounds": [
+      "finisterrae:entity/pale_wraith_captain/chains_1",
+      "finisterrae:entity/pale_wraith_captain/chains_2",
+      "finisterrae:entity/pale_wraith_captain/chains_3"
+    ]
+  },
+  "entity.ghost_ship.dock": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.dock",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/dock_1",
+      "finisterrae:entity/ghost_ship/dock_2"
+    ]
+  },
+  "entity.ghost_ship.creak": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.creak",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/creak_1",
+      "finisterrae:entity/ghost_ship/creak_2",
+      "finisterrae:entity/ghost_ship/creak_3"
+    ]
+  },
+  "entity.ghost_ship.captain_rise": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.captain_rise",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/captain_rise_1"
+    ]
+  },
+  "entity.ghost_ship.crew_rise": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.crew_rise",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/crew_rise_1",
+      "finisterrae:entity/ghost_ship/crew_rise_2",
+      "finisterrae:entity/ghost_ship/crew_rise_3"
+    ]
+  },
+  "entity.ghost_ship.list": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.list",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/list_1",
+      "finisterrae:entity/ghost_ship/list_2"
+    ]
+  },
+  "entity.ghost_ship.sink": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.sink",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/sink_1",
+      "finisterrae:entity/ghost_ship/sink_2"
+    ]
+  },
+  "entity.ghost_ship.hold_appear": {
+    "subtitle": "subtitles.finisterrae.entity.ghost_ship.hold_appear",
+    "sounds": [
+      "finisterrae:entity/ghost_ship/hold_appear_1"
+    ]
+  },
+  "entity.rift.wave": {
+    "subtitle": "subtitles.finisterrae.entity.rift.wave",
+    "sounds": [
+      "finisterrae:entity/rift/wave_1"
+    ]
+  },
+  "entity.rift.close": {
+    "subtitle": "subtitles.finisterrae.entity.rift.close",
+    "sounds": [
+      "finisterrae:entity/rift/close_1"
+    ]
+  },
+  "entity.void_merchant.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.ambient",
+    "sounds": [
+      "finisterrae:entity/void_merchant/ambient_1",
+      "finisterrae:entity/void_merchant/ambient_2"
+    ]
+  },
+  "entity.void_merchant.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.hurt",
+    "sounds": [
+      "finisterrae:entity/void_merchant/hurt_1",
+      "finisterrae:entity/void_merchant/hurt_2"
+    ]
+  },
+  "entity.void_merchant.death": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.death",
+    "sounds": [
+      "finisterrae:entity/void_merchant/death_1",
+      "finisterrae:entity/void_merchant/death_2"
+    ]
+  },
+  "entity.void_merchant.yes": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.yes",
+    "sounds": [
+      "finisterrae:entity/void_merchant/yes_1",
+      "finisterrae:entity/void_merchant/yes_2",
+      "finisterrae:entity/void_merchant/yes_3"
+    ]
+  },
+  "entity.void_merchant.no": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.no",
+    "sounds": [
+      "finisterrae:entity/void_merchant/no_1",
+      "finisterrae:entity/void_merchant/no_2",
+      "finisterrae:entity/void_merchant/no_3"
+    ]
+  },
+  "entity.void_merchant.trade": {
+    "subtitle": "subtitles.finisterrae.entity.void_merchant.trade",
+    "sounds": [
+      "finisterrae:entity/void_merchant/trade_1",
+      "finisterrae:entity/void_merchant/trade_2",
+      "finisterrae:entity/void_merchant/trade_3"
+    ]
+  },
+  "block.void_brine.fill": {
+    "subtitle": "subtitles.finisterrae.block.void_brine.fill",
+    "sounds": [
+      "finisterrae:block/void_brine/fill_1",
+      "finisterrae:block/void_brine/fill_2",
+      "finisterrae:block/void_brine/fill_3"
+    ]
+  },
+  "block.void_brine.empty": {
+    "subtitle": "subtitles.finisterrae.block.void_brine.empty",
+    "sounds": [
+      "finisterrae:block/void_brine/empty_1",
+      "finisterrae:block/void_brine/empty_2",
+      "finisterrae:block/void_brine/empty_3"
+    ]
+  },
+  "block.lighthouse_wick.resonate": {
+    "subtitle": "subtitles.finisterrae.block.lighthouse_wick.resonate",
+    "sounds": [
+      "finisterrae:block/lighthouse_wick/resonate_1",
+      "finisterrae:block/lighthouse_wick/resonate_2",
+      "finisterrae:block/lighthouse_wick/resonate_3"
+    ]
+  },
+  "block.lighthouse_wick.ignite": {
+    "subtitle": "subtitles.finisterrae.block.lighthouse_wick.ignite",
+    "sounds": [
+      "finisterrae:block/lighthouse_wick/ignite_1"
+    ]
+  },
+  "block.lighthouse_wick.summon": {
+    "subtitle": "subtitles.finisterrae.block.lighthouse_wick.summon",
+    "sounds": [
+      "finisterrae:block/lighthouse_wick/summon_1"
+    ]
+  },
+  "block.anchor_stone.charge": {
+    "subtitle": "subtitles.finisterrae.block.anchor_stone.charge",
+    "sounds": [
+      "finisterrae:block/anchor_stone/charge_1",
+      "finisterrae:block/anchor_stone/charge_2",
+      "finisterrae:block/anchor_stone/charge_3"
+    ]
+  },
+  "block.anchor_stone.burst": {
+    "subtitle": "subtitles.finisterrae.block.anchor_stone.burst",
+    "sounds": [
+      "finisterrae:block/anchor_stone/burst_1",
+      "finisterrae:block/anchor_stone/burst_2",
+      "finisterrae:block/anchor_stone/burst_3"
+    ]
+  },
+  "block.seal_socket.fill": {
+    "subtitle": "subtitles.finisterrae.block.seal_socket.fill",
+    "sounds": [
+      "finisterrae:block/seal_socket/fill_1",
+      "finisterrae:block/seal_socket/fill_2",
+      "finisterrae:block/seal_socket/fill_3"
+    ]
+  },
+  "block.seal_socket.open": {
+    "subtitle": "subtitles.finisterrae.block.seal_socket.open",
+    "sounds": [
+      "finisterrae:block/seal_socket/open_1"
+    ]
+  },
+  "block.lift_pad.use": {
+    "subtitle": "subtitles.finisterrae.block.lift_pad.use",
+    "sounds": [
+      "finisterrae:block/lift_pad/use_1",
+      "finisterrae:block/lift_pad/use_2"
+    ]
+  },
+  "block.ship_soul_lantern.release": {
+    "subtitle": "subtitles.finisterrae.block.ship_soul_lantern.release",
+    "sounds": [
+      "finisterrae:block/ship_soul_lantern/release_1",
+      "finisterrae:block/ship_soul_lantern/release_2",
+      "finisterrae:block/ship_soul_lantern/release_3"
+    ]
+  },
+  "block.scorch.pour": {
+    "subtitle": "subtitles.finisterrae.block.scorch.pour",
+    "sounds": [
+      "finisterrae:block/scorch/pour_1",
+      "finisterrae:block/scorch/pour_2"
+    ]
+  },
+  "block.scorch.ignite": {
+    "subtitle": "subtitles.finisterrae.block.scorch.ignite",
+    "sounds": [
+      "finisterrae:block/scorch/ignite_1",
+      "finisterrae:block/scorch/ignite_2"
+    ]
+  },
+  "block.void_oil.brew": {
+    "subtitle": "subtitles.finisterrae.block.void_oil.brew",
+    "sounds": [
+      "finisterrae:block/void_oil/brew_1",
+      "finisterrae:block/void_oil/brew_2"
+    ]
+  },
+  "block.void_transmutation.turn": {
+    "subtitle": "subtitles.finisterrae.block.void_transmutation.turn",
+    "sounds": [
+      "finisterrae:block/void_transmutation/turn_1",
+      "finisterrae:block/void_transmutation/turn_2",
+      "finisterrae:block/void_transmutation/turn_3"
+    ]
+  },
+  "block.void_transmutation.settle": {
+    "subtitle": "subtitles.finisterrae.block.void_transmutation.settle",
+    "sounds": [
+      "finisterrae:block/void_transmutation/settle_1",
+      "finisterrae:block/void_transmutation/settle_2"
+    ]
+  },
+  "item.spectral_bell.ring": {
+    "subtitle": "subtitles.finisterrae.item.spectral_bell.ring",
+    "sounds": [
+      "finisterrae:item/spectral_bell/ring_1",
+      "finisterrae:item/spectral_bell/ring_2"
+    ]
+  },
+  "item.leviathan_harpoon.hook": {
+    "subtitle": "subtitles.finisterrae.item.leviathan_harpoon.hook",
+    "sounds": [
+      "finisterrae:item/leviathan_harpoon/hook_1",
+      "finisterrae:item/leviathan_harpoon/hook_2",
+      "finisterrae:item/leviathan_harpoon/hook_3"
+    ]
+  },
+  "item.leviathan_harpoon.reel": {
+    "subtitle": "subtitles.finisterrae.item.leviathan_harpoon.reel",
+    "sounds": [
+      "finisterrae:item/leviathan_harpoon/reel_1",
+      "finisterrae:item/leviathan_harpoon/reel_2",
+      "finisterrae:item/leviathan_harpoon/reel_3"
+    ]
+  },
+  "item.spine_whip.swing": {
+    "subtitle": "subtitles.finisterrae.item.spine_whip.swing",
+    "sounds": [
+      "finisterrae:item/spine_whip/swing_1",
+      "finisterrae:item/spine_whip/swing_2",
+      "finisterrae:item/spine_whip/swing_3"
+    ]
+  },
+  "item.spine_whip.crack": {
+    "subtitle": "subtitles.finisterrae.item.spine_whip.crack",
+    "sounds": [
+      "finisterrae:item/spine_whip/crack_1",
+      "finisterrae:item/spine_whip/crack_2",
+      "finisterrae:item/spine_whip/crack_3"
+    ]
+  },
+  "item.fallow_longbow.shoot": {
+    "subtitle": "subtitles.finisterrae.item.fallow_longbow.shoot",
+    "sounds": [
+      "finisterrae:item/fallow_longbow/shoot_1"
+    ]
+  },
+  "item.chorus_crook.swap": {
+    "subtitle": "subtitles.finisterrae.item.chorus_crook.swap",
+    "sounds": [
+      "finisterrae:item/chorus_crook/swap_1",
+      "finisterrae:item/chorus_crook/swap_2"
+    ]
+  },
+  "item.void_astrolabe.lock": {
+    "subtitle": "subtitles.finisterrae.item.void_astrolabe.lock",
+    "sounds": [
+      "finisterrae:item/void_astrolabe/lock_1",
+      "finisterrae:item/void_astrolabe/lock_2"
+    ]
+  },
+  "item.boss_bag.open": {
+    "subtitle": "subtitles.finisterrae.item.boss_bag.open",
+    "sounds": [
+      "finisterrae:item/boss_bag/open_1",
+      "finisterrae:item/boss_bag/open_2"
+    ]
+  },
+  "item.captains_cutlass.ghost_slash": {
+    "subtitle": "subtitles.finisterrae.item.captains_cutlass.ghost_slash",
+    "sounds": [
+      "finisterrae:item/captains_cutlass/ghost_slash_1",
+      "finisterrae:item/captains_cutlass/ghost_slash_2",
+      "finisterrae:item/captains_cutlass/ghost_slash_3"
+    ]
+  },
+  "item.grapple_chain.pull": {
+    "subtitle": "subtitles.finisterrae.item.grapple_chain.pull",
+    "sounds": [
+      "finisterrae:item/grapple_chain/pull_1",
+      "finisterrae:item/grapple_chain/pull_2",
+      "finisterrae:item/grapple_chain/pull_3"
+    ]
+  },
+  "item.starshard.shoot": {
+    "subtitle": "subtitles.finisterrae.item.starshard.shoot",
+    "sounds": [
+      "finisterrae:item/starshard/shoot_1",
+      "finisterrae:item/starshard/shoot_2",
+      "finisterrae:item/starshard/shoot_3"
+    ]
+  },
+  "item.void_rod.cast": {
+    "subtitle": "subtitles.finisterrae.item.void_rod.cast",
+    "sounds": [
+      "finisterrae:item/void_rod/cast_1"
+    ]
+  },
+  "item.void_rod.reel": {
+    "subtitle": "subtitles.finisterrae.item.void_rod.reel",
+    "sounds": [
+      "finisterrae:item/void_rod/reel_1",
+      "finisterrae:item/void_rod/reel_2"
+    ]
+  },
+  "item.void_rod.bite": {
+    "subtitle": "subtitles.finisterrae.item.void_rod.bite",
+    "sounds": [
+      "finisterrae:item/void_rod/bite_1",
+      "finisterrae:item/void_rod/bite_2",
+      "finisterrae:item/void_rod/bite_3"
+    ]
+  },
+  "item.void_rod.snap": {
+    "subtitle": "subtitles.finisterrae.item.void_rod.snap",
+    "sounds": [
+      "finisterrae:item/void_rod/snap_1"
+    ]
+  },
+  "item.void_rod.catch": {
+    "subtitle": "subtitles.finisterrae.item.void_rod.catch",
+    "sounds": [
+      "finisterrae:item/void_rod/catch_1",
+      "finisterrae:item/void_rod/catch_2"
+    ]
+  },
+  "music.biome.shallows": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/biome/shallows_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.biome.ashen": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/biome/ashen_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.biome.bone": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/biome/bone_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.biome.light": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/biome/light_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.ghost_ship": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/boss/ghost_ship_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.citadel": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/boss/citadel_1",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss.void": {
+    "sounds": [
+      {
+        "name": "finisterrae:music/boss/void_1",
+        "stream": true
+      }
+    ]
+  },
+  "entity.ash_moth.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.ash_moth.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_1",
+        "pitch": 0.85,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_2",
+        "pitch": 0.85,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/ambient_3",
+        "pitch": 0.85,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_moth.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.ash_moth.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_1",
+        "pitch": 0.85,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_2",
+        "pitch": 0.85,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/hurt_3",
+        "pitch": 0.85,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_moth.death": {
+    "subtitle": "subtitles.finisterrae.entity.ash_moth.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/bone_moth/death_1",
+        "pitch": 0.85,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/bone_moth/death_2",
+        "pitch": 0.85,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ledge_lurker.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.ledge_lurker.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/gloomshell/ambient_1",
+        "pitch": 0.75,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/ambient_2",
+        "pitch": 0.75,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/ambient_3",
+        "pitch": 0.75,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ledge_lurker.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.ledge_lurker.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/gloomshell/hurt_1",
+        "pitch": 0.75,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/hurt_2",
+        "pitch": 0.75,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/hurt_3",
+        "pitch": 0.75,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ledge_lurker.death": {
+    "subtitle": "subtitles.finisterrae.entity.ledge_lurker.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/gloomshell/death_1",
+        "pitch": 0.75,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/death_2",
+        "pitch": 0.75,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ledge_lurker.attack": {
+    "subtitle": "subtitles.finisterrae.entity.ledge_lurker.attack",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/gloomshell/attack_1",
+        "pitch": 0.8,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/attack_2",
+        "pitch": 0.8,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/gloomshell/attack_3",
+        "pitch": 0.8,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.crater_toad.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.crater_toad.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/ambient_1",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/void_louse/ambient_2",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/void_louse/ambient_3",
+        "pitch": 0.6,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.crater_toad.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.crater_toad.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/hurt_1",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/void_louse/hurt_2",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/void_louse/hurt_3",
+        "pitch": 0.6,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.crater_toad.death": {
+    "subtitle": "subtitles.finisterrae.entity.crater_toad.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/void_louse/death_1",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/void_louse/death_2",
+        "pitch": 0.6,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.crater_toad.spit": {
+    "subtitle": "subtitles.finisterrae.entity.crater_toad.spit",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/lantern_wisp/shoot_1",
+        "pitch": 0.7,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/lantern_wisp/shoot_2",
+        "pitch": 0.7,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/lantern_wisp/shoot_3",
+        "pitch": 0.7,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_heron.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.ash_heron.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/veilwing/ambient_1",
+        "pitch": 1.3,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/veilwing/ambient_2",
+        "pitch": 1.3,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/veilwing/ambient_3",
+        "pitch": 1.3,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_heron.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.ash_heron.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/veilwing/hurt_1",
+        "pitch": 1.3,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/veilwing/hurt_2",
+        "pitch": 1.3,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/veilwing/hurt_3",
+        "pitch": 1.3,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_heron.death": {
+    "subtitle": "subtitles.finisterrae.entity.ash_heron.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/veilwing/death_1",
+        "pitch": 1.3,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/veilwing/death_2",
+        "pitch": 1.3,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_grazer.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.ash_grazer.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/rift_narwhal/ambient_1",
+        "pitch": 0.55,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/ambient_2",
+        "pitch": 0.55,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/ambient_3",
+        "pitch": 0.55,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_grazer.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.ash_grazer.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/rift_narwhal/hurt_1",
+        "pitch": 0.55,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/hurt_2",
+        "pitch": 0.55,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/hurt_3",
+        "pitch": 0.55,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_grazer.death": {
+    "subtitle": "subtitles.finisterrae.entity.ash_grazer.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/rift_narwhal/death_1",
+        "pitch": 0.55,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/death_2",
+        "pitch": 0.55,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ash_grazer.attack": {
+    "subtitle": "subtitles.finisterrae.entity.ash_grazer.attack",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/rift_narwhal/attack_1",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/attack_2",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/rift_narwhal/attack_3",
+        "pitch": 0.6,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ember_beetle.ambient": {
+    "subtitle": "subtitles.finisterrae.entity.ember_beetle.ambient",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_1",
+        "pitch": 1.25,
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_2",
+        "pitch": 1.25,
+        "volume": 0.6
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/ambient_3",
+        "pitch": 1.25,
+        "volume": 0.6
+      }
+    ]
+  },
+  "entity.ember_beetle.hurt": {
+    "subtitle": "subtitles.finisterrae.entity.ember_beetle.hurt",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_1",
+        "pitch": 1.25,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_2",
+        "pitch": 1.25,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/hurt_3",
+        "pitch": 1.25,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ember_beetle.death": {
+    "subtitle": "subtitles.finisterrae.entity.ember_beetle.death",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/vertebra_crab/death_1",
+        "pitch": 1.25,
+        "volume": 0.7
+      },
+      {
+        "name": "finisterrae:entity/vertebra_crab/death_2",
+        "pitch": 1.25,
+        "volume": 0.7
+      }
+    ]
+  },
+  "entity.ember_beetle.crack": {
+    "subtitle": "subtitles.finisterrae.entity.ember_beetle.crack",
+    "sounds": [
+      {
+        "name": "finisterrae:entity/shulker_golem/slam_1",
+        "pitch": 1.5,
+        "volume": 0.8
+      },
+      {
+        "name": "finisterrae:entity/shulker_golem/slam_2",
+        "pitch": 1.5,
+        "volume": 0.8
+      }
+    ]
+  }
+}

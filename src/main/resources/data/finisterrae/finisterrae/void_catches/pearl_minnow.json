@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/pearl_minnow",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:rimward_shallows"
+  ]
+}

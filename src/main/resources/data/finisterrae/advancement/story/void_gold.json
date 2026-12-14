@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "finisterrae:void_gold"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.void_gold"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.void_gold.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:void_gold"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/oil",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

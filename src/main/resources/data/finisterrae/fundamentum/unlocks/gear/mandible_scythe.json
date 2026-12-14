@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.mandible_scythe",
+  "description": "unlock.finisterrae.gear.mandible_scythe.desc",
+  "icon": "finisterrae:mandible_scythe",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:mandible_scythe"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:void_hunter",
+      "min": 1
+    }
+  ]
+}

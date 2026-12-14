@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "finisterrae:moth_dust_bottle"
+    }
+  ],
+  "result": {
+    "id": "minecraft:glowstone_dust"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/rim_herring",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:rimward_shallows"
+  ]
+}

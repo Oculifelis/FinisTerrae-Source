@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:opal_koi"
+  },
+  "result": {
+    "id": "finisterrae:cooked_opal_koi"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

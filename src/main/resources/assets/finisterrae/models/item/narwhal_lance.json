@@ -1,0 +1,17 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/narwhal_lance_in_hand"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/narwhal_lance_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/narwhal_lance_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/narwhal_lance_model"
+    }
+  }
+}

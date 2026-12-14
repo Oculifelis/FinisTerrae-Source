@@ -1,0 +1,59 @@
+{
+  "type": "finisterrae:strata",
+  "config": {
+    "biomes": [
+      "finisterrae:ashen_strata"
+    ],
+    "replace": [
+      "minecraft:end_stone"
+    ],
+    "body": {
+      "Name": "finisterrae:charred_end_stone"
+    },
+    "edge": {
+      "Name": "finisterrae:scorched_end_stone"
+    },
+    "bands": [
+      {
+        "Name": "finisterrae:ashen_stone"
+      },
+      {
+        "Name": "finisterrae:charred_end_stone"
+      },
+      {
+        "Name": "finisterrae:black_flint"
+      },
+      {
+        "Name": "finisterrae:ashen_stone"
+      },
+      {
+        "Name": "finisterrae:scorched_end_stone"
+      },
+      {
+        "Name": "finisterrae:charred_end_stone"
+      },
+      {
+        "Name": "finisterrae:ashen_stone"
+      },
+      {
+        "Name": "finisterrae:black_flint"
+      },
+      {
+        "Name": "finisterrae:charred_end_stone"
+      }
+    ],
+    "band_thickness": 2.0,
+    "dip": 0.32,
+    "wobble": 2.2,
+    "face_depth": 3,
+    "ash": {
+      "Name": "finisterrae:ash_layer",
+      "Properties": {
+        "layers": "1"
+      }
+    },
+    "ash_cover": 0.1,
+    "min_y": 0,
+    "top_bands": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:voidslate_wall",
+    "finisterrae:polished_voidslate_wall",
+    "finisterrae:voidslate_brick_wall",
+    "finisterrae:aether_marble_wall",
+    "finisterrae:ashen_stone_wall",
+    "finisterrae:polished_ashen_stone_wall",
+    "finisterrae:ashen_brick_wall"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:tide_skipper"
+  },
+  "result": {
+    "id": "finisterrae:cooked_tide_skipper"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

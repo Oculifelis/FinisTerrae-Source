@@ -1,0 +1,8 @@
+{
+  "tame_cost": 3,
+  "ride_speed": 1.3,
+  "accel": 0.08,
+  "glide_speed": 0.8,
+  "floor_y": 40,
+  "health": 40
+}

@@ -1,0 +1,9 @@
+{
+  "max_health": 20,
+  "movement_speed": 0.18,
+  "attack_damage": 4,
+  "regrow_ticks": 2400,
+  "graze_chance": 0.004,
+  "graze_ticks": 60,
+  "herd_range": 10
+}

@@ -1,0 +1,15 @@
+{
+  "name": "unlock.finisterrae.gear.keepers_lantern",
+  "description": "unlock.finisterrae.gear.keepers_lantern.desc",
+  "icon": "finisterrae:keepers_lantern",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:keepers_lantern"
+    },
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/lantern_cliffs"
+    }
+  ]
+}

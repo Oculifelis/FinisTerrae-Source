@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "finisterrae:ashen_stone"
+  },
+  "result": {
+    "id": "finisterrae:polished_ashen_stone_slab",
+    "count": 2
+  }
+}

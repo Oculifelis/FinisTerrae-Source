@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:chorus_tangle",
+  "share": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands"
+  ],
+  "height": [
+    0.0,
+    10.0
+  ],
+  "weight": 0.25,
+  "side": "middle",
+  "scale": 208,
+  "enabled": true
+}

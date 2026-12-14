@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:shade_loach"
+  },
+  "result": {
+    "id": "finisterrae:cooked_shade_loach"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

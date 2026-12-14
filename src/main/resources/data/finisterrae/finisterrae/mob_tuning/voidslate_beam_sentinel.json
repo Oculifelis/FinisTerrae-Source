@@ -1,0 +1,14 @@
+{
+  "max_health": 44.0,
+  "armor": 8.0,
+  "attack_damage": 6.0,
+  "movement_speed": 0.2,
+  "knockback_resistance": 0.6,
+  "follow_range": 24.0,
+  "keep_distance": 9.0,
+  "range": 20.0,
+  "windup_ticks": 30,
+  "charge_ticks": 16,
+  "cooldown_ticks": 40,
+  "beam_damage": 6.0
+}

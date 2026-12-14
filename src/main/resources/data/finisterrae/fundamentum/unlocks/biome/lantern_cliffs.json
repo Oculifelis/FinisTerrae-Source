@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.lantern_cliffs",
+  "description": "unlock.finisterrae.biome.lantern_cliffs.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/lantern_cliffs"
+    }
+  ]
+}

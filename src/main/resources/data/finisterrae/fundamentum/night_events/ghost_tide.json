@@ -1,0 +1,23 @@
+{
+  "chance": 0.07,
+  "priority": 0,
+  "dimension": "minecraft:the_end",
+  "cooldown": 5,
+  "min_day": 3,
+  "duration": 0,
+  "fog": {
+    "color": "#7FFFF0",
+    "strength": 0.2
+  },
+  "sky": {
+    "color": "#9FE8E0",
+    "strength": 0.15
+  },
+  "title": {
+    "title": "event.finisterrae.ghost_tide",
+    "subtitle": "event.finisterrae.ghost_tide.sub",
+    "color": "fog"
+  },
+  "start_message": "message.finisterrae.ghost_tide",
+  "end_message": "message.finisterrae.ghost_tide_end"
+}

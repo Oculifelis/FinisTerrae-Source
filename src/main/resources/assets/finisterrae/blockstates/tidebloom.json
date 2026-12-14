@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "finisterrae:block/tidebloom"
+    },
+    "facing=east": {
+      "model": "finisterrae:block/tidebloom",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "finisterrae:block/tidebloom",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "finisterrae:block/tidebloom",
+      "y": 270
+    }
+  }
+}

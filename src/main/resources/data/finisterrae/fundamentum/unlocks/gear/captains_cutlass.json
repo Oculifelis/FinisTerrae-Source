@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.captains_cutlass",
+  "description": "unlock.finisterrae.gear.captains_cutlass.desc",
+  "icon": "finisterrae:captains_cutlass",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:captains_cutlass"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:pale_wraith_captain",
+      "min": 1
+    }
+  ]
+}

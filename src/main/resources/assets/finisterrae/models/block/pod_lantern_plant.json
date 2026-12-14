@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "finisterrae:block/pod_lantern_plant"
+  }
+}

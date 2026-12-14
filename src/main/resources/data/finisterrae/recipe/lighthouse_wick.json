@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "S",
+    "P",
+    "I"
+  ],
+  "key": {
+    "S": {
+      "item": "finisterrae:void_salt"
+    },
+    "P": {
+      "item": "finisterrae:giant_pearl"
+    },
+    "I": {
+      "item": "finisterrae:void_iron_block"
+    }
+  },
+  "result": {
+    "id": "finisterrae:lighthouse_wick",
+    "count": 1
+  }
+}

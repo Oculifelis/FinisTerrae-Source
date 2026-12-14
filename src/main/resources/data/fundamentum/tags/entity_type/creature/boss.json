@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:shulker_golem",
+    "finisterrae:reliquary_warden",
+    "finisterrae:orrery",
+    "finisterrae:chain_warden",
+    "finisterrae:void_leviathan",
+    "finisterrae:void_hunter",
+    "finisterrae:void_shell",
+    "finisterrae:pale_wraith_captain"
+  ]
+}

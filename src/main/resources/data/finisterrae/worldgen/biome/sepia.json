@@ -1,0 +1,66 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 789008,
+    "sky_color": 0,
+    "water_color": 1446172,
+    "water_fog_color": 262918,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:squid_ink"
+      },
+      "probability": 0.002
+    }
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:dried_ink_cover",
+      "finisterrae:ink_pool"
+    ],
+    [],
+    [
+      "finisterrae:landmark_ink_caps",
+      "finisterrae:landmark_spine_ridge"
+    ],
+    [],
+    [
+      "finisterrae:ore_baked_ink_stone"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_quill_grass",
+      "finisterrae:patch_ink_lily",
+      "finisterrae:patch_ossicle_grass"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

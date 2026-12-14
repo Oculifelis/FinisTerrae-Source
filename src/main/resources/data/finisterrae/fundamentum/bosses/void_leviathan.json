@@ -1,0 +1,14 @@
+{
+  "entity": "finisterrae:void_leviathan",
+  "name": {
+    "translate": "entity.finisterrae.void_leviathan"
+  },
+  "color": "purple",
+  "overlay": "progress",
+  "darken": false,
+  "visible": 160,
+  "music": "finisterrae:music.boss.void",
+  "music_fade_in": 40,
+  "music_fade_out": 80,
+  "record": "both"
+}

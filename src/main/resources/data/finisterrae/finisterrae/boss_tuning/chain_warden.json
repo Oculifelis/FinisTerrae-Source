@@ -1,0 +1,11 @@
+{
+  "respawn_minutes": 60,
+  "range": 28,
+  "bag": "finisterrae:chain_warden_bag",
+  "yank_interval_seconds": 10,
+  "yank_pull": 8,
+  "yank_min_distance": 5,
+  "close_threat_distance": 4,
+  "call_count": 3,
+  "call_at": 0.5
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "finisterrae:block/bleached_chorus_tangle_planks"
+  }
+}

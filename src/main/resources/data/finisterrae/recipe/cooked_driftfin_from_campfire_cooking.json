@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:driftfin"
+  },
+  "result": {
+    "id": "finisterrae:cooked_driftfin"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

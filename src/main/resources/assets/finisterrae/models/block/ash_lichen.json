@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/end_stone",
+    "side": "finisterrae:block/ash_lichen_side",
+    "top": "finisterrae:block/ash_lichen_top"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:rim_herring"
+  },
+  "result": {
+    "id": "finisterrae:cooked_rim_herring"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

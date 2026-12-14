@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:wickfish"
+  },
+  "result": {
+    "id": "finisterrae:cooked_wickfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

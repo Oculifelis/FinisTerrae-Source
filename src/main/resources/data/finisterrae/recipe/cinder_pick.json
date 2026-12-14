@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SIS",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "S": {
+      "item": "finisterrae:void_salt"
+    },
+    "I": {
+      "item": "finisterrae:void_iron_block"
+    },
+    "P": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "id": "finisterrae:cinder_pick",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:grass_darter"
+  },
+  "result": {
+    "id": "finisterrae:cooked_grass_darter"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

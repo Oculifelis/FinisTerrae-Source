@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "shade=0": {
+      "model": "finisterrae:block/conch_shell_0"
+    },
+    "shade=1": {
+      "model": "finisterrae:block/conch_shell_1"
+    },
+    "shade=2": {
+      "model": "finisterrae:block/conch_shell_2"
+    },
+    "shade=3": {
+      "model": "finisterrae:block/conch_shell_3"
+    },
+    "shade=4": {
+      "model": "finisterrae:block/conch_shell_0"
+    },
+    "shade=5": {
+      "model": "finisterrae:block/conch_shell_1"
+    },
+    "shade=6": {
+      "model": "finisterrae:block/conch_shell_2"
+    },
+    "shade=7": {
+      "model": "finisterrae:block/conch_shell_3"
+    }
+  }
+}

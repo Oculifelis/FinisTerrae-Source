@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "finisterrae:block/polished_voidslate",
+    "top": "finisterrae:block/polished_voidslate",
+    "side": "finisterrae:block/polished_voidslate"
+  }
+}

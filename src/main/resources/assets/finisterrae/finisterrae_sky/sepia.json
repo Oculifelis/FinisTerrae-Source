@@ -1,0 +1,15 @@
+{
+  "style": "sepia",
+  "seed": 356,
+  "colors": {
+    "deep": "#04030c",
+    "mid": "#1e1438",
+    "glow": "#d8cef0",
+    "accent": "#96aae6",
+    "accent2": "#0e091c"
+  },
+  "fog": "#17102c",
+  "biomes": [
+    "finisterrae:sepia"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "finisterrae:voidslate_bricks"
+  },
+  "result": {
+    "id": "finisterrae:voidslate_roof_tile_stairs"
+  }
+}

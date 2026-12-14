@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "finisterrae:block/marrow_stalk_bottom"
+    },
+    "half=upper": {
+      "model": "finisterrae:block/marrow_stalk_top"
+    }
+  }
+}

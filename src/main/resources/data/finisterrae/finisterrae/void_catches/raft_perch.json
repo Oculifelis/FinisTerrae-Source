@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/raft_perch",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:drift_isles",
+    "minecraft:small_end_islands"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:skullcap_carp"
+  },
+  "result": {
+    "id": "finisterrae:cooked_skullcap_carp"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

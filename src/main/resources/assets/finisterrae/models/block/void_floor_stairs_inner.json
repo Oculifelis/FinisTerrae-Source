@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "finisterrae:block/void_floor",
+    "top": "finisterrae:block/void_floor",
+    "side": "finisterrae:block/void_floor"
+  }
+}

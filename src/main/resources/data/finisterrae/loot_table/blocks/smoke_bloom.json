@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/smoke_bloom",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:smoke_bloom"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

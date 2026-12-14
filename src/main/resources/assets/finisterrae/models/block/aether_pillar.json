@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "finisterrae:block/aether_pillar",
+    "end": "finisterrae:block/aether_pillar_top"
+  }
+}

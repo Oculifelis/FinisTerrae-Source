@@ -1,0 +1,24 @@
+{
+  "name": "Pike for the Pot",
+  "description": "Fish up two voidmaw pike from the deep void.",
+  "givers": [
+    "finisterrae:void_merchant"
+  ],
+  "objectives": [
+    {
+      "type": "collect",
+      "item": "finisterrae:voidmaw_pike",
+      "count": 2
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "finisterrae:void_oil",
+        "count": 4
+      }
+    ],
+    "xp": 50
+  },
+  "group": "finisterrae"
+}

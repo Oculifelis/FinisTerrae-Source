@@ -1,0 +1,10 @@
+{
+  "values": {
+    "finisterrae:marrow_oil": {
+      "burn_time": 2400
+    },
+    "finisterrae:ember_core": {
+      "burn_time": 4800
+    }
+  }
+}

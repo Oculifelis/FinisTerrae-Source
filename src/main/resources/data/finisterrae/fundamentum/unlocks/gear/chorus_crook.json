@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.chorus_crook",
+  "description": "unlock.finisterrae.gear.chorus_crook.desc",
+  "icon": "finisterrae:chorus_crook",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:chorus_crook"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:shore_skitter",
+      "min": 1
+    }
+  ]
+}

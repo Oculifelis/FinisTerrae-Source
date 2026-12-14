@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:flint_turf",
+    "minecraft:end_stone",
+    "finisterrae:bone_chalk",
+    "finisterrae:black_flint"
+  ]
+}

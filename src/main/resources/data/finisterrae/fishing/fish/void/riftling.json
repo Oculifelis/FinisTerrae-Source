@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:riftling_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "minecraft:small_end_islands"
+      ]
+    }
+  ],
+  "fish": "finisterrae:riftling",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.riftling",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 16,
+    "typical_high_cm": 12,
+    "typical_low_cm": 7
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

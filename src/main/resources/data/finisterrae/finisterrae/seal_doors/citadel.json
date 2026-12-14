@@ -1,0 +1,13 @@
+{
+  "seals": [
+    "finisterrae:crypt_seal",
+    "finisterrae:star_seal",
+    "finisterrae:chain_seal"
+  ],
+  "radius": 16,
+  "drops": {
+    "finisterrae:reliquary_warden": "finisterrae:crypt_seal",
+    "finisterrae:orrery": "finisterrae:star_seal",
+    "finisterrae:chain_warden": "finisterrae:chain_seal"
+  }
+}

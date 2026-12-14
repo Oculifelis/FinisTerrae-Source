@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "finisterrae:block/hook_sprouts_top"
+  }
+}

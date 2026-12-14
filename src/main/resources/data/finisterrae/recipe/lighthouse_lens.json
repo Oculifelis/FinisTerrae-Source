@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GPG",
+    "PQP",
+    "GPG"
+  ],
+  "key": {
+    "G": {
+      "item": "finisterrae:void_glass"
+    },
+    "P": {
+      "item": "finisterrae:giant_pearl"
+    },
+    "Q": {
+      "item": "finisterrae:void_gold"
+    }
+  },
+  "result": {
+    "id": "finisterrae:lighthouse_lens",
+    "count": 1
+  }
+}

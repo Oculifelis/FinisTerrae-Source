@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:grass_darter_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:grass_darter",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.grass_darter",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 24,
+    "typical_high_cm": 18,
+    "typical_low_cm": 10
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

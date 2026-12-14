@@ -1,0 +1,8 @@
+{
+  "buy": {"id": "finisterrae:rift_shard", "count": 3},
+  "sell": {"id": "finisterrae:void_oil", "count": 2},
+  "max_uses": 6,
+  "xp": 1,
+  "price_multiplier": 0.05,
+  "always": true
+}

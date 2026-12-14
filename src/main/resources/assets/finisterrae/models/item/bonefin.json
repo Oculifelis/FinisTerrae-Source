@@ -1,0 +1,11 @@
+{
+  "parent": "finisterrae:item/bonefin_model",
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:custom_model_data": 1
+      },
+      "model": "finisterrae:item/bonefin_b"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "finisterrae:item/bleached_chorus_tangle_door"
+  }
+}

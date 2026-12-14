@@ -1,0 +1,35 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "root_cathedral",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 13,
+      "max_inclusive": 18
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:fallow_wood"
+      },
+      "ground": {
+        "Name": "finisterrae:fallow_loam"
+      },
+      "strand": {
+        "Name": "finisterrae:drift_roots"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:pale_toadstool"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:root_tassel"
+      }
+    ],
+    "plant_chance": 0.15,
+    "hang_chance": 0.2,
+    "replace": "#finisterrae:landmark_ground"
+  }
+}

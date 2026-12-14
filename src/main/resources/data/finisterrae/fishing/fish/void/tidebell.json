@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:tidebell_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "finisterrae:the_ebb"
+      ]
+    }
+  ],
+  "fish": "finisterrae:tidebell",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.tidebell",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 40,
+    "typical_high_cm": 30,
+    "typical_low_cm": 18
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

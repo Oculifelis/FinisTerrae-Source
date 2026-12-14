@@ -1,0 +1,84 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 1845812,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:dust",
+        "color": [
+          0.749,
+          0.9176,
+          1.0
+        ],
+        "scale": 0.6
+      },
+      "probability": 0.006
+    }
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:shore_rim_band"
+    ],
+    [],
+    [
+      "finisterrae:shore_serpent_bones",
+      "finisterrae:shore_barnacle_rock",
+      "finisterrae:shore_driftwood",
+      "finisterrae:shore_tide_pool",
+      "finisterrae:shore_rim_stack",
+      "finisterrae:landmark_hanging_gardens_rimward"
+    ],
+    [],
+    [
+      "finisterrae:void_sand_disk"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_tidebloom",
+      "finisterrae:void_kelp_thick",
+      "finisterrae:patch_rim_barnacles",
+      "finisterrae:patch_brine_wort",
+      "finisterrae:patch_bone_fan"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:shore_skitter",
+        "maxCount": 3,
+        "minCount": 2,
+        "weight": 10
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

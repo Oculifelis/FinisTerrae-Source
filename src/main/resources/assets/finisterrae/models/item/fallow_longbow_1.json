@@ -1,0 +1,17 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/fallow_longbow_pulling_0"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_0_icon"
+    },
+    "ground": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_0_icon"
+    },
+    "gui": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_0_icon"
+    }
+  }
+}

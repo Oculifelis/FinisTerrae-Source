@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:rim_herring_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:rim_herring",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.rim_herring",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 45,
+    "typical_high_cm": 34,
+    "typical_low_cm": 20
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

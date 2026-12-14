@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:marrow_lamprey"
+  },
+  "result": {
+    "id": "finisterrae:cooked_marrow_lamprey"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

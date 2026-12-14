@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:cinder_catfish"
+  },
+  "result": {
+    "id": "finisterrae:cooked_cinder_catfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

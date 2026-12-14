@@ -1,0 +1,6 @@
+{
+  "range": 48,
+  "burn_ticks": 24000,
+  "max_burn_ticks": 96000,
+  "lens_radius": 6
+}

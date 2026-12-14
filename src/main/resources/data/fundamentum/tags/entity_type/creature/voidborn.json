@@ -1,0 +1,23 @@
+{
+  "values": [
+    "finisterrae:void_serpent",
+    "finisterrae:rimhook",
+    "finisterrae:rift_narwhal",
+    "finisterrae:veilwing",
+    "finisterrae:void_louse",
+    "finisterrae:void_fish",
+    "finisterrae:drift_ray",
+    "finisterrae:void_leviathan",
+    "finisterrae:void_hunter",
+    "finisterrae:void_shell",
+    "finisterrae:rune_wisp",
+    "finisterrae:voidslate_sentinel",
+    "finisterrae:voidslate_beam_sentinel",
+    "finisterrae:glow_ink_squid",
+    "finisterrae:bell_jelly",
+    {
+      "id": "finisterrae:outer_coil",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:ebb_flounder"
+  },
+  "result": {
+    "id": "finisterrae:cooked_ebb_flounder"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

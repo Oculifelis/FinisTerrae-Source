@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:lanternfish"
+  },
+  "result": {
+    "id": "finisterrae:cooked_lanternfish"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

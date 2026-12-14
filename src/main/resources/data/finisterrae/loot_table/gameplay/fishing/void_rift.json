@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:fishing",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:strayfish",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:rift_shard",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "glimmerdeep"
+    },
+    {
+      "type": "finisterrae:module",
+      "module": "glimmerdeep_link"
+    }
+  ]
+}

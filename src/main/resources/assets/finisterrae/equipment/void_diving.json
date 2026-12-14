@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "finisterrae:void_diving"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "finisterrae:void_diving"
+      }
+    ]
+  }
+}

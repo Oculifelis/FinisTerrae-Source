@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "shore_critters"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_vertebra_crab",
+  "spawners": [
+    {
+      "type": "finisterrae:vertebra_crab",
+      "weight": 10,
+      "minCount": 1,
+      "maxCount": 3
+    }
+  ]
+}

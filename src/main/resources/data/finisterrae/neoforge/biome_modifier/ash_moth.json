@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_mobs"
+    }
+  ],
+  "type": "neoforge:add_spawns",
+  "biomes": "#finisterrae:spawns_ash_moth",
+  "spawners": [
+    {
+      "type": "finisterrae:ash_moth",
+      "weight": 10,
+      "minCount": 2,
+      "maxCount": 5
+    }
+  ]
+}

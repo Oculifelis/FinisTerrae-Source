@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_2"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_3"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_4"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_5"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_6"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_7"
+      },
+      {
+        "model": "finisterrae:block/bleached_chorus_tangle_planks_8"
+      }
+    ]
+  }
+}

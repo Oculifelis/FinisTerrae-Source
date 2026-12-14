@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:shoal_sprat"
+  },
+  "result": {
+    "id": "finisterrae:cooked_shoal_sprat"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

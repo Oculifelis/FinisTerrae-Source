@@ -1,0 +1,15 @@
+{
+  "style": "highlands",
+  "seed": 25,
+  "colors": {
+    "deep": "#04030a",
+    "mid": "#18102c",
+    "glow": "#d6c4fa",
+    "accent": "#be6eff",
+    "accent2": "#6e50c8"
+  },
+  "fog": "#120c22",
+  "biomes": [
+    "minecraft:end_highlands"
+  ]
+}

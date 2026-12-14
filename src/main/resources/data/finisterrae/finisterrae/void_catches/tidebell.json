@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/tidebell",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:the_ebb"
+  ]
+}

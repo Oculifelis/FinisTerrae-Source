@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "finisterrae:captains_hook"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.salvage"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.salvage.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:shell_buckler",
+              "finisterrae:captains_hook",
+              "finisterrae:captains_spyglass",
+              "finisterrae:ships_bell",
+              "finisterrae:nacre_discus",
+              "finisterrae:ink_horn",
+              "finisterrae:titan_knuckles",
+              "finisterrae:tide_glass",
+              "finisterrae:halo_circlet",
+              "finisterrae:cinder_pick"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/void_gold",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

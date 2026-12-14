@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:cliff_grouper"
+  },
+  "result": {
+    "id": "finisterrae:cooked_cliff_grouper"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,13 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/treasure",
+  "weight": 8,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "max_y": 16,
+  "display": [
+    "finisterrae:giant_pearl",
+    "finisterrae:rift_shard",
+    "finisterrae:void_gold"
+  ]
+}

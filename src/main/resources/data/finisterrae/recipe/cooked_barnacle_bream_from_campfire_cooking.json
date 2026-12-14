@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:barnacle_bream"
+  },
+  "result": {
+    "id": "finisterrae:cooked_barnacle_bream"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

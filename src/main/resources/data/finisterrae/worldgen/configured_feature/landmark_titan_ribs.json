@@ -1,0 +1,27 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "titan_ribs",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 30,
+      "max_inclusive": 34
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:weathered_bone"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:marrow_stalk"
+      },
+      {
+        "Name": "finisterrae:bone_fern"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.12,
+    "hang_chance": 0
+  }
+}

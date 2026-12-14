@@ -1,0 +1,17 @@
+{
+  "style": "main_island",
+  "seed": 300,
+  "colors": {
+    "deep": "#05040c",
+    "mid": "#1e122e",
+    "glow": "#ffbeec",
+    "accent": "#ff78d2",
+    "accent2": "#965ae6"
+  },
+  "fog": "#140c20",
+  "biomes": [
+    "minecraft:the_end",
+    "minecraft:small_end_islands"
+  ],
+  "default": true
+}

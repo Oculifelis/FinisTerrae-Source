@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.leviathan_harpoon",
+  "description": "unlock.finisterrae.gear.leviathan_harpoon.desc",
+  "icon": "finisterrae:leviathan_harpoon",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:leviathan_harpoon"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:void_leviathan",
+      "min": 1
+    }
+  ]
+}

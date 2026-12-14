@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "finisterrae:serpent_scale"
+    },
+    "O": {
+      "item": "finisterrae:marrow_oil"
+    },
+    "V": {
+      "item": "finisterrae:voidslate"
+    }
+  },
+  "pattern": [
+    "S S",
+    "VOV"
+  ],
+  "result": {
+    "count": 1,
+    "id": "finisterrae:void_diving_boots"
+  }
+}

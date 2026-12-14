@@ -1,0 +1,6 @@
+{
+  "entity": "finisterrae:void_leviathan",
+  "item": "finisterrae:void_leviathan_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/void_leviathan_bag",
+  "xp": true
+}

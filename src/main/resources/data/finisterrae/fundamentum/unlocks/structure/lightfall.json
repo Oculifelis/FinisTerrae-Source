@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.lightfall",
+  "description": "unlock.finisterrae.structure.lightfall.desc",
+  "icon": "finisterrae:lightfall_shoal",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/lightfall"
+    }
+  ]
+}

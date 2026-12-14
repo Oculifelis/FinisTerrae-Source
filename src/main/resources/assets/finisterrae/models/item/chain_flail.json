@@ -1,0 +1,17 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/chain_flail_in_hand"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/chain_flail_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/chain_flail_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/chain_flail_model"
+    }
+  }
+}

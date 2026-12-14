@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:bone_deckhand",
+      "required": false
+    },
+    {
+      "id": "finisterrae:deckhand_shade",
+      "required": false
+    },
+    {
+      "id": "finisterrae:husk_knight",
+      "required": false
+    },
+    {
+      "id": "finisterrae:pale_wraith_captain",
+      "required": false
+    },
+    {
+      "id": "finisterrae:reliquary_warden",
+      "required": false
+    },
+    {
+      "id": "finisterrae:chained_thrall",
+      "required": false
+    },
+    {
+      "id": "finisterrae:bone_moth",
+      "required": false
+    }
+  ]
+}

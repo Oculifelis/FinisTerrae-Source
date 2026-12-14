@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/pearl_angler",
+  "weight": 20,
+  "biomes": [
+    "finisterrae:nacre"
+  ]
+}

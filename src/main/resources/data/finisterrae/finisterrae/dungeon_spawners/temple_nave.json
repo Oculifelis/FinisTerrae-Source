@@ -1,0 +1,15 @@
+{
+  "range": 16,
+  "refill_minutes": 20,
+  "spread": 4,
+  "groups": [
+    {
+      "entity": "finisterrae:rune_wisp",
+      "count": 3
+    },
+    {
+      "entity": "finisterrae:chained_thrall",
+      "count": 2
+    }
+  ]
+}

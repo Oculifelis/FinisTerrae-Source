@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:pearl_angler_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "finisterrae:nacre"
+      ]
+    }
+  ],
+  "fish": "finisterrae:pearl_angler",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.pearl_angler",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 56,
+    "typical_high_cm": 42,
+    "typical_low_cm": 24
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:wreck_cod"
+  },
+  "result": {
+    "id": "finisterrae:cooked_wreck_cod"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

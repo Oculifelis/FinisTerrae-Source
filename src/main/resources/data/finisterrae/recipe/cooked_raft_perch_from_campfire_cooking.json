@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:raft_perch"
+  },
+  "result": {
+    "id": "finisterrae:cooked_raft_perch"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,14 @@
+{
+  "type": "finisterrae:giant_clam",
+  "config": {
+    "shell": {
+      "Name": "finisterrae:nacre_shell"
+    },
+    "pearl": {
+      "Name": "finisterrae:giant_pearl"
+    },
+    "min_size": 4,
+    "max_size": 6,
+    "search": 12
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "hanging=false,lit=false": {
+      "model": "finisterrae:block/ship_soul_lantern"
+    },
+    "hanging=false,lit=true": {
+      "model": "finisterrae:block/ship_soul_lantern_lit"
+    },
+    "hanging=true,lit=false": {
+      "model": "finisterrae:block/ship_soul_lantern_hanging"
+    },
+    "hanging=true,lit=true": {
+      "model": "finisterrae:block/ship_soul_lantern_lit_hanging"
+    }
+  }
+}

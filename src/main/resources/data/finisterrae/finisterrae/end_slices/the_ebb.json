@@ -1,0 +1,16 @@
+{
+  "biome": "finisterrae:the_ebb",
+  "share": [
+    "minecraft:end_barrens",
+    "minecraft:small_end_islands",
+    "minecraft:end_midlands"
+  ],
+  "height": [
+    -10.0,
+    0.1
+  ],
+  "weight": 0.4,
+  "side": "high",
+  "scale": 160,
+  "enabled": true
+}

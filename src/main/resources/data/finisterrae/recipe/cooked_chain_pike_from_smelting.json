@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:chain_pike"
+  },
+  "result": {
+    "id": "finisterrae:cooked_chain_pike"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

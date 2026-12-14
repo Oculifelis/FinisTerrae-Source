@@ -1,0 +1,13 @@
+{
+  "charges": 3,
+  "dimensions": ["minecraft:the_end"],
+  "trigger_y": 0,
+  "rise_ticks": 40,
+  "rise_speed": 0.12,
+  "swoosh_speed": 1.6,
+  "arc_height": 6,
+  "max_swoosh_ticks": 200,
+  "grace_ticks": 40,
+  "recharge_radius": 8,
+  "recharge_check_ticks": 20
+}

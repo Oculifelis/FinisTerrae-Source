@@ -1,0 +1,11 @@
+{
+  "parent": "finisterrae:item/shell_shield_model",
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:blocking": 1
+      },
+      "model": "finisterrae:item/shell_shield_blocking"
+    }
+  ]
+}

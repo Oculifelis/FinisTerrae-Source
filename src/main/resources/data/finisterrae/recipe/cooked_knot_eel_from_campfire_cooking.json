@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:knot_eel"
+  },
+  "result": {
+    "id": "finisterrae:cooked_knot_eel"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_x"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_2_x"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_3_x"
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_y"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_2_y"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_3_y"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_z"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_2_z"
+      },
+      {
+        "model": "finisterrae:block/stripped_bleached_chorus_tangle_log_3_z"
+      }
+    ]
+  }
+}

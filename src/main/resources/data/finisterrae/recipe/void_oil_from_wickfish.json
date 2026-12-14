@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "ingredient": {
+    "item": "finisterrae:wickfish"
+  },
+  "result": {
+    "id": "finisterrae:void_oil"
+  },
+  "experience": 0.2,
+  "cookingtime": 100
+}

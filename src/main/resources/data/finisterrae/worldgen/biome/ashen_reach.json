@@ -1,0 +1,82 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 3024422,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.03
+    }
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_salt_pillar",
+      "finisterrae:shore_ashen_ruin",
+      "finisterrae:shore_salt_spikes",
+      "finisterrae:shore_ash_cairn",
+      "finisterrae:shore_salt_vent",
+      "finisterrae:shore_ash_dune",
+      "finisterrae:shore_salt_arch",
+      "finisterrae:landmark_glass_spikes"
+    ],
+    [],
+    [
+      "finisterrae:ashen_ground",
+      "finisterrae:ashen_salt_flats"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_salt_reeds",
+      "finisterrae:void_kelp",
+      "finisterrae:patch_ash_bloom",
+      "finisterrae:patch_salt_buds",
+      "finisterrae:patch_cinder_grass",
+      "finisterrae:patch_ash_thorn",
+      "finisterrae:patch_ember_cup"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:shore_skitter",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

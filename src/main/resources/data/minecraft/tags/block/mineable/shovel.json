@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:void_sand",
+    "finisterrae:ebb_sand",
+    "finisterrae:ember_ash",
+    "finisterrae:ash_layer",
+    "finisterrae:fallow_loam"
+  ]
+}

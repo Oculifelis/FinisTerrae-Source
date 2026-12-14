@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "finisterrae:block/void_floor_slab"
+    },
+    "type=top": {
+      "model": "finisterrae:block/void_floor_slab_top"
+    },
+    "type=double": {
+      "model": "finisterrae:block/void_floor"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:rimward_shallows",
+  "share": [
+    "minecraft:end_barrens",
+    "minecraft:end_midlands"
+  ],
+  "height": [
+    -0.21875,
+    0.02
+  ],
+  "weight": 0.5,
+  "side": "low",
+  "scale": 128,
+  "enabled": true
+}

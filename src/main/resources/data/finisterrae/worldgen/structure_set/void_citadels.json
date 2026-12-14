@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "void_citadel"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 52117903,
+    "separation": 14,
+    "spacing": 36,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "minecraft:end_cities",
+      "chunk_count": 12
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:void_citadel",
+      "weight": 1
+    }
+  ]
+}

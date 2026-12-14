@@ -1,0 +1,15 @@
+{
+  "style": "pearlgrass",
+  "seed": 67,
+  "colors": {
+    "deep": "#0e0e1e",
+    "mid": "#464670",
+    "glow": "#faf0ec",
+    "accent": "#c8ece4",
+    "accent2": "#ecc4e2"
+  },
+  "fog": "#30304f",
+  "biomes": [
+    "finisterrae:pearlgrass_downs"
+  ]
+}
