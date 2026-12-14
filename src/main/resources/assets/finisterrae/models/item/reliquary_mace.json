@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "finisterrae:item/reliquary_mace"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "finisterrae:block/root_tassel_plant"
+  }
+}

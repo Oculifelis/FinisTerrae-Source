@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "finisterrae:charred_end_stone",
+  "result": {
+    "id": "finisterrae:ashen_stone"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "max_health": 14,
+  "movement_speed": 0.2,
+  "attack_damage": 3,
+  "fire_seconds": 5,
+  "ball_regrow_ticks": 1200
+}

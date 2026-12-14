@@ -1,0 +1,63 @@
+{
+  "attributes": {
+    "minecraft:visual/fog_color": "#2b2820",
+    "minecraft:visual/water_fog_color": "#3a3828",
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:white_ash"
+        },
+        "probability": 0.004
+      }
+    ]
+  },
+  "carvers": [],
+  "downfall": 0.5,
+  "effects": {
+    "water_color": "#9a9a6a"
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:ossarium_ash_lichen",
+      "finisterrae:ossarium_marrow_nylium",
+      "finisterrae:ossarium_end_moss"
+    ],
+    [],
+    [
+      "finisterrae:landmark_titan_ribs"
+    ],
+    [],
+    [
+      "finisterrae:ore_fossil_end_stone"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_marrow_coral",
+      "finisterrae:patch_bone_fern",
+      "finisterrae:patch_marrow_stalk"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

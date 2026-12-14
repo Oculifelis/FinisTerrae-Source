@@ -1,0 +1,9 @@
+{
+  "item": "finisterrae:nacre_discus",
+  "returns": {
+    "range": 14,
+    "bounces": 3
+  },
+  "pierce": 2,
+  "damage": 6
+}

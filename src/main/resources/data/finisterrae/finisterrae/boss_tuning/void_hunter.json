@@ -1,0 +1,14 @@
+{
+  "respawn_minutes": 60,
+  "range": 40,
+  "bag": "finisterrae:void_hunter_bag",
+  "max_health": 180,
+  "armor": 10,
+  "lunge_interval_seconds": 6,
+  "lunge_damage": 12,
+  "mandible_hold_seconds": 2,
+  "phase_at": 0.5,
+  "spawn_odds": 20,
+  "mandible_damage_per_second": 3,
+  "mandible_break_damage": 15
+}

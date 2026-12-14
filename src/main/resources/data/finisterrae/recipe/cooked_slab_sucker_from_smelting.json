@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:slab_sucker",
+  "result": {
+    "id": "finisterrae:cooked_slab_sucker"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

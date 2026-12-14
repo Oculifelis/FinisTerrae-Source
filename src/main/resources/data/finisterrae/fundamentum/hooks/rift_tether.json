@@ -1,0 +1,9 @@
+{
+  "item": "finisterrae:rift_tether",
+  "range": 24,
+  "shoot_speed": 1.8,
+  "pull_speed": 0.9,
+  "count": 1,
+  "air_seconds": 2,
+  "texture": "finisterrae:textures/entity/hook/rift_tether.png"
+}

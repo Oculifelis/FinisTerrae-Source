@@ -1,0 +1,55 @@
+{
+  "dimension": "glimmerdeep:glimmerdeep",
+  "biomes": [
+    "glimmerdeep:nebula_drift"
+  ],
+  "night_start": 13000,
+  "night_end": 23000,
+  "per_night": 2,
+  "check_ticks": 600,
+  "chance": 0.15,
+  "distance_min": 16,
+  "distance_max": 40,
+  "min_y": 0,
+  "max_y": 256,
+  "hover": 2,
+  "max_ground_gap": 40,
+  "max_near": 1,
+  "near_radius": 96,
+  "open_ticks": 60,
+  "wave_gap_ticks": 300,
+  "spawn_spread": 4,
+  "lifetime_ticks": 1500,
+  "waves": [
+    [
+      {
+        "mob": "minecraft:endermite",
+        "count": 3
+      },
+      {
+        "mob": "minecraft:endermite",
+        "count": 2
+      }
+    ],
+    [
+      {
+        "mob": "minecraft:endermite",
+        "count": 4
+      }
+    ]
+  ],
+  "shards_min": 2,
+  "shards_max": 4,
+  "close_ticks": 100,
+  "close_range": 6,
+  "close_facing": 0.6,
+  "close_cost": 0,
+  "lantern_damage": 2.0,
+  "requires_mod": "glimmerdeep",
+  "tint": "#2a1f4a",
+  "fishing": {
+    "radius": 24,
+    "chance": 0.6,
+    "loot_table": "finisterrae:gameplay/fishing/void_rift"
+  }
+}

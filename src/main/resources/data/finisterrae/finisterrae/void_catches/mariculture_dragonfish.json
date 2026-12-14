@@ -1,0 +1,12 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/mariculture_dragonfish",
+  "weight": 2,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "requires_mod": "mariculture",
+  "night": true,
+  "display": [
+    "mariculture:dragonfish"
+  ]
+}

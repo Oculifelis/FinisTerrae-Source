@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "finisterrae:block/chorus_tangle_slab"
+    },
+    "type=double": {
+      "model": "finisterrae:block/chorus_tangle_planks"
+    },
+    "type=top": {
+      "model": "finisterrae:block/chorus_tangle_slab_top"
+    }
+  }
+}

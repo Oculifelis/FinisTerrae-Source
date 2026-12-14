@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": "finisterrae:salt_trout",
+  "result": {
+    "id": "finisterrae:cooked_salt_trout"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

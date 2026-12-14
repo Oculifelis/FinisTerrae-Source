@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " G ",
+    "PIP",
+    " S "
+  ],
+  "key": {
+    "G": "finisterrae:void_gold",
+    "P": "finisterrae:giant_pearl",
+    "I": "finisterrae:void_iron_block",
+    "S": "finisterrae:void_salt"
+  },
+  "result": {
+    "id": "finisterrae:void_astrolabe",
+    "count": 1
+  }
+}

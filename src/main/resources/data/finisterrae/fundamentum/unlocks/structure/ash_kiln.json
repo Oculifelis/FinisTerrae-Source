@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.ash_kiln",
+  "description": "unlock.finisterrae.structure.ash_kiln.desc",
+  "icon": "finisterrae:fused_ash_glass",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/ash_kiln"
+    }
+  ]
+}

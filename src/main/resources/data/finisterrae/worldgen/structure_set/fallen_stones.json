@@ -1,0 +1,29 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_landmarks"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 44927083,
+    "separation": 5,
+    "spacing": 14,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "finisterrae:salt_mines",
+      "chunk_count": 3
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:fallen_stone",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:fallen_stone_ember",
+      "weight": 1
+    }
+  ]
+}

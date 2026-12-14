@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:knot_eel",
+  "result": {
+    "id": "finisterrae:cooked_knot_eel"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

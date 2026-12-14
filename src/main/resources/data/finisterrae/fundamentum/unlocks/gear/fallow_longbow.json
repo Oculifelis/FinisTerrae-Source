@@ -1,0 +1,15 @@
+{
+  "name": "unlock.finisterrae.gear.fallow_longbow",
+  "description": "unlock.finisterrae.gear.fallow_longbow.desc",
+  "icon": "finisterrae:fallow_longbow",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:fallow_longbow"
+    },
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/fallow"
+    }
+  ]
+}

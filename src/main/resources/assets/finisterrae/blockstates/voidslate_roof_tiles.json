@@ -1,0 +1,54 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_2"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_3"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_4"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_5"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_6"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_7"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_8"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_9"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_10"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_11"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_12"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_13"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_14"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_15"
+      },
+      {
+        "model": "finisterrae:block/voidslate_roof_tiles_16"
+      }
+    ]
+  }
+}

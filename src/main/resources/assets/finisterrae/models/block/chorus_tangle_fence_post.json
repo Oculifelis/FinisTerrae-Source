@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "finisterrae:block/chorus_tangle_planks"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "finisterrae:block/tall_pearlgrass_bottom"
+    },
+    "half=upper": {
+      "model": "finisterrae:block/tall_pearlgrass_top"
+    }
+  }
+}

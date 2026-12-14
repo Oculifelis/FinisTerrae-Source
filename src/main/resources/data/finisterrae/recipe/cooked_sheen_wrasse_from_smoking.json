@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": "finisterrae:sheen_wrasse",
+  "result": {
+    "id": "finisterrae:cooked_sheen_wrasse"
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

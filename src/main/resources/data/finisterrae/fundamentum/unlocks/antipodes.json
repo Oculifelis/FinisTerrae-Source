@@ -1,0 +1,21 @@
+{
+  "name": "unlock.finisterrae.antipodes",
+  "description": "unlock.finisterrae.antipodes.desc",
+  "icon": "finisterrae:halo_stone",
+  "grant": [
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/fallow"
+    },
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/halo"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:void_hunter",
+      "min": 1
+    }
+  ]
+}

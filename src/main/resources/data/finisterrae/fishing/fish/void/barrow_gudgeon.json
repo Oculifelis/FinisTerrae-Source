@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:barrow_gudgeon_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:barrow_gudgeon",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.barrow_gudgeon",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 24,
+    "typical_high_cm": 18,
+    "typical_low_cm": 10
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

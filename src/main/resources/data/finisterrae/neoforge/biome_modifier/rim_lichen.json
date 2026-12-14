@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:end_barrens",
+    "minecraft:small_end_islands",
+    "finisterrae:pearlgrass_downs",
+    "finisterrae:rimward_shallows",
+    "finisterrae:chorus_tangle",
+    "finisterrae:drift_isles",
+    "finisterrae:lantern_cliffs"
+  ],
+  "features": "finisterrae:rim_lichen",
+  "step": "vegetal_decoration"
+}

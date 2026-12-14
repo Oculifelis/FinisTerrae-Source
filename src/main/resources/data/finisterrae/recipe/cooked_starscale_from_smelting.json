@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:starscale",
+  "result": {
+    "id": "finisterrae:cooked_starscale"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

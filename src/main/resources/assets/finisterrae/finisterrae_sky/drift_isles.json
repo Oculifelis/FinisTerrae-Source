@@ -1,0 +1,15 @@
+{
+  "style": "rimward",
+  "seed": 929,
+  "colors": {
+    "deep": "#030a14",
+    "mid": "#1a2c3c",
+    "glow": "#e8f2e6",
+    "accent": "#b4d2b4",
+    "accent2": "#8ca0d2"
+  },
+  "fog": "#122030",
+  "biomes": [
+    "finisterrae:drift_isles"
+  ]
+}

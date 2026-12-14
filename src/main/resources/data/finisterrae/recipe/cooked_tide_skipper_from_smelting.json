@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:tide_skipper",
+  "result": {
+    "id": "finisterrae:cooked_tide_skipper"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

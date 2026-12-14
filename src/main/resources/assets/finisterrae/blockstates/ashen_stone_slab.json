@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "finisterrae:block/ashen_stone_slab"
+    },
+    "type=top": {
+      "model": "finisterrae:block/ashen_stone_slab_top"
+    },
+    "type=double": {
+      "model": "finisterrae:block/ashen_stone"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/void_kelp_plant"
+      },
+      {
+        "model": "finisterrae:block/void_kelp_plant_1"
+      },
+      {
+        "model": "finisterrae:block/void_kelp_plant_2"
+      }
+    ]
+  }
+}

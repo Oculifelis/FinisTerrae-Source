@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "finisterrae:bleached_chorus_tangle_planks"
+  ],
+  "result": {
+    "id": "finisterrae:bleached_chorus_tangle_button"
+  }
+}

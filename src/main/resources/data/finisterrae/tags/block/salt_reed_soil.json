@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:end_stone",
+    "finisterrae:ashen_stone",
+    "finisterrae:void_salt_block",
+    "finisterrae:void_salt_ore",
+    "finisterrae:void_sand",
+    "finisterrae:ash_lichen"
+  ]
+}

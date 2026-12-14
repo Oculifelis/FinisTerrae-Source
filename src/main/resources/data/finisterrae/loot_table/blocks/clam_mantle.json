@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/clam_mantle",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:clam_mantle"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "finisterrae:buried_cache",
+  "config": {
+    "container": {
+      "Name": "minecraft:chest",
+      "Properties": {
+        "facing": "north",
+        "type": "single",
+        "waterlogged": "false"
+      }
+    },
+    "cover": {
+      "Name": "finisterrae:ebb_sand"
+    },
+    "loot_table": "finisterrae:chests/ebb_cache"
+  }
+}

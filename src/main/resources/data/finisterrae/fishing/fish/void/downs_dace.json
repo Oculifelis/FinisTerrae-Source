@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:downs_dace_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:downs_dace",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.downs_dace",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 29,
+    "typical_high_cm": 22,
+    "typical_low_cm": 13
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

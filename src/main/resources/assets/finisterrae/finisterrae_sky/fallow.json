@@ -1,0 +1,15 @@
+{
+  "style": "fallow",
+  "seed": 74,
+  "colors": {
+    "deep": "#141016",
+    "mid": "#4e4246",
+    "glow": "#f0dec4",
+    "accent": "#f5aa50",
+    "accent2": "#ffe1aa"
+  },
+  "fog": "#372e33",
+  "biomes": [
+    "finisterrae:fallow"
+  ]
+}

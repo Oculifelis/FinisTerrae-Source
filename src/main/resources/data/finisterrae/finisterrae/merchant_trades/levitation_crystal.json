@@ -1,0 +1,8 @@
+{
+  "buy": {"id": "finisterrae:rift_shard", "count": 4},
+  "sell": {"id": "finisterrae:levitation_crystal", "count": 2},
+  "max_uses": 3,
+  "xp": 1,
+  "price_multiplier": 0.05,
+  "always": false
+}

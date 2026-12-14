@@ -1,0 +1,15 @@
+{
+  "style": "ossarium",
+  "seed": 407,
+  "colors": {
+    "deep": "#3a3838",
+    "mid": "#96928a",
+    "glow": "#ece8de",
+    "accent": "#d6c4aa",
+    "accent2": "#f6f4ee"
+  },
+  "fog": "#716e69",
+  "biomes": [
+    "finisterrae:ossarium"
+  ]
+}

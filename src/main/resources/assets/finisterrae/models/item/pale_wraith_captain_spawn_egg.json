@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "finisterrae:item/pale_wraith_captain_spawn_egg"
+  }
+}

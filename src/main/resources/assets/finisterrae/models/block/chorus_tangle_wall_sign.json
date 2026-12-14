@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_sign",
+  "textures": {
+    "all": "finisterrae:block/chorus_tangle_sign",
+    "particle": "finisterrae:block/chorus_tangle_planks"
+  }
+}

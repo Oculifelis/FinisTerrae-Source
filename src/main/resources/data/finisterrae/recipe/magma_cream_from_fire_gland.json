@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "finisterrae:fire_gland",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "minecraft:magma_cream"
+  }
+}

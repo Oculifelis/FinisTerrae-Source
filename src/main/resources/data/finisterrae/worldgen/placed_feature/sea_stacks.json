@@ -1,0 +1,9 @@
+{
+  "feature": "finisterrae:sea_stacks",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 5
+    }
+  ]
+}

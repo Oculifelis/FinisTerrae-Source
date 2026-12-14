@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "filled=false": {
+      "model": "finisterrae:block/seal_socket"
+    },
+    "filled=true": {
+      "model": "finisterrae:block/seal_socket_filled"
+    }
+  }
+}

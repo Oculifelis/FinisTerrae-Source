@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:small_end_islands",
+    "minecraft:end_barrens",
+    "finisterrae:pearlgrass_downs",
+    "finisterrae:lantern_cliffs",
+    "finisterrae:drift_isles",
+    "finisterrae:chorus_tangle",
+    "finisterrae:ossarium",
+    "finisterrae:halo",
+    "finisterrae:fallow"
+  ]
+}

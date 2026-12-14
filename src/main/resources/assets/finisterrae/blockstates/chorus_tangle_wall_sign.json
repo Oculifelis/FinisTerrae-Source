@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "finisterrae:block/chorus_tangle_wall_sign",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "finisterrae:block/chorus_tangle_wall_sign",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "finisterrae:block/chorus_tangle_wall_sign"
+    },
+    "facing=west": {
+      "model": "finisterrae:block/chorus_tangle_wall_sign",
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "chorus_coil",
+    "size": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 36,
+      "max_inclusive": 56
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:chorus_crag"
+      },
+      "top": {
+        "Name": "finisterrae:chorus_pith",
+        "Properties": {
+          "shade": "4"
+        }
+      },
+      "coil": {
+        "Name": "finisterrae:chorus_tangle_log"
+      },
+      "ground": {
+        "Name": "finisterrae:chorus_pith"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:hook_sprouts"
+      },
+      {
+        "Name": "finisterrae:tangle_sprouts"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:chorus_tassel"
+      }
+    ],
+    "plant_chance": 0.15,
+    "hang_chance": 0.15,
+    "replace": "#finisterrae:landmark_ground"
+  }
+}

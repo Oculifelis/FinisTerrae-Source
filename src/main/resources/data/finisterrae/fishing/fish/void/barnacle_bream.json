@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:barnacle_bream_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:barnacle_bream",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.barnacle_bream",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 64,
+    "typical_high_cm": 48,
+    "typical_low_cm": 28
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

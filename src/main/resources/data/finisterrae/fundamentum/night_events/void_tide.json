@@ -1,0 +1,22 @@
+{
+  "chance": 0.12,
+  "priority": 1,
+  "dimension": "minecraft:the_end",
+  "cooldown": 3,
+  "duration": 0,
+  "fog": {
+    "color": "#3A1F6B",
+    "strength": 0.25
+  },
+  "sky": {
+    "color": "#5B3FA8",
+    "strength": 0.2
+  },
+  "title": {
+    "title": "event.finisterrae.void_tide",
+    "subtitle": "event.finisterrae.void_tide.sub",
+    "color": "fog"
+  },
+  "start_message": "message.finisterrae.void_tide",
+  "end_message": "message.finisterrae.void_tide_end"
+}

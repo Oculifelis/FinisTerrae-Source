@@ -1,0 +1,27 @@
+{
+  "name": "unlock.finisterrae.ghost_ship",
+  "description": "unlock.finisterrae.ghost_ship.desc",
+  "icon": "finisterrae:ghost_sailcloth",
+  "grant": [
+    {
+      "type": "unlocked",
+      "id": "finisterrae:biome/drift_isles"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:bone_deckhand",
+      "min": 1
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:deckhand_shade",
+      "min": 1
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:spectral_bell"
+    }
+  ]
+}

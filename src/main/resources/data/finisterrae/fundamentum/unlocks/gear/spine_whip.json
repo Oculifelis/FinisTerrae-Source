@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.spine_whip",
+  "description": "unlock.finisterrae.gear.spine_whip.desc",
+  "icon": "finisterrae:spine_whip",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:spine_whip"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:void_serpent",
+      "min": 1
+    }
+  ]
+}

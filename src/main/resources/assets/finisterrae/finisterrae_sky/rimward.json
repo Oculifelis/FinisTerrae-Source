@@ -1,0 +1,15 @@
+{
+  "style": "rimward",
+  "seed": 314,
+  "colors": {
+    "deep": "#040e1e",
+    "mid": "#143858",
+    "glow": "#c8f0ff",
+    "accent": "#78e6f0",
+    "accent2": "#96aaff"
+  },
+  "fog": "#0e2741",
+  "biomes": [
+    "finisterrae:rimward_shallows"
+  ]
+}

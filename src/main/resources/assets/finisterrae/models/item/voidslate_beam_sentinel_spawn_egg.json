@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "finisterrae:item/voidslate_beam_sentinel_spawn_egg"
+  }
+}

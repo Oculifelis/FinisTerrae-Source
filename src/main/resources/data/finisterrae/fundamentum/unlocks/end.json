@@ -1,0 +1,15 @@
+{
+  "name": "unlock.finisterrae.end",
+  "description": "unlock.finisterrae.end.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "minecraft:end/root"
+    },
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/in_end"
+    }
+  ]
+}

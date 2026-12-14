@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "finisterrae:block/chorus_tangle_planks",
+    "side": "finisterrae:block/chorus_tangle_planks",
+    "top": "finisterrae:block/chorus_tangle_planks"
+  }
+}

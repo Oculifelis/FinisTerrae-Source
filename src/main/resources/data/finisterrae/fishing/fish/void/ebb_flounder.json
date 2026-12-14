@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:ebb_flounder_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "finisterrae:the_ebb"
+      ]
+    }
+  ],
+  "fish": "finisterrae:ebb_flounder",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.ebb_flounder",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 8.0,
+  "size": {
+    "record_high_cm": 56,
+    "typical_high_cm": 42,
+    "typical_low_cm": 24
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

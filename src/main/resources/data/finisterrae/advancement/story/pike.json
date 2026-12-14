@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "finisterrae:voidmaw_pike"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.pike"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.pike.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:voidmaw_pike"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/pearl",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

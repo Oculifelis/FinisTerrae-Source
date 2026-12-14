@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_inventory",
+  "textures": {
+    "texture": "finisterrae:block/bleached_chorus_tangle_planks"
+  }
+}

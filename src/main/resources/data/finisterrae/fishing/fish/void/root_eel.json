@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:root_eel_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "minecraft:small_end_islands"
+      ]
+    }
+  ],
+  "fish": "finisterrae:root_eel",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.root_eel",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 128,
+    "typical_high_cm": 96,
+    "typical_low_cm": 56
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "finisterrae:marrow_oil"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.mite"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.mite.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:entity_type": "finisterrae:marrow_mite"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/oil",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

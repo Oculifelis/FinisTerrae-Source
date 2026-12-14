@@ -1,0 +1,13 @@
+{
+  "sound": "finisterrae:music.biome.ashen",
+  "priority": 10,
+  "fade_in": 80,
+  "fade_out": 80,
+  "dimension": "minecraft:the_end",
+  "biomes": [
+    "finisterrae:ashen_reach",
+    "finisterrae:ashen_strata",
+    "finisterrae:ember_craters"
+  ],
+  "boss": false
+}

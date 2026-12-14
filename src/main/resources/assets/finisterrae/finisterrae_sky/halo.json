@@ -1,0 +1,15 @@
+{
+  "style": "halo",
+  "seed": 53,
+  "colors": {
+    "deep": "#080816",
+    "mid": "#242854",
+    "glow": "#ffecc8",
+    "accent": "#ffd68c",
+    "accent2": "#aabeff"
+  },
+  "fog": "#191b3b",
+  "biomes": [
+    "finisterrae:halo"
+  ]
+}

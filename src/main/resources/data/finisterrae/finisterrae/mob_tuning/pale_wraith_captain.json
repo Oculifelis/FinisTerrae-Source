@@ -1,0 +1,20 @@
+{
+  "max_health": 180.0,
+  "armor": 10.0,
+  "attack_damage": 10.0,
+  "movement_speed": 0.26,
+  "knockback_resistance": 0.9,
+  "follow_range": 40.0,
+  "hook_range": 18,
+  "hook_pull": 1.6,
+  "hook_damage": 5,
+  "cannon_volley": 6,
+  "cannon_gap_ticks": 6,
+  "cannon_damage": 6,
+  "tail_radius": 5,
+  "tail_damage": 12,
+  "tail_knockback": 1.2,
+  "chain_warn_ticks": 24,
+  "chain_damage": 6,
+  "chain_root_ticks": 50
+}

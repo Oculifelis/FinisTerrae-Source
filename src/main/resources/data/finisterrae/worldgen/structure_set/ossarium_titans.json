@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_landmarks"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 61204417,
+    "separation": 10,
+    "spacing": 24,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "minecraft:end_cities",
+      "chunk_count": 6
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:ossarium_bridge",
+      "weight": 2
+    },
+    {
+      "structure": "finisterrae:ossarium_skull",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:ossarium_buried",
+      "weight": 1
+    }
+  ]
+}

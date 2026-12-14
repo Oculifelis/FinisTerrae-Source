@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_attached_hanging_sign_rot_1",
+  "textures": {
+    "all": "finisterrae:block/bleached_chorus_tangle_hanging_sign",
+    "particle": "finisterrae:block/stripped_bleached_chorus_tangle_log"
+  }
+}

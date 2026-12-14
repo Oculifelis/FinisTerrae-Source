@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:voidslate_slab",
+    "finisterrae:polished_voidslate_slab",
+    "finisterrae:voidslate_brick_slab",
+    "finisterrae:aether_marble_slab",
+    "finisterrae:void_floor_slab",
+    "finisterrae:ashen_stone_slab",
+    "finisterrae:polished_ashen_stone_slab",
+    "finisterrae:ashen_brick_slab",
+    "finisterrae:voidslate_roof_tile_slab"
+  ]
+}

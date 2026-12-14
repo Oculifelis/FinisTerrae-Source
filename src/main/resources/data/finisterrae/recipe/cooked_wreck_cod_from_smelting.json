@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:wreck_cod",
+  "result": {
+    "id": "finisterrae:cooked_wreck_cod"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

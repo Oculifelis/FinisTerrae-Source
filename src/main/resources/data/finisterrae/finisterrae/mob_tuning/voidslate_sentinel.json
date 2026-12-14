@@ -1,0 +1,8 @@
+{
+  "max_health": 50.0,
+  "armor": 10.0,
+  "attack_damage": 9.0,
+  "movement_speed": 0.22,
+  "knockback_resistance": 0.6,
+  "follow_range": 24.0
+}

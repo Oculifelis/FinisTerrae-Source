@@ -1,0 +1,13 @@
+{
+  "values": [
+    "finisterrae:void_oil",
+    {
+      "id": "finisterrae:starlit_oil",
+      "required": false
+    },
+    {
+      "id": "finisterrae:halo_mote",
+      "required": false
+    }
+  ]
+}

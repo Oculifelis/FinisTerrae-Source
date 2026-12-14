@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:golem_plate",
+      "required": false
+    }
+  ]
+}

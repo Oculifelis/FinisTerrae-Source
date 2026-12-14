@@ -1,0 +1,169 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+    id 'idea'
+}
+
+version = "${mod_version}+${minecraft_version}-neoforge"
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+repositories {
+    mavenCentral()
+    maven {
+        name = 'Curios'
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+}
+
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+// Fundamentum is taken as a jar in libs/ (not committed) and is required to build.
+def fundamentumJar = file("libs/${fundamentum_file}")
+if (!fundamentumJar.exists()) {
+    throw new GradleException("Finis Terrae needs libs/${fundamentum_file} (Fundamentum) to build.")
+}
+
+dependencies {
+    implementation files(fundamentumJar)
+    // Curios is optional for Finis Terrae: compiled against its API only, and only touched when it is loaded
+    // (dev.finisterrae.compat.Curios). Fundamentum needs it at runtime in dev.
+    localRuntime "top.theillusivec4.curios:curios-neoforge:${curios_version}"
+    localRuntime fileTree('libs/extra') { include '*.jar' }
+}
+
+// In-game checks: a second mod, loaded only by `runClient -Pautotest=1`.
+sourceSets {
+    autotest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run')
+        }
+        server {
+            server()
+            gameDirectory = project.file('run-server')
+            programArgument '--nogui'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+            jvmArgument '-Xmx2G'
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+        if (project.hasProperty('autotest')) {
+            finisterrae_autotest {
+                sourceSet(sourceSets.autotest)
+            }
+        }
+    }
+}
+
+neoForge.addModdingDependenciesTo(sourceSets.autotest)
+dependencies {
+    autotestCompileOnly files(fundamentumJar)
+}
+if (project.hasProperty('autotest')) {
+    neoForge.runs.client {
+        systemProperty 'finisterrae.autotest', project.property('autotest').toString()
+    }
+}
+
+// Headless fight tests for the hostile mobs: a third mod, loaded only by `runGameTestServer -Pgametest=1`.
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output
+        runtimeClasspath += sourceSets.main.output
+    }
+}
+neoForge.addModdingDependenciesTo(sourceSets.gametest)
+dependencies {
+    gametestCompileOnly files(fundamentumJar)
+}
+if (project.hasProperty('gametest')) {
+    // The module switches for the GameTest run folder: -Pmodulesoff=1 boots with every switch off, otherwise all on
+    def modulesFile = file('run-gametest/config/fundamentum/finisterrae/modules.json5')
+    def modulesValue = project.hasProperty('modulesoff') ? 'false' : 'true'
+    modulesFile.parentFile.mkdirs()
+    modulesFile.text = '{' + System.lineSeparator() + ['glimmerdeep_link', 'void_mobs', 'ashen_mobs', 'shore_critters',
+        'void_citadel', 'void_lighthouses', 'ashen_landmarks', 'drift_landmarks', 'ghost_ship', 'void_leviathan', 'rifts',
+        'void_diving', 'void_transmutation', 'void_oil'].collect { "  \"${it}\": ${modulesValue}" }.join(',' + System.lineSeparator()) +
+        System.lineSeparator() + '}' + System.lineSeparator()
+    neoForge {
+        runs {
+            gameTestServer {
+                type = "gameTestServer"
+                gameDirectory = project.file('run-gametest')
+                systemProperty 'neoforge.enabledGameTestNamespaces', 'finisterrae_gametest'
+                systemProperty 'finisterrae.gametest.modulesoff', project.hasProperty('modulesoff').toString()
+            }
+        }
+        mods {
+            finisterrae_gametest {
+                sourceSet(sourceSets.gametest)
+            }
+        }
+    }
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            fundamentum_range      : fundamentum_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.named('processResources', ProcessResources).configure {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('jar') {
+    from([file('LICENSE'), file('COPYING'), file('CREDITS.md')]) {
+        into 'META-INF'
+    }
+}
+
+// Release jar name, the same format for every mod and MC version: <modid>-<mc>-<version>.jar
+afterEvaluate {
+    def releaseVersion = project.version.toString().replaceFirst(/\+(?:mc)?\d+(?:\.\d+)*/, '').replaceFirst(/-(?:neoforge|forge|fabric)$/, '')
+    def releaseJar = ['remapJar', 'reobfJar', 'jar'].collect { tasks.findByName(it) }.find { it instanceof AbstractArchiveTask }
+    if (releaseJar != null) releaseJar.archiveFileName.set("${project.mod_id}-${project.minecraft_version}-${releaseVersion}.jar")
+}

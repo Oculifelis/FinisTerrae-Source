@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "finisterrae:ash_gar",
+  "result": {
+    "id": "finisterrae:cooked_ash_gar"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

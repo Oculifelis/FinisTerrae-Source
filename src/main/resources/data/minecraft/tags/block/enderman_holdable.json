@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:tidebloom",
+    "finisterrae:pearlgrass_block",
+    "finisterrae:ebb_sand",
+    "finisterrae:knotted_chorus_plant_1",
+    "finisterrae:knotted_chorus_plant_2",
+    "finisterrae:knotted_chorus_plant_3",
+    "finisterrae:knotted_chorus_plant_4",
+    "finisterrae:knotted_chorus_plant_5",
+    "finisterrae:knotted_chorus_plant_6",
+    "finisterrae:flint_turf",
+    "finisterrae:tallow_thrift",
+    "finisterrae:pearl_bells",
+    "finisterrae:ash_bloom",
+    "finisterrae:driftbloom"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "type": "finisterrae:giant_fallow_tree",
+  "config": {
+    "wood": {
+      "Name": "finisterrae:fallow_wood",
+      "Properties": {
+        "axis": "y"
+      }
+    },
+    "pod": {
+      "Name": "finisterrae:fallow_pod"
+    },
+    "filament": {
+      "Name": "minecraft:pale_hanging_moss",
+      "Properties": {
+        "tip": "false"
+      }
+    },
+    "trunk": {
+      "height": [17, 22],
+      "radius": [3.0, 3.6],
+      "taper": 0.4,
+      "lean": [1.0, 2.5],
+      "lobes": [4, 6],
+      "lobe_depth": 0.28,
+      "twist": [0.8, 1.6],
+      "base_flare": 2.2,
+      "flare_height": 4,
+      "buttresses": [4, 6],
+      "buttress_height": 6,
+      "buttress_reach": [4, 8],
+      "burls": [3, 6]
+    },
+    "crown": {
+      "spread": [20, 25],
+      "height": [20, 26],
+      "points": [1400, 1900],
+      "billows": [3, 6],
+      "step": 1.6,
+      "influence": 10,
+      "kill": 2.6,
+      "pipe": 2.3,
+      "droop": 0.6,
+      "twigs": [0, 2]
+    },
+    "roots": {
+      "count": [7, 10],
+      "reach": [18, 28],
+      "wander": 0.35,
+      "hang": [8, 14],
+      "arch": 0.3
+    },
+    "hangs": {
+      "filaments": [80, 120],
+      "length": [3, 9],
+      "tendrils": [3, 5]
+    },
+    "pods": {
+      "clusters": [8, 12],
+      "size": [3, 6],
+      "stalk": [1, 3]
+    }
+  }
+}

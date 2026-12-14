@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "FF",
+    "FF"
+  ],
+  "key": {
+    "F": "finisterrae:ash_fibre"
+  },
+  "result": {
+    "id": "minecraft:light_gray_wool"
+  }
+}

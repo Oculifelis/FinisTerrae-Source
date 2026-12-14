@@ -1,0 +1,25 @@
+{
+  "criteria": {
+    "ash_kiln": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "finisterrae:ash_kiln"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ash_kiln"
+    ]
+  ]
+}

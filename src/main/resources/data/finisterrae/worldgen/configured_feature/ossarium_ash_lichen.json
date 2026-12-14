@@ -1,0 +1,20 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "finisterrae:ossarium",
+    "top": {
+      "Name": "finisterrae:ash_lichen"
+    },
+    "under": {
+      "Name": "minecraft:end_stone"
+    },
+    "depth": 1,
+    "replace": [
+      "minecraft:end_stone"
+    ],
+    "coverage": 0.72,
+    "scale": 22,
+    "min_y": 108,
+    "salt": 11
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_hanging_sign",
+  "textures": {
+    "all": "finisterrae:block/chorus_tangle_hanging_sign",
+    "particle": "finisterrae:block/stripped_chorus_tangle_log"
+  }
+}

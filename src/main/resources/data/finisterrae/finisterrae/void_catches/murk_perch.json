@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/murk_perch",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:sepia"
+  ]
+}

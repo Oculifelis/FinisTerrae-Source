@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:pearlgrass_downs",
+  "share": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands"
+  ],
+  "height": [
+    0.0,
+    10.0
+  ],
+  "weight": 0.35,
+  "side": "high",
+  "scale": 192,
+  "enabled": true
+}

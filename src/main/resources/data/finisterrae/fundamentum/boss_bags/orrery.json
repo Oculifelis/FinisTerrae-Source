@@ -1,0 +1,11 @@
+{
+  "entity": "finisterrae:orrery",
+  "item": "finisterrae:orrery_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/orrery_bag",
+  "xp": true,
+  "always": [
+    {
+      "item": "finisterrae:star_seal"
+    }
+  ]
+}

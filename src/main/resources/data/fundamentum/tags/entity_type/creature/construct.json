@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:shulker_golem",
+      "required": false
+    },
+    {
+      "id": "finisterrae:orrery",
+      "required": false
+    },
+    {
+      "id": "finisterrae:voidslate_sentinel",
+      "required": false
+    },
+    {
+      "id": "finisterrae:voidslate_beam_sentinel",
+      "required": false
+    },
+    {
+      "id": "finisterrae:gloomshell",
+      "required": false
+    },
+    {
+      "id": "finisterrae:chain_warden",
+      "required": false
+    },
+    {
+      "id": "finisterrae:rune_wisp",
+      "required": false
+    }
+  ]
+}

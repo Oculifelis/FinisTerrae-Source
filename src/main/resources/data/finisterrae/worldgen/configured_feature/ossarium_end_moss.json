@@ -1,0 +1,16 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "finisterrae:ossarium",
+    "top": {
+      "Name": "finisterrae:end_moss"
+    },
+    "under": {
+      "Name": "minecraft:end_stone"
+    },
+    "depth": 1,
+    "replace": [
+      "minecraft:end_stone"
+    ]
+  }
+}

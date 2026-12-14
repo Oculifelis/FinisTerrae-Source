@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:end_stone",
+    "finisterrae:end_moss",
+    "finisterrae:pearlgrass_block",
+    "finisterrae:chorus_tangle_log",
+    "finisterrae:chorus_tangle_wood",
+    "finisterrae:bleached_chorus_tangle_log",
+    "finisterrae:bleached_chorus_tangle_wood"
+  ]
+}
