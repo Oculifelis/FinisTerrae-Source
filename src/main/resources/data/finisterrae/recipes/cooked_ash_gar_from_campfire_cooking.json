@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:ash_gar"
+  },
+  "result": "finisterrae:cooked_ash_gar",
+  "experience": 0.35,
+  "cookingtime": 600
+}

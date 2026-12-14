@@ -1,0 +1,39 @@
+{
+  "name": "unlock.finisterrae.link.glimmerdeep",
+  "description": "unlock.finisterrae.link.glimmerdeep.desc",
+  "icon": "finisterrae:prism_lens",
+  "grant": [
+    {
+      "type": "item",
+      "id": "glimmerdeep:prism_shard"
+    },
+    {
+      "type": "item",
+      "id": "glimmerdeep:stardust"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:prism_lens"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:starlit_oil"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:halo_mote"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:umbral_prism"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:spectral_lure"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:whalesong_shard"
+    }
+  ]
+}

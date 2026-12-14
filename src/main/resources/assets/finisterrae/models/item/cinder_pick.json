@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/cinder_pick_3d_c"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/cinder_pick_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/cinder_pick_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/cinder_pick_model"
+    }
+  }
+}

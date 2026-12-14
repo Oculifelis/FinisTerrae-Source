@@ -1,0 +1,25 @@
+{
+  "forge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "ashen_landmarks"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 29750361,
+    "separation": 5,
+    "spacing": 14,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "finisterrae:fallen_stones",
+      "chunk_count": 3
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:ash_kiln",
+      "weight": 1
+    }
+  ]
+}

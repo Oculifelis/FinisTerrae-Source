@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/spine_whip_in_hand"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/spine_whip_icon"
+    },
+    "ground": {
+      "parent": "finisterrae:item/spine_whip_icon"
+    },
+    "gui": {
+      "parent": "finisterrae:item/spine_whip_icon"
+    }
+  }
+}

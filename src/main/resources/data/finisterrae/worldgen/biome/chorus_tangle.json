@@ -1,0 +1,82 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 2759218,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:reverse_portal"
+      },
+      "probability": 0.005
+    }
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_giant_tangle_tree",
+      "finisterrae:shore_tangle_tree",
+      "finisterrae:shore_fallen_trunk",
+      "finisterrae:shore_knot_bush",
+      "finisterrae:shore_tangle_arch",
+      "finisterrae:shore_chorus_spire",
+      "finisterrae:landmark_understory",
+      "finisterrae:landmark_chorus_coil"
+    ],
+    [],
+    [
+      "finisterrae:chorus_end_moss"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:patch_knotted_chorus_a",
+      "finisterrae:patch_knotted_chorus_b",
+      "finisterrae:patch_knotted_chorus_c",
+      "finisterrae:void_kelp",
+      "finisterrae:shore_tangle_creepers",
+      "finisterrae:patch_tangle_sprouts",
+      "finisterrae:patch_curl_fern",
+      "finisterrae:patch_hook_sprouts"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:void_louse",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 10
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

@@ -1,0 +1,6 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "finisterrae:item/spine_whip_in_hand"
+ }
+}

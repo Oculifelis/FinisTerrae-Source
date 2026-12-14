@@ -1,0 +1,13 @@
+{
+  "type": "finisterrae:ossarium_titan",
+  "biomes": "#finisterrae:has_structure/ossarium",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "look": "skull",
+  "scale": 1.3,
+  "min_ground": 40,
+  "min_gap": 10,
+  "max_gap": 40,
+  "site_tries": 12
+}

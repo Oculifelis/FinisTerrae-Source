@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/ash_gar",
+  "weight": 15,
+  "biomes": [
+    "finisterrae:ashen_reach",
+    "minecraft:end_barrens"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "respawn_minutes": 60,
+  "range": 32,
+  "bag": "finisterrae:shulker_golem_bag",
+  "lift_radius": 100
+}

@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/mandible_scythe_in_hand"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/mandible_scythe_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/mandible_scythe_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/mandible_scythe_model"
+    }
+  }
+}

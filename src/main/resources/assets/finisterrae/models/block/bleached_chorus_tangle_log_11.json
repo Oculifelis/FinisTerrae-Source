@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "finisterrae:block/bleached_chorus_tangle_log_top",
+    "side": "finisterrae:block/bleached_chorus_tangle_log_11"
+  }
+}

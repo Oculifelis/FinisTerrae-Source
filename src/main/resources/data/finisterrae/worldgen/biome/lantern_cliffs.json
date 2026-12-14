@@ -1,0 +1,100 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 2367516,
+    "sky_color": 0,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "particle": {
+      "options": {
+        "type": "minecraft:dust",
+        "color": [
+          1.0,
+          0.702,
+          0.3608
+        ],
+        "scale": 0.45
+      },
+      "probability": 0.004
+    }
+  },
+  "features": [
+    [],
+    [],
+    [
+      "finisterrae:chalk_cliffs",
+      "finisterrae:sea_stacks"
+    ],
+    [],
+    [
+      "minecraft:end_gateway_return",
+      "finisterrae:shore_shingle",
+      "finisterrae:shore_keeper_ruin",
+      "finisterrae:shore_cliff_lanterns",
+      "finisterrae:shore_lantern_post",
+      "finisterrae:shore_chalk_scree",
+      "finisterrae:shore_chalk_arch",
+      "finisterrae:shore_cairn_light",
+      "finisterrae:landmark_bent_cliff_tree"
+    ],
+    [],
+    [
+      "finisterrae:flint_turf"
+    ],
+    [],
+    [],
+    [
+      "finisterrae:void_kelp",
+      "finisterrae:patch_tallow_grass",
+      "finisterrae:patch_tall_tallow_grass",
+      "finisterrae:patch_tallow_thrift",
+      "finisterrae:patch_cliff_bell"
+    ]
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "finisterrae:void_louse",
+        "maxCount": 4,
+        "minCount": 2,
+        "weight": 10
+      },
+      {
+        "type": "finisterrae:shore_skitter",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 6
+      },
+      {
+        "type": "finisterrae:drift_ray",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 8
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.5
+}

@@ -1,0 +1,11 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/mariculture_enderfish",
+  "weight": 10,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "requires_mod": "mariculture",
+  "display": [
+    "mariculture:enderfish"
+  ]
+}

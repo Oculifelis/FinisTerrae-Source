@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.ember_craters",
+  "description": "unlock.finisterrae.biome.ember_craters.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/ember_craters"
+    }
+  ]
+}

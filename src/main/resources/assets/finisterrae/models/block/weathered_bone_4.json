@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "finisterrae:block/weathered_bone_4"
+  }
+}

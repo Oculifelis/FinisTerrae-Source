@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/marrow_nylium"
+      },
+      {
+        "model": "finisterrae:block/marrow_nylium",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/marrow_nylium",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/marrow_nylium",
+        "y": 270
+      }
+    ]
+  }
+}

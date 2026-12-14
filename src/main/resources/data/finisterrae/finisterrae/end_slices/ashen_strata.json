@@ -1,0 +1,14 @@
+{
+  "biome": "finisterrae:ashen_strata",
+  "share": [
+    "minecraft:end_highlands"
+  ],
+  "height": [
+    0.25,
+    10.0
+  ],
+  "weight": 0.32,
+  "side": "high",
+  "scale": 288,
+  "enabled": true
+}

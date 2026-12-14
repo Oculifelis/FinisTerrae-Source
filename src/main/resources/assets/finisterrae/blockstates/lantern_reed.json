@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "finisterrae:block/lantern_reed_bottom"
+    },
+    "half=upper": {
+      "model": "finisterrae:block/lantern_reed_top"
+    }
+  }
+}

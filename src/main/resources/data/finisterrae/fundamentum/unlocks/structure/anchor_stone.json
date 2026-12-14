@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.anchor_stone",
+  "description": "unlock.finisterrae.structure.anchor_stone.desc",
+  "icon": "finisterrae:rift_shard",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/anchor_stone"
+    }
+  ]
+}

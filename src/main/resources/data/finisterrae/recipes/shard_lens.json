@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " S ",
+    "SGS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "finisterrae:rift_shard"
+    },
+    "G": {
+      "item": "minecraft:spyglass"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "finisterrae:shard_lens"
+  }
+}

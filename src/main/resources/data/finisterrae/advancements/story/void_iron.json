@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "finisterrae:void_iron_block"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.void_iron"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.void_iron.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:void_iron_block"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/oil",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

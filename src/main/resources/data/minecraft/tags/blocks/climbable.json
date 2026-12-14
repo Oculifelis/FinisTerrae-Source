@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:void_kelp",
+    "finisterrae:void_kelp_plant",
+    "finisterrae:cliff_lantern",
+    "finisterrae:drift_roots",
+    "finisterrae:drift_roots_plant",
+    "finisterrae:tangle_creeper",
+    "finisterrae:tangle_creeper_plant",
+    "finisterrae:tassel_vine",
+    "finisterrae:pod_lantern",
+    "finisterrae:ink_drip",
+    "finisterrae:lantern_bulb",
+    "finisterrae:chorus_tassel",
+    "finisterrae:shade_moss",
+    "finisterrae:root_tassel",
+    "finisterrae:tassel_vine_plant",
+    "finisterrae:pod_lantern_plant",
+    "finisterrae:ink_drip_plant",
+    "finisterrae:lantern_bulb_plant",
+    "finisterrae:chorus_tassel_plant",
+    "finisterrae:shade_moss_plant",
+    "finisterrae:root_tassel_plant"
+  ]
+}

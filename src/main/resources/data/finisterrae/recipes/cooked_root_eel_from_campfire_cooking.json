@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:root_eel"
+  },
+  "result": "finisterrae:cooked_root_eel",
+  "experience": 0.35,
+  "cookingtime": 600
+}

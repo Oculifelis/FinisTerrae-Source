@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:end_highlands",
+  "features": "finisterrae:highlands_ash_lichen",
+  "step": "local_modifications"
+}

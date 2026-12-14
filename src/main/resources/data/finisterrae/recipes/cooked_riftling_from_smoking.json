@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:riftling"
+  },
+  "result": "finisterrae:cooked_riftling",
+  "experience": 0.35,
+  "cookingtime": 100
+}

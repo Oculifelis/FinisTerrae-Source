@@ -1,0 +1,1 @@
+{"loader":"forge:composite","ambientocclusion":false,"render_type":"minecraft:cutout","textures":{"particle":"finisterrae:block/fallow_root"},"children":{"core":{"parent":"finisterrae:block/fallow_root_strand/s3_d0_z3_t_x"},"joint":{"parent":"finisterrae:block/fallow_root_strand/j_s3_d0_z3_b3"}}}

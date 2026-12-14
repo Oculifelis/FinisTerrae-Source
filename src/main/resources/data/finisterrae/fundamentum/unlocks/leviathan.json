@@ -1,0 +1,21 @@
+{
+  "name": "unlock.finisterrae.leviathan",
+  "description": "unlock.finisterrae.leviathan.desc",
+  "icon": "finisterrae:marrow_oil",
+  "grant": [
+    {
+      "type": "unlocked",
+      "id": "finisterrae:structure/void_lighthouse"
+    },
+    {
+      "type": "item",
+      "id": "finisterrae:marrow_oil"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:void_leviathan",
+      "min": 1
+    }
+  ]
+}

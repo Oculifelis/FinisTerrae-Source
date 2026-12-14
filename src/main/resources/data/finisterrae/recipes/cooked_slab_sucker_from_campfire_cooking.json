@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:slab_sucker"
+  },
+  "result": "finisterrae:cooked_slab_sucker",
+  "experience": 0.35,
+  "cookingtime": 600
+}

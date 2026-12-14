@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/starshard_wand_in_hand"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/starshard_wand_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/starshard_wand_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/starshard_wand_model"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "item": "finisterrae:shell_shield",
+  "block_delay_seconds": 0.15,
+  "disable_cooldown_scale": 0.75,
+  "speed_while_blocking": 0.25,
+  "parry": {
+    "window": 6,
+    "rearm": 18,
+    "stagger_ticks": 35,
+    "knockback": 0.7,
+    "reflect": true,
+    "reflect_speed": 1.2
+  },
+  "bash": {
+    "damage": 5.0,
+    "knockback": 1.5,
+    "reach": 3.0,
+    "angle": 70.0,
+    "cooldown": 40,
+    "stagger_ticks": 35,
+    "durability": 1,
+    "trigger": "use"
+  },
+  "element_resistance": {
+    "fundamentum:shadow": 0.4,
+    "fundamentum:arcane": 0.4
+  }
+}

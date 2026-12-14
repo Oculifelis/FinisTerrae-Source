@@ -1,0 +1,46 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_3",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood"
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_2"
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_3"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood",
+        "x": 90
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_2",
+        "x": 90
+      },
+      {
+        "model": "finisterrae:block/stripped_chorus_tangle_wood_3",
+        "x": 90
+      }
+    ]
+  }
+}

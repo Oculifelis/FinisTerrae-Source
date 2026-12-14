@@ -1,0 +1,29 @@
+{
+  "bucket": "finisterrae:shade_loach_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    }
+  ],
+  "fish": "finisterrae:shade_loach",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.shade_loach",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 55.0,
+  "size": {
+    "record_high_cm": 40,
+    "typical_high_cm": 30,
+    "typical_low_cm": 18
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

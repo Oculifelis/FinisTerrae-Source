@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "glimmerdeep"
+    },
+    {
+      "type": "finisterrae:module",
+      "module": "glimmerdeep_link"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "finisterrae:marrow_oil"
+    },
+    {
+      "item": "glimmerdeep:prism_heart"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "finisterrae:spectral_lure"
+  }
+}

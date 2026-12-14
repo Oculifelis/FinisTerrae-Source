@@ -1,0 +1,507 @@
+{
+ "clip": "idle",
+ "length": 4.0,
+ "loop": true,
+ "easing": "catmullrom",
+ "lag_deg_per_seg": -30.0,
+ "joint_swing_neck": 1.2,
+ "joint_swing_tip": 5.3,
+ "bob": 0.5,
+ "terms": [
+  {
+   "bone": "spine1",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.2,
+   "cycles": 1,
+   "phase": -30.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine1",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.36,
+   "cycles": 1,
+   "phase": -120.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine2",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.364,
+   "cycles": 1,
+   "phase": -60.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine2",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.409,
+   "cycles": 1,
+   "phase": -150.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine3",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.528,
+   "cycles": 1,
+   "phase": -90.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine3",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.458,
+   "cycles": 1,
+   "phase": -180.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine4",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.692,
+   "cycles": 1,
+   "phase": -120.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine4",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.508,
+   "cycles": 1,
+   "phase": -210.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine5",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.856,
+   "cycles": 1,
+   "phase": -150.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine5",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.557,
+   "cycles": 1,
+   "phase": -240.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine6",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.02,
+   "cycles": 1,
+   "phase": -180.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine6",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.606,
+   "cycles": 1,
+   "phase": -270.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine7",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.184,
+   "cycles": 1,
+   "phase": -210.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine7",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.655,
+   "cycles": 1,
+   "phase": -300.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine8",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.348,
+   "cycles": 1,
+   "phase": -240.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine8",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.704,
+   "cycles": 1,
+   "phase": -330.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine9",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.512,
+   "cycles": 1,
+   "phase": -270.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine9",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.754,
+   "cycles": 1,
+   "phase": -360.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine10",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.676,
+   "cycles": 1,
+   "phase": -300.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine10",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.803,
+   "cycles": 1,
+   "phase": -390.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine11",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 2.84,
+   "cycles": 1,
+   "phase": -330.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine11",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.852,
+   "cycles": 1,
+   "phase": -420.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine12",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.004,
+   "cycles": 1,
+   "phase": -360.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine12",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.901,
+   "cycles": 1,
+   "phase": -450.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine13",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.168,
+   "cycles": 1,
+   "phase": -390.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine13",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.95,
+   "cycles": 1,
+   "phase": -480.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine14",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.332,
+   "cycles": 1,
+   "phase": -420.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine14",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.0,
+   "cycles": 1,
+   "phase": -510.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine15",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.496,
+   "cycles": 1,
+   "phase": -450.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine15",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.049,
+   "cycles": 1,
+   "phase": -540.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine16",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.66,
+   "cycles": 1,
+   "phase": -480.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine16",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.098,
+   "cycles": 1,
+   "phase": -570.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine17",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.824,
+   "cycles": 1,
+   "phase": -510.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine17",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.147,
+   "cycles": 1,
+   "phase": -600.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine18",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 3.988,
+   "cycles": 1,
+   "phase": -540.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine18",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.196,
+   "cycles": 1,
+   "phase": -630.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine19",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.152,
+   "cycles": 1,
+   "phase": -570.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine19",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.246,
+   "cycles": 1,
+   "phase": -660.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine20",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.316,
+   "cycles": 1,
+   "phase": -600.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine20",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.295,
+   "cycles": 1,
+   "phase": -690.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine21",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.48,
+   "cycles": 1,
+   "phase": -630.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine21",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.344,
+   "cycles": 1,
+   "phase": -720.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine22",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.644,
+   "cycles": 1,
+   "phase": -660.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine22",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.393,
+   "cycles": 1,
+   "phase": -750.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine23",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.808,
+   "cycles": 1,
+   "phase": -690.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine23",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.442,
+   "cycles": 1,
+   "phase": -780.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine24",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 4.972,
+   "cycles": 1,
+   "phase": -720.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine24",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.492,
+   "cycles": 1,
+   "phase": -810.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine25",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 5.136,
+   "cycles": 1,
+   "phase": -750.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine25",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.541,
+   "cycles": 1,
+   "phase": -840.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine26",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 5.3,
+   "cycles": 1,
+   "phase": -780.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "spine26",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 1.59,
+   "cycles": 1,
+   "phase": -870.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "head",
+   "ch": "rot",
+   "axis": 1,
+   "amp": 1.0,
+   "cycles": 1,
+   "phase": 0.0,
+   "offset": 0.0
+  },
+  {
+   "bone": "jaw",
+   "ch": "rot",
+   "axis": 0,
+   "amp": 0.8,
+   "cycles": 1,
+   "phase": 0.0,
+   "offset": 0.8
+  },
+  {
+   "bone": "body",
+   "ch": "pos",
+   "axis": 1,
+   "amp": 0.5,
+   "cycles": 1,
+   "phase": 90.0,
+   "offset": 0.0
+  }
+ ]
+}

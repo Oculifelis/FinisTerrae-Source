@@ -1,0 +1,6 @@
+{
+  "radius": 8,
+  "slow_ticks": 80,
+  "slow_level": 2,
+  "cooldown_ticks": 300
+}

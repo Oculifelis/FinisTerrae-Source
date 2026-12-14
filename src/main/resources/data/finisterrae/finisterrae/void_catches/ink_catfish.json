@@ -1,0 +1,11 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/ink_catfish",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:sepia"
+  ],
+  "display": [
+    "finisterrae:ink_catfish",
+    "minecraft:ink_sac"
+  ]
+}

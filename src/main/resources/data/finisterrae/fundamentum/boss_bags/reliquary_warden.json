@@ -1,0 +1,11 @@
+{
+  "entity": "finisterrae:reliquary_warden",
+  "item": "finisterrae:reliquary_warden_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/reliquary_warden_bag",
+  "xp": true,
+  "always": [
+    {
+      "item": "finisterrae:crypt_seal"
+    }
+  ]
+}

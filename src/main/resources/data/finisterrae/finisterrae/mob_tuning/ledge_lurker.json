@@ -1,0 +1,13 @@
+{
+  "max_health": 24,
+  "movement_speed": 0.2,
+  "attack_damage": 5,
+  "armor": 10,
+  "lunge_range": 4.5,
+  "lunge_cooldown_ticks": 50,
+  "drag_strength": 0.9,
+  "cracking_multiplier": 2.5,
+  "guard_search_radius": 8,
+  "guard_leash": 6,
+  "guard_chase_range": 16
+}

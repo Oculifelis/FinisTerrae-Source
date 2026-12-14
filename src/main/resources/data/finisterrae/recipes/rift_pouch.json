@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SLS",
+    "LPL",
+    "SLS"
+  ],
+  "key": {
+    "S": {
+      "item": "finisterrae:rift_shard"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "finisterrae:rift_pouch"
+  }
+}

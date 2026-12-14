@@ -1,0 +1,46 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "bent_cliff_tree",
+    "size": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 10,
+        "max_inclusive": 16
+      }
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:bleached_chorus_tangle_log"
+      },
+      "crown": {
+        "Name": "minecraft:cherry_leaves",
+        "Properties": {
+          "persistent": "true"
+        }
+      },
+      "face": {
+        "Name": "finisterrae:streaked_chalk"
+      },
+      "wall": {
+        "Name": "finisterrae:cliff_lichen"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:cliff_bell"
+      },
+      {
+        "Name": "finisterrae:tallow_grass"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:cliff_lantern"
+      }
+    ],
+    "plant_chance": 0.25,
+    "hang_chance": 0.3,
+    "replace": "#finisterrae:landmark_ground"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "finisterrae:ashen_reach",
+    "top": {
+      "Name": "finisterrae:void_salt_block"
+    },
+    "under": {
+      "Name": "finisterrae:ashen_stone"
+    },
+    "depth": 1,
+    "replace": [
+      "finisterrae:ashen_stone",
+      "minecraft:end_stone"
+    ],
+    "coverage": 0.4,
+    "scale": 22,
+    "salt": 47
+  }
+}

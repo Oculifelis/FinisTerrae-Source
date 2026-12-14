@@ -1,0 +1,11 @@
+{
+  "parent": "finisterrae:item/void_rod_model",
+  "overrides": [
+    {
+      "predicate": {
+        "finisterrae:void_rod_cast": 1
+      },
+      "model": "finisterrae:item/void_rod_cast"
+    }
+  ]
+}

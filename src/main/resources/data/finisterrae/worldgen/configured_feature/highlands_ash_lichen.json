@@ -1,0 +1,20 @@
+{
+  "type": "finisterrae:biome_cover",
+  "config": {
+    "biome": "minecraft:end_highlands",
+    "top": {
+      "Name": "finisterrae:ash_lichen"
+    },
+    "under": {
+      "Name": "minecraft:end_stone"
+    },
+    "depth": 1,
+    "replace": [
+      "minecraft:end_stone"
+    ],
+    "coverage": 0.6,
+    "scale": 26,
+    "min_y": 118,
+    "salt": 37
+  }
+}

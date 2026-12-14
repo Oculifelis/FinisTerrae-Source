@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:lanternfish"
+  },
+  "result": "finisterrae:cooked_lanternfish",
+  "experience": 0.35,
+  "cookingtime": 600
+}

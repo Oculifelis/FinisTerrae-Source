@@ -1,0 +1,12 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "arsmoriendi"
+    }
+  ],
+  "type": "forge:add_features",
+  "biomes": "finisterrae:lantern_cliffs",
+  "features": "finisterrae:shore_keeper_wake",
+  "step": "surface_structures"
+}

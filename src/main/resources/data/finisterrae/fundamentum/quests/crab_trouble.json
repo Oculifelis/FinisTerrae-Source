@@ -1,0 +1,26 @@
+{
+  "name": "Crab Trouble",
+  "description": "Clear five nacre crabs from the shore.",
+  "givers": [
+    "finisterrae:void_merchant"
+  ],
+  "objectives": [
+    {
+      "type": "kill",
+      "target": "finisterrae:nacre_crab",
+      "count": 5
+    }
+  ],
+  "rewards": {
+    "items": [
+      {
+        "id": "finisterrae:rift_shard",
+        "count": 4
+      }
+    ],
+    "xp": 40
+  },
+  "group": "finisterrae",
+  "repeatable": true,
+  "cooldown": 24000
+}

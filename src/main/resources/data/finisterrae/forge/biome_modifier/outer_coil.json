@@ -1,0 +1,27 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "glimmerdeep"
+    },
+    {
+      "type": "finisterrae:module",
+      "module": "glimmerdeep_link"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": [
+    "finisterrae:rimward_shallows",
+    "finisterrae:drift_isles",
+    "finisterrae:lantern_cliffs",
+    "minecraft:small_end_islands"
+  ],
+  "spawners": [
+    {
+      "type": "finisterrae:outer_coil",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

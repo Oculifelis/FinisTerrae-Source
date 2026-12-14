@@ -1,0 +1,13 @@
+{
+  "weight": 3,
+  "loot_table": "finisterrae:gameplay/void_fishing/treasure",
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "display": [
+    "minecraft:ender_pearl",
+    "minecraft:ender_eye",
+    "minecraft:dragon_breath",
+    "minecraft:phantom_membrane"
+  ]
+}

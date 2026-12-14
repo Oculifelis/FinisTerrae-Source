@@ -1,0 +1,6 @@
+{
+  "entity": "finisterrae:void_hunter",
+  "item": "finisterrae:void_hunter_bag",
+  "loot_table": "finisterrae:gameplay/boss_bag/void_hunter_bag",
+  "xp": true
+}

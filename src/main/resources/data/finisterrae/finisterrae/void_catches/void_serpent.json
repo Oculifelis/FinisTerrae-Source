@@ -1,0 +1,11 @@
+{
+  "weight": 6,
+  "loot_table": "finisterrae:gameplay/void_fishing/void_serpent",
+  "serpent": true,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "display": [
+    "finisterrae:serpent_scale"
+  ]
+}

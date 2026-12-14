@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "finisterrae:blocks/marrow_coral",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:marrow_coral"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ]
+}

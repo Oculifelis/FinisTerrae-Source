@@ -1,0 +1,118 @@
+{
+  "variants": {
+    "axis=x": [
+      {
+        "model": "finisterrae:block/chorus_tangle_log_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_2_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_3_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_4_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_5_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_6_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_7_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_8_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_9_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_10_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_11_x"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_12_x"
+      }
+    ],
+    "axis=y": [
+      {
+        "model": "finisterrae:block/chorus_tangle_log_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_2_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_3_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_4_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_5_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_6_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_7_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_8_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_9_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_10_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_11_y"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_12_y"
+      }
+    ],
+    "axis=z": [
+      {
+        "model": "finisterrae:block/chorus_tangle_log_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_2_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_3_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_4_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_5_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_6_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_7_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_8_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_9_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_10_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_11_z"
+      },
+      {
+        "model": "finisterrae:block/chorus_tangle_log_12_z"
+      }
+    ]
+  }
+}

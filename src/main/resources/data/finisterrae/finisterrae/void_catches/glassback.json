@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/glassback",
+  "weight": 30,
+  "biomes": [
+    "finisterrae:pearlgrass_downs"
+  ]
+}

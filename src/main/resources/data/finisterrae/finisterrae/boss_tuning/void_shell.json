@@ -1,0 +1,13 @@
+{
+  "respawn_minutes": 60,
+  "range": 36,
+  "bag": "finisterrae:void_shell_bag",
+  "max_health": 220,
+  "armor": 16,
+  "ram_interval_seconds": 9,
+  "ram_damage": 14,
+  "ram_knockback": 2.5,
+  "hook_pull": 5,
+  "phase_at": 0.5,
+  "spawn_odds": 20
+}

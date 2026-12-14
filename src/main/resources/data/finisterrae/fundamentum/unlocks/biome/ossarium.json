@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.biome.ossarium",
+  "description": "unlock.finisterrae.biome.ossarium.desc",
+  "icon": "minecraft:end_stone",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/biome/ossarium"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_orientable_trapdoor_bottom",
+  "textures": {
+    "texture": "finisterrae:block/bleached_chorus_tangle_trapdoor"
+  }
+}

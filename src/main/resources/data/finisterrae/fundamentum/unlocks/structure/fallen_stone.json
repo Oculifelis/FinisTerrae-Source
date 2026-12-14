@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.fallen_stone",
+  "description": "unlock.finisterrae.structure.fallen_stone.desc",
+  "icon": "finisterrae:void_salt_ore",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/fallen_stone"
+    }
+  ]
+}

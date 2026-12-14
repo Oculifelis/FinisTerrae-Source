@@ -1,0 +1,33 @@
+{
+  "forge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "drift_landmarks"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 73104529,
+    "separation": 6,
+    "spacing": 16,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "minecraft:end_cities",
+      "chunk_count": 5
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:drift_wreck_wedged",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:drift_wreck_broken",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:drift_wreck_sunk",
+      "weight": 1
+    }
+  ]
+}

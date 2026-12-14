@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "finisterrae:block/void_bone_top",
+    "side": "finisterrae:block/void_bone"
+  }
+}

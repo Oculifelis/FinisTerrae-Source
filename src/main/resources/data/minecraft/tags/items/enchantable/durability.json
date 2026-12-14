@@ -1,0 +1,47 @@
+{
+  "replace": false,
+  "values": [
+    "finisterrae:fallow_longbow",
+    "finisterrae:chorus_crook",
+    {
+      "id": "finisterrae:wardens_cowl",
+      "required": false
+    },
+    {
+      "id": "finisterrae:golem_plate",
+      "required": false
+    },
+    {
+      "id": "finisterrae:shell_shield",
+      "required": false
+    },
+    {
+      "id": "finisterrae:shell_buckler",
+      "required": false
+    },
+    {
+      "id": "finisterrae:chain_flail",
+      "required": false
+    },
+    {
+      "id": "finisterrae:reliquary_mace",
+      "required": false
+    },
+    {
+      "id": "finisterrae:levitation_gauntlet",
+      "required": false
+    },
+    {
+      "id": "finisterrae:titan_knuckles",
+      "required": false
+    },
+    {
+      "id": "finisterrae:cinder_pick",
+      "required": false
+    },
+    {
+      "id": "finisterrae:captains_cutlass",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "finisterrae:block/voidslate_brick_slab"
+    },
+    "type=top": {
+      "model": "finisterrae:block/voidslate_brick_slab_top"
+    },
+    "type=double": {
+      "model": "finisterrae:block/voidslate_bricks"
+    }
+  }
+}

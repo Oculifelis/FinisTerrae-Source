@@ -1,0 +1,11 @@
+{
+  "range": 16,
+  "refill_minutes": 20,
+  "spread": 4,
+  "groups": [
+    {
+      "entity": "finisterrae:voidslate_sentinel",
+      "count": 2
+    }
+  ]
+}

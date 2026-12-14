@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/fallow_longbow_pulling_2"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_2_icon"
+    },
+    "ground": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_2_icon"
+    },
+    "gui": {
+      "parent": "finisterrae:item/fallow_longbow_pulling_2_icon"
+    }
+  }
+}

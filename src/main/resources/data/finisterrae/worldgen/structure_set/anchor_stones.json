@@ -1,0 +1,33 @@
+{
+  "forge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "drift_landmarks"
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 73104577,
+    "separation": 5,
+    "spacing": 14,
+    "spread_type": "triangular",
+    "exclusion_zone": {
+      "other_set": "minecraft:end_cities",
+      "chunk_count": 5
+    }
+  },
+  "structures": [
+    {
+      "structure": "finisterrae:anchor_stone_planted",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:anchor_stone_mooring",
+      "weight": 1
+    },
+    {
+      "structure": "finisterrae:anchor_stone_chained",
+      "weight": 1
+    }
+  ]
+}

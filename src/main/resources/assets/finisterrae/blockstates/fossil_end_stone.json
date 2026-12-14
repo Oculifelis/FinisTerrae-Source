@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/fossil_end_stone"
+      },
+      {
+        "model": "finisterrae:block/fossil_end_stone_b"
+      },
+      {
+        "model": "finisterrae:block/fossil_end_stone_c"
+      },
+      {
+        "model": "finisterrae:block/fossil_end_stone_d"
+      },
+      {
+        "model": "finisterrae:block/fossil_end_stone_e"
+      }
+    ]
+  }
+}

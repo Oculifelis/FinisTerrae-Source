@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:voidmaw_pike"
+  },
+  "result": "finisterrae:cooked_voidmaw_pike",
+  "experience": 0.35,
+  "cookingtime": 100
+}

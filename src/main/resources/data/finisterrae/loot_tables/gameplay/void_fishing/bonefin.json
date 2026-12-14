@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:fishing",
+  "random_sequence": "finisterrae:gameplay/void_fishing/bonefin",
+  "pools": [
+    {
+      "rolls": 1,
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:bonefin",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "finisterrae:bonefin",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{CustomModelData:1}"
+            }
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

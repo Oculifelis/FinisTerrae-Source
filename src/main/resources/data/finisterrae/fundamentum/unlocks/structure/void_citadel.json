@@ -1,0 +1,11 @@
+{
+  "name": "unlock.finisterrae.structure.void_citadel",
+  "description": "unlock.finisterrae.structure.void_citadel.desc",
+  "icon": "finisterrae:voidslate_bricks",
+  "grant": [
+    {
+      "type": "advancement",
+      "id": "finisterrae:guide/structure/void_citadel"
+    }
+  ]
+}

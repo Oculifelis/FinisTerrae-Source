@@ -1,0 +1,15 @@
+{
+  "style": "ebb",
+  "seed": 377,
+  "colors": {
+    "deep": "#0e0e26",
+    "mid": "#464682",
+    "glow": "#dcecfa",
+    "accent": "#5ae8e6",
+    "accent2": "#c4b0ff"
+  },
+  "fog": "#30305d",
+  "biomes": [
+    "finisterrae:the_ebb"
+  ]
+}

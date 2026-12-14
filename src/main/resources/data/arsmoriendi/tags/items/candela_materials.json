@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:cliff_lantern",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "finisterrae:void_diving_helmet"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.diver"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.diver.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:void_diving_helmet",
+              "finisterrae:void_diving_chestplate",
+              "finisterrae:void_diving_leggings",
+              "finisterrae:void_diving_boots"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/void_iron",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

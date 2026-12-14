@@ -1,0 +1,28 @@
+{
+  "item": "finisterrae:shell_buckler",
+  "block_delay_seconds": 0.1,
+  "disable_cooldown_scale": 0.6,
+  "speed_while_blocking": 0.6,
+  "can_sprint": true,
+  "parry": {
+    "window": 8,
+    "rearm": 14,
+    "stagger_ticks": 30,
+    "knockback": 0.6,
+    "reflect": false
+  },
+  "bash": {
+    "damage": 7.0,
+    "knockback": 2.2,
+    "reach": 3.0,
+    "angle": 60.0,
+    "cooldown": 50,
+    "stagger_ticks": 40,
+    "durability": 2,
+    "trigger": "use"
+  },
+  "element_resistance": {
+    "fundamentum:shadow": 0.3,
+    "fundamentum:arcane": 0.3
+  }
+}

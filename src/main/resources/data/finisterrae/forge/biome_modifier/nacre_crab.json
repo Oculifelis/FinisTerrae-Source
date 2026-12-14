@@ -1,0 +1,18 @@
+{
+  "forge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "shore_critters"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": "#finisterrae:spawns_nacre_crab",
+  "spawners": [
+    {
+      "type": "finisterrae:nacre_crab",
+      "weight": 8,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/titan_knuckles_3d_a"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/titan_knuckles_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/titan_knuckles_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/titan_knuckles_model"
+    }
+  }
+}

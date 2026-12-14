@@ -1,0 +1,33 @@
+{
+  "dimension": "minecraft:the_end",
+  "biomes": ["finisterrae:drift_isles", "minecraft:small_end_islands"],
+  "night_start": 13000,
+  "night_end": 23000,
+  "per_night": 3,
+  "check_ticks": 600,
+  "chance": 0.3,
+  "distance_min": 16,
+  "distance_max": 40,
+  "min_y": 30,
+  "max_y": 140,
+  "hover": 2,
+  "max_ground_gap": 12,
+  "max_near": 1,
+  "near_radius": 96,
+  "open_ticks": 60,
+  "wave_gap_ticks": 300,
+  "spawn_spread": 4,
+  "lifetime_ticks": 1500,
+  "waves": [
+    [{"mob": "minecraft:endermite", "count": 5}],
+    [{"mob": "minecraft:endermite", "count": 3}, {"mob": "finisterrae:rune_wisp", "count": 1}],
+    [{"mob": "finisterrae:rune_wisp", "count": 2}, {"mob": "minecraft:endermite", "count": 2}]
+  ],
+  "shards_min": 2,
+  "shards_max": 4,
+  "close_ticks": 100,
+  "close_range": 6,
+  "close_facing": 0.6,
+  "close_cost": 0,
+  "lantern_damage": 2.0
+}

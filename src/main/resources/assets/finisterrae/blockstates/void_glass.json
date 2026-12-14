@@ -1,0 +1,3652 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "up": "false",
+        "west": "false",
+        "down": "false",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "false",
+        "down": "false",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "true",
+        "down": "false",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "true",
+        "down": "false",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "false",
+        "down": "true",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "false",
+        "down": "true",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "true",
+        "down": "true",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "true",
+        "down": "true",
+        "east": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "false",
+        "down": "false",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "false",
+        "down": "false",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "true",
+        "down": "false",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "true",
+        "down": "false",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "false",
+        "down": "true",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "false",
+        "down": "true",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "west": "true",
+        "down": "true",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "west": "true",
+        "down": "true",
+        "east": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/north_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/north_6_15",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "false",
+        "down": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "false",
+        "down": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "true",
+        "down": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "true",
+        "down": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "false",
+        "down": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "false",
+        "down": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "true",
+        "down": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "true",
+        "down": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "false",
+        "down": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "false",
+        "down": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "true",
+        "down": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "true",
+        "down": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "false",
+        "down": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "false",
+        "down": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "east": "true",
+        "down": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "east": "true",
+        "down": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/south_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/south_6_15",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "false",
+        "down": "false",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "false",
+        "down": "false",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "true",
+        "down": "false",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "true",
+        "down": "false",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "false",
+        "down": "true",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "false",
+        "down": "true",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "true",
+        "down": "true",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "true",
+        "down": "true",
+        "north": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "false",
+        "down": "false",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "false",
+        "down": "false",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "true",
+        "down": "false",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "true",
+        "down": "false",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "false",
+        "down": "true",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "false",
+        "down": "true",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "south": "true",
+        "down": "true",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "south": "true",
+        "down": "true",
+        "north": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/west_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/west_6_15",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "down": "false",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "false",
+        "down": "false",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "true",
+        "down": "false",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "true",
+        "down": "false",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "down": "true",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "false",
+        "down": "true",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "true",
+        "down": "true",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "true",
+        "down": "true",
+        "south": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "down": "false",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "false",
+        "down": "false",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "true",
+        "down": "false",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "true",
+        "down": "false",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "false",
+        "down": "true",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "false",
+        "down": "true",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "false",
+        "north": "true",
+        "down": "true",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "true",
+        "north": "true",
+        "down": "true",
+        "south": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/east_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/east_6_15",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "false",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "true",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "true",
+        "south": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "false",
+        "south": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "true",
+        "south": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "true",
+        "south": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "false",
+        "south": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "true",
+        "south": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "true",
+        "south": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "false",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "false",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "false",
+        "east": "true",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "true",
+        "east": "true",
+        "south": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/up_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/up_6_15",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "north": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_0",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_0",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_0",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_0",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "false",
+        "north": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_1",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_1",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_1",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_1",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "true",
+        "north": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_2",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_2",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_2",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_2",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "true",
+        "north": "false",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_3",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_3",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_3",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_3",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "north": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_4",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_4",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_4",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_4",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "false",
+        "north": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_5",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_5",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_5",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_5",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "true",
+        "north": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_6",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_6",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_6",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_6",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "true",
+        "north": "true",
+        "west": "false"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_7",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_7",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_7",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_7",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "north": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_8",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_8",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_8",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_8",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "false",
+        "north": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_9",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_9",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_9",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_9",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "true",
+        "north": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_10",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_10",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_10",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_10",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "true",
+        "north": "false",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_11",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_11",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_11",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_11",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "false",
+        "north": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_12",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_12",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_12",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_12",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "false",
+        "north": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_13",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_13",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_13",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_13",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "false",
+        "east": "true",
+        "north": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_14",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_14",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_14",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_14",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "true",
+        "east": "true",
+        "north": "true",
+        "west": "true"
+      },
+      "apply": [
+        {
+          "model": "finisterrae:block/void_glass/down_0_15",
+          "weight": 4
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_1_15",
+          "weight": 3
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_2_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_3_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_4_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_5_15",
+          "weight": 2
+        },
+        {
+          "model": "finisterrae:block/void_glass/down_6_15",
+          "weight": 2
+        }
+      ]
+    }
+  ]
+}

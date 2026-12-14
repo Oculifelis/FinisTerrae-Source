@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:bonefin"
+  },
+  "result": "finisterrae:cooked_bonefin",
+  "experience": 0.35,
+  "cookingtime": 100
+}

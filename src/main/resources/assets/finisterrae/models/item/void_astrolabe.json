@@ -1,0 +1,232 @@
+{
+  "parent": "finisterrae:item/void_astrolabe_00",
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:angle": 0.0
+      },
+      "model": "finisterrae:item/void_astrolabe_00"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.03125
+      },
+      "model": "finisterrae:item/void_astrolabe_01"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.09375
+      },
+      "model": "finisterrae:item/void_astrolabe_02"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.15625
+      },
+      "model": "finisterrae:item/void_astrolabe_03"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.21875
+      },
+      "model": "finisterrae:item/void_astrolabe_04"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.28125
+      },
+      "model": "finisterrae:item/void_astrolabe_05"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.34375
+      },
+      "model": "finisterrae:item/void_astrolabe_06"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.40625
+      },
+      "model": "finisterrae:item/void_astrolabe_07"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.46875
+      },
+      "model": "finisterrae:item/void_astrolabe_08"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.53125
+      },
+      "model": "finisterrae:item/void_astrolabe_09"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.59375
+      },
+      "model": "finisterrae:item/void_astrolabe_10"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.65625
+      },
+      "model": "finisterrae:item/void_astrolabe_11"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.71875
+      },
+      "model": "finisterrae:item/void_astrolabe_12"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.78125
+      },
+      "model": "finisterrae:item/void_astrolabe_13"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.84375
+      },
+      "model": "finisterrae:item/void_astrolabe_14"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.90625
+      },
+      "model": "finisterrae:item/void_astrolabe_15"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.96875
+      },
+      "model": "finisterrae:item/void_astrolabe_00"
+    },
+    {
+      "predicate": {
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_00"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.0,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_00"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.03125,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_01"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.09375,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_02"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.15625,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_03"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.21875,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_04"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.28125,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_05"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.34375,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_06"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.40625,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_07"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.46875,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_08"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.53125,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_09"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.59375,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_10"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.65625,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_11"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.71875,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_12"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.78125,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_13"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.84375,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_14"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.90625,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_15"
+    },
+    {
+      "predicate": {
+        "minecraft:angle": 0.96875,
+        "finisterrae:lodestone": 1
+      },
+      "model": "finisterrae:item/void_astrolabe_00"
+    }
+  ]
+}

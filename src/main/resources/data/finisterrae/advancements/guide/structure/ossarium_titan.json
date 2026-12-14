@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "ossarium_bridge": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:ossarium_bridge"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ossarium_buried": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:ossarium_buried"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ossarium_skull": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:ossarium_skull"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ossarium_bridge",
+      "ossarium_buried",
+      "ossarium_skull"
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "weight": 25,
+  "loot_table": "finisterrae:gameplay/void_fishing/void_kelp",
+  "biomes": [
+    "#minecraft:is_end"
+  ]
+}

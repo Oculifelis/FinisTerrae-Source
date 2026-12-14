@@ -1,0 +1,8 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/chain_pike",
+  "weight": 15,
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "under_antipodes": true
+}

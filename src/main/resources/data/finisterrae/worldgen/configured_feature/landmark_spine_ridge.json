@@ -1,0 +1,36 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "spine_ridge",
+    "size": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 7,
+        "max_inclusive": 11
+      }
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:void_bone"
+      },
+      "ground": {
+        "Name": "finisterrae:dried_ink_stone"
+      },
+      "under": {
+        "Name": "finisterrae:sepia_shale"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:ink_lily"
+      },
+      {
+        "Name": "finisterrae:ossicle_grass"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.12,
+    "hang_chance": 0,
+    "replace": "#finisterrae:landmark_ground"
+  }
+}

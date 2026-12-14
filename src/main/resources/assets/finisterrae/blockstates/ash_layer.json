@@ -1,0 +1,126 @@
+{
+  "variants": {
+    "layers=1": [
+      {
+        "model": "finisterrae:block/ash_layer_height2"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height2",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height2",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height2",
+        "y": 270
+      }
+    ],
+    "layers=2": [
+      {
+        "model": "finisterrae:block/ash_layer_height4"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height4",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height4",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height4",
+        "y": 270
+      }
+    ],
+    "layers=3": [
+      {
+        "model": "finisterrae:block/ash_layer_height6"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height6",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height6",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height6",
+        "y": 270
+      }
+    ],
+    "layers=4": [
+      {
+        "model": "finisterrae:block/ash_layer_height8"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height8",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height8",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height8",
+        "y": 270
+      }
+    ],
+    "layers=5": [
+      {
+        "model": "finisterrae:block/ash_layer_height10"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height10",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height10",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height10",
+        "y": 270
+      }
+    ],
+    "layers=6": [
+      {
+        "model": "finisterrae:block/ash_layer_height12"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height12",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height12",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height12",
+        "y": 270
+      }
+    ],
+    "layers=7": [
+      {
+        "model": "finisterrae:block/ash_layer_height14"
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height14",
+        "y": 90
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height14",
+        "y": 180
+      },
+      {
+        "model": "finisterrae:block/ash_layer_height14",
+        "y": 270
+      }
+    ],
+    "layers=8": {
+      "model": "finisterrae:block/ash_layer_block"
+    }
+  }
+}

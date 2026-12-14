@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:end_stone",
+    "finisterrae:pearlgrass_block",
+    "finisterrae:end_moss",
+    "finisterrae:flint_turf",
+    "finisterrae:bone_chalk",
+    "finisterrae:black_flint",
+    "finisterrae:ashen_stone",
+    "finisterrae:charred_end_stone",
+    "finisterrae:scorched_end_stone",
+    "finisterrae:ash_lichen",
+    "finisterrae:marrow_nylium",
+    "finisterrae:fossil_end_stone",
+    "finisterrae:dried_ink_stone",
+    "finisterrae:baked_ink_stone",
+    "finisterrae:void_sand",
+    "finisterrae:ebb_sand",
+    "finisterrae:void_salt_block"
+  ]
+}

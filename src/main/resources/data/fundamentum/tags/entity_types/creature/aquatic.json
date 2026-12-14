@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "finisterrae:void_serpent",
+      "required": false
+    },
+    {
+      "id": "finisterrae:void_fish",
+      "required": false
+    },
+    {
+      "id": "finisterrae:glow_ink_squid",
+      "required": false
+    },
+    {
+      "id": "finisterrae:bell_jelly",
+      "required": false
+    },
+    {
+      "id": "finisterrae:rift_narwhal",
+      "required": false
+    },
+    {
+      "id": "finisterrae:drift_ray",
+      "required": false
+    },
+    {
+      "id": "finisterrae:void_leviathan",
+      "required": false
+    },
+    {
+      "id": "finisterrae:void_shell",
+      "required": false
+    },
+    {
+      "id": "finisterrae:rimhook",
+      "required": false
+    },
+    {
+      "id": "finisterrae:outer_coil",
+      "required": false
+    }
+  ]
+}

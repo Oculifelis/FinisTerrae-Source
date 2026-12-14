@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "finisterrae:block/tall_tallow_grass_bottom"
+    },
+    "half=upper": {
+      "model": "finisterrae:block/tall_tallow_grass_top"
+    }
+  }
+}

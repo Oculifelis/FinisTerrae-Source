@@ -1,0 +1,43 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "understory",
+    "size": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 7,
+        "max_inclusive": 11
+      }
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:chorus_pith"
+      },
+      "ground": {
+        "Name": "finisterrae:chorus_pith"
+      },
+      "trunk": {
+        "Name": "finisterrae:chorus_tangle_log"
+      },
+      "canopy": {
+        "Name": "finisterrae:chorus_pith"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:curl_fern"
+      },
+      {
+        "Name": "finisterrae:tangle_sprouts"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:pod_lantern"
+      }
+    ],
+    "plant_chance": 0.2,
+    "hang_chance": 0.1,
+    "replace": "#finisterrae:landmark_ground"
+  }
+}

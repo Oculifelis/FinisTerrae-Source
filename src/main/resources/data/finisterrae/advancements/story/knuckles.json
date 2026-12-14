@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "finisterrae:titan_knuckles"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.knuckles"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.knuckles.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:titan_knuckles"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/salvage",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "unlock.finisterrae.gear.veilwing_cape",
+  "description": "unlock.finisterrae.gear.veilwing_cape.desc",
+  "icon": "finisterrae:veilwing_cape",
+  "grant": [
+    {
+      "type": "item",
+      "id": "finisterrae:veilwing_cape"
+    },
+    {
+      "type": "vanilla_stat",
+      "stat": "minecraft:killed",
+      "value": "finisterrae:veilwing",
+      "min": 1
+    }
+  ]
+}

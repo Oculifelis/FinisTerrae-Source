@@ -1,0 +1,272 @@
+{
+  "enabled": true,
+  "main_island_ring": {
+    "inner": 1150,
+    "outer": 1550
+  },
+  "continents": {
+    "scale": 2000,
+    "offset": 0.16,
+    "warp_scale": 900,
+    "warp": 260,
+    "coast_width": 0.01
+  },
+  "islands": {
+    "big_spacing": 360,
+    "big_chance": 0.9,
+    "big_min": 0.2,
+    "big_extra": 0.14,
+    "big_height": 0.5,
+    "small_spacing": 90,
+    "small_chance": 0.55,
+    "small_min": 10,
+    "small_extra": 16,
+    "small_height": 0.22,
+    "small_clear": 24,
+    "warp": 40,
+    "warp_scale": 110,
+    "taper": 0.18,
+    "under_taper": 0.4
+  },
+  "regions": {
+    "size": 700,
+    "warp": 220,
+    "blend": 40,
+    "lattice_a": 5,
+    "lattice_b": 2,
+    "sequence": [
+      "highlands",
+      "highlands",
+      "ossarium",
+      "ebb",
+      "nacre",
+      "pearlgrass",
+      "sepia",
+      "lantern",
+      "rimward",
+      "chorus",
+      "ashen",
+      "ashen_strata",
+      "ember_craters",
+      "drift"
+    ]
+  },
+  "antipodes_clearance": {
+    "margin": 90,
+    "fade": 60,
+    "warp": 110
+  },
+  "slices_in_sea": false,
+  "types": {
+    "highlands": {
+      "biome": "minecraft:end_highlands",
+      "low_biome": "minecraft:end_midlands",
+      "low_below": 0.2,
+      "shape": "plain",
+      "shape_params": {
+        "base": 52,
+        "rise": 40,
+        "roll": 9,
+        "roll_scale": 170,
+        "mesa": 26,
+        "mesa_scale": 300,
+        "mesa_lo": 0.12,
+        "mesa_hi": 0.17,
+        "valley": 22,
+        "valley_scale": 460,
+        "valley_width": 0.06,
+        "rift_width": 0.018,
+        "rift_scale": 900,
+        "rift_inland": 0.08,
+        "depth": 30,
+        "depth_rise": 34
+      }
+    },
+    "ossarium": {
+      "biome": "finisterrae:ossarium",
+      "shape": "ossarium",
+      "shape_params": {
+        "base": 54,
+        "rise": 36,
+        "roll": 6,
+        "lift": 18,
+        "plateau": 28,
+        "plateau_scale": 220,
+        "plateau_lo": -0.06,
+        "plateau_hi": -0.01,
+        "ridge": 20,
+        "ridge_scale": 90,
+        "valley": 26,
+        "valley_scale": 380,
+        "valley_width": 0.05,
+        "rift_width": 0.03,
+        "rift_scale": 600,
+        "rift_inland": 0.04,
+        "depth": 34,
+        "depth_rise": 34
+      }
+    },
+    "ebb": {
+      "biome": "finisterrae:the_ebb",
+      "shape": "ebb",
+      "shape_params": {
+        "reach": 0.03,
+        "shelf_base": 40,
+        "shelf_step": 9,
+        "shelf_levels": 4,
+        "shelf_scale": 260
+      }
+    },
+    "nacre": {
+      "biome": "finisterrae:nacre",
+      "shape": "nacre",
+      "shape_params": {
+        "base": 52,
+        "rise": 30,
+        "roll": 6,
+        "flatten": 0.6,
+        "basin_spacing": 150,
+        "basin_min": 34,
+        "basin_extra": 26,
+        "rim": 18,
+        "basin": 14,
+        "sinkhole": 9,
+        "depth": 30,
+        "depth_rise": 30
+      }
+    },
+    "pearlgrass": {
+      "biome": "finisterrae:pearlgrass_downs",
+      "shape": "plain",
+      "shape_params": {
+        "base": 52,
+        "rise": 38,
+        "roll": 20,
+        "roll_scale": 120,
+        "valley": 12,
+        "valley_scale": 300,
+        "valley_width": 0.08,
+        "depth": 30,
+        "depth_rise": 30
+      }
+    },
+    "sepia": {
+      "biome": "finisterrae:sepia",
+      "shape": "sepia",
+      "shape_params": {
+        "base": 50,
+        "rise": 44,
+        "roll": 14,
+        "roll_scale": 140,
+        "step": 7,
+        "depth": 30,
+        "depth_rise": 34
+      }
+    },
+    "lantern": {
+      "biome": "finisterrae:lantern_cliffs",
+      "shape": "lantern",
+      "shape_params": {
+        "base": 54,
+        "rise": 34,
+        "roll": 8,
+        "cliff": 30,
+        "cliff_reach": 0.1,
+        "mesa": 16,
+        "mesa_scale": 240,
+        "depth": 40,
+        "depth_rise": 30
+      }
+    },
+    "rimward": {
+      "biome": "finisterrae:rimward_shallows",
+      "shape": "rimward",
+      "shape_params": {
+        "base": 48,
+        "rise": 26,
+        "roll": 12,
+        "roll_scale": 130,
+        "mesa": 18,
+        "mesa_scale": 200,
+        "mesa_lo": 0.08,
+        "mesa_hi": 0.13,
+        "channel_scale": 150,
+        "channel_width": 0.05,
+        "depth": 18,
+        "depth_rise": 30
+      }
+    },
+    "chorus": {
+      "biome": "finisterrae:chorus_tangle",
+      "shape": "plain",
+      "shape_params": {
+        "base": 54,
+        "rise": 34,
+        "roll": 10,
+        "roll_scale": 150,
+        "depth": 32,
+        "depth_rise": 30
+      }
+    },
+    "ashen": {
+      "biome": "finisterrae:ashen_reach",
+      "shape": "plain",
+      "shape_params": {
+        "base": 50,
+        "rise": 20,
+        "roll": 3,
+        "roll_scale": 200,
+        "depth": 28,
+        "depth_rise": 26
+      }
+    },
+    "ashen_strata": {
+      "biome": "finisterrae:ashen_strata",
+      "shape": "plain",
+      "shape_params": {
+        "base": 54,
+        "rise": 32,
+        "roll": 6,
+        "roll_scale": 160,
+        "mesa": 22,
+        "mesa_scale": 220,
+        "mesa_lo": 0.08,
+        "mesa_hi": 0.14,
+        "depth": 32,
+        "depth_rise": 28
+      }
+    },
+    "ember_craters": {
+      "biome": "finisterrae:ember_craters",
+      "shape": "nacre",
+      "shape_params": {
+        "base": 52,
+        "rise": 28,
+        "roll": 7,
+        "flatten": 0.45,
+        "basin_spacing": 140,
+        "basin_min": 24,
+        "basin_extra": 22,
+        "rim": 14,
+        "basin": 12,
+        "sinkhole": 0,
+        "depth": 32,
+        "depth_rise": 28
+      }
+    },
+    "drift": {
+      "biome": "finisterrae:drift_isles",
+      "shape": "rimward",
+      "shape_params": {
+        "base": 46,
+        "rise": 6,
+        "roll": 4,
+        "roll_scale": 120,
+        "channel_scale": 70,
+        "channel_width": 0.14,
+        "depth": 8,
+        "depth_rise": 6
+      }
+    }
+  }
+}

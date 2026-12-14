@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "finisterrae:polished_ashen_stone"
+  },
+  "result": "finisterrae:ashen_brick_stairs",
+  "count": 1
+}

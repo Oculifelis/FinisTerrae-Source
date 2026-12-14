@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "finisterrae:cinder_pick"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.cinder"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.cinder.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:cinder_pick"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/void_iron",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

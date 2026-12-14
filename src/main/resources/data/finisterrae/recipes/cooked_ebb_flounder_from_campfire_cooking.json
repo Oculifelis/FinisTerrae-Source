@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:ebb_flounder"
+  },
+  "result": "finisterrae:cooked_ebb_flounder",
+  "experience": 0.35,
+  "cookingtime": 600
+}

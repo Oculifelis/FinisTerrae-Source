@@ -1,0 +1,15 @@
+{
+  "style": "midlands",
+  "seed": 32,
+  "colors": {
+    "deep": "#080612",
+    "mid": "#301e46",
+    "glow": "#e6c4ff",
+    "accent": "#ffaadc",
+    "accent2": "#7896ff"
+  },
+  "fog": "#201431",
+  "biomes": [
+    "minecraft:end_midlands"
+  ]
+}

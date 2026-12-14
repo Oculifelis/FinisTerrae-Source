@@ -1,0 +1,9 @@
+{
+  "item": "finisterrae:captains_hook",
+  "range": 28,
+  "shoot_speed": 2.0,
+  "pull_speed": 1.1,
+  "count": 1,
+  "air_seconds": 3,
+  "texture": "finisterrae:textures/entity/hook/rift_tether.png"
+}

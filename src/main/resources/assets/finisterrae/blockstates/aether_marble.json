@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "finisterrae:block/aether_marble"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_2"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_3"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_4"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_5"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_6"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_7"
+      },
+      {
+        "model": "finisterrae:block/aether_marble_8"
+      }
+    ]
+  }
+}

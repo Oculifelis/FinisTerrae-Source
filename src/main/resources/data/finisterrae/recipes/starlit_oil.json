@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "glimmerdeep"
+    },
+    {
+      "type": "finisterrae:module",
+      "module": "glimmerdeep_link"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "finisterrae:void_oil"
+    },
+    {
+      "item": "glimmerdeep:stardust"
+    },
+    {
+      "item": "glimmerdeep:stardust"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "finisterrae:starlit_oil"
+  }
+}

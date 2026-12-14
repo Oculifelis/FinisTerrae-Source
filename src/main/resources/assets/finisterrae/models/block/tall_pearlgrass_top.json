@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "finisterrae:block/tall_pearlgrass_top"
+  }
+}

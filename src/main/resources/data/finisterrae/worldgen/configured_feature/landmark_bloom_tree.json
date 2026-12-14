@@ -1,0 +1,38 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "bloom_tree",
+    "size": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 14,
+        "max_inclusive": 30
+      }
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:bloom_cap"
+      },
+      "stem": {
+        "Name": "finisterrae:bloom_stem"
+      },
+      "veil": {
+        "Name": "finisterrae:bloom_stem"
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:cap_sprouts"
+      },
+      {
+        "Name": "finisterrae:veil_grass"
+      },
+      {
+        "Name": "finisterrae:pearlgrass"
+      }
+    ],
+    "hanging": [],
+    "plant_chance": 0.15,
+    "hang_chance": 0
+  }
+}

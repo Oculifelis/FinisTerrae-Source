@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "finisterrae:serpent_scale"
+    },
+    "V": {
+      "item": "finisterrae:voidslate"
+    },
+    "O": {
+      "item": "finisterrae:marrow_oil"
+    }
+  },
+  "pattern": [
+    "S S",
+    "SOS",
+    "VSV"
+  ],
+  "result": {
+    "count": 1,
+    "item": "finisterrae:void_diving_chestplate"
+  }
+}

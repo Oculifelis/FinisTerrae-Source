@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:wreck_cod"
+  },
+  "result": "finisterrae:cooked_wreck_cod",
+  "experience": 0.35,
+  "cookingtime": 100
+}

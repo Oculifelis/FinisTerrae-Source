@@ -1,0 +1,7 @@
+{
+  "loot_table": "finisterrae:gameplay/void_fishing/skullcap_carp",
+  "weight": 25,
+  "biomes": [
+    "finisterrae:ossarium"
+  ]
+}

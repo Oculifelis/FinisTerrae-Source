@@ -1,0 +1,522 @@
+# Sound sources
+
+Every file under assets/finisterrae/sounds is made by tools/sounds/make_sounds.py from the files below,
+pitched, layered, filtered and trimmed with ffmpeg. "minecraft:" files are edited vanilla sounds.
+
+## Donors
+
+- `am:` Alex's Mobs (NeoForge port by Astryxion), LGPL-3.0 (alexsmobsneoforge-26.1-1.3.2.jar)
+- `ac:` Alex's Caves by Alexthe668 and Noonyeyz, LGPL-3.0 (alexscaves-2.0.2.jar)
+- `ug:` The Undergarden by quek, MIT (the_undergarden-26.1.2-0.9.8.jar)
+
+## Files
+
+- `entity/chained_thrall/ambient_1.ogg`: minecraft:mob/zombie/say1, minecraft:block/chain/step1
+- `entity/chained_thrall/ambient_2.ogg`: minecraft:mob/zombie/say2, minecraft:block/chain/step2
+- `entity/chained_thrall/ambient_3.ogg`: minecraft:mob/zombie/say3, minecraft:block/chain/step3
+- `entity/chained_thrall/hurt_1.ogg`: minecraft:mob/zombie/hurt1, minecraft:block/chain/break1
+- `entity/chained_thrall/hurt_2.ogg`: minecraft:mob/zombie/hurt2, minecraft:block/chain/break2
+- `entity/chained_thrall/hurt_3.ogg`: minecraft:mob/zombie/hurt1, minecraft:block/chain/break3
+- `entity/chained_thrall/death_1.ogg`: minecraft:mob/zombie/death, minecraft:block/chain/break1
+- `entity/chained_thrall/death_2.ogg`: minecraft:mob/zombie/death, minecraft:block/chain/break2
+- `entity/chained_thrall/attack_1.ogg`: minecraft:entity/player/attack/strong1, minecraft:block/chain/step1
+- `entity/chained_thrall/attack_2.ogg`: minecraft:entity/player/attack/strong2, minecraft:block/chain/step2
+- `entity/chained_thrall/attack_3.ogg`: minecraft:entity/player/attack/strong3, minecraft:block/chain/step3
+- `entity/husk_knight/ambient_1.ogg`: ug:entity/forgotten_ambient_1, minecraft:item/armor/equip_iron1
+- `entity/husk_knight/ambient_2.ogg`: ug:entity/forgotten_ambient_2, minecraft:item/armor/equip_iron2
+- `entity/husk_knight/ambient_3.ogg`: ug:entity/forgotten_ambient_3, minecraft:item/armor/equip_iron3
+- `entity/husk_knight/hurt_1.ogg`: ug:entity/forgotten_hurt_1, minecraft:item/armor/equip_iron1
+- `entity/husk_knight/hurt_2.ogg`: ug:entity/forgotten_hurt_2, minecraft:item/armor/equip_iron2
+- `entity/husk_knight/hurt_3.ogg`: ug:entity/forgotten_hurt_3, minecraft:item/armor/equip_iron3
+- `entity/husk_knight/death_1.ogg`: ug:entity/forgotten_death, minecraft:random/anvil_land
+- `entity/husk_knight/death_2.ogg`: ug:entity/forgotten_death, minecraft:random/anvil_land
+- `entity/husk_knight/attack_1.ogg`: minecraft:entity/player/attack/sweep1, minecraft:item/armor/equip_iron1
+- `entity/husk_knight/attack_2.ogg`: minecraft:entity/player/attack/sweep2, minecraft:item/armor/equip_iron2
+- `entity/husk_knight/attack_3.ogg`: minecraft:entity/player/attack/sweep3, minecraft:item/armor/equip_iron3
+- `entity/gloomshell/ambient_1.ogg`: minecraft:entity/shulker/ambient1
+- `entity/gloomshell/ambient_2.ogg`: minecraft:entity/shulker/ambient2
+- `entity/gloomshell/ambient_3.ogg`: minecraft:entity/shulker/ambient3
+- `entity/gloomshell/hurt_1.ogg`: minecraft:entity/shulker/hurt1
+- `entity/gloomshell/hurt_2.ogg`: minecraft:entity/shulker/hurt2
+- `entity/gloomshell/hurt_3.ogg`: minecraft:entity/shulker/hurt3
+- `entity/gloomshell/death_1.ogg`: minecraft:entity/shulker/death1, minecraft:entity/shulker/close1
+- `entity/gloomshell/death_2.ogg`: minecraft:entity/shulker/death2, minecraft:entity/shulker/close2
+- `entity/gloomshell/attack_1.ogg`: minecraft:entity/shulker/close1, minecraft:entity/player/attack/strong1
+- `entity/gloomshell/attack_2.ogg`: minecraft:entity/shulker/close2, minecraft:entity/player/attack/strong2
+- `entity/gloomshell/attack_3.ogg`: minecraft:entity/shulker/close3, minecraft:entity/player/attack/strong3
+- `entity/voidslate_sentinel/ambient_1.ogg`: ug:entity/fguardian_ambient_1
+- `entity/voidslate_sentinel/ambient_2.ogg`: ug:entity/fguardian_ambient_2
+- `entity/voidslate_sentinel/ambient_3.ogg`: ug:entity/fguardian_ambient_3
+- `entity/voidslate_sentinel/hurt_1.ogg`: ug:entity/fguardian_hurt_1
+- `entity/voidslate_sentinel/hurt_2.ogg`: ug:entity/fguardian_hurt_2
+- `entity/voidslate_sentinel/hurt_3.ogg`: ug:entity/fguardian_hurt_3
+- `entity/voidslate_sentinel/death_1.ogg`: ug:entity/fguardian_death
+- `entity/voidslate_sentinel/death_2.ogg`: ug:entity/fguardian_death
+- `entity/voidslate_sentinel/attack_1.ogg`: ug:entity/fguardian_attack_1
+- `entity/voidslate_sentinel/attack_2.ogg`: ug:entity/fguardian_attack_2
+- `entity/voidslate_sentinel/attack_3.ogg`: ug:entity/fguardian_attack_1
+- `entity/voidslate_beam_sentinel/ambient_1.ogg`: ug:entity/fguardian_ambient_1, minecraft:block/beacon/ambient
+- `entity/voidslate_beam_sentinel/ambient_2.ogg`: ug:entity/fguardian_ambient_2, minecraft:block/beacon/ambient
+- `entity/voidslate_beam_sentinel/ambient_3.ogg`: ug:entity/fguardian_ambient_3, minecraft:block/beacon/ambient
+- `entity/voidslate_beam_sentinel/hurt_1.ogg`: ug:entity/fguardian_hurt_1
+- `entity/voidslate_beam_sentinel/hurt_2.ogg`: ug:entity/fguardian_hurt_2
+- `entity/voidslate_beam_sentinel/hurt_3.ogg`: ug:entity/fguardian_hurt_3
+- `entity/voidslate_beam_sentinel/death_1.ogg`: ug:entity/fguardian_death, minecraft:block/beacon/deactivate
+- `entity/voidslate_beam_sentinel/death_2.ogg`: ug:entity/fguardian_death, minecraft:block/beacon/deactivate
+- `entity/voidslate_beam_sentinel/charge_1.ogg`: am:farseer_emerge, minecraft:block/beacon/activate
+- `entity/voidslate_beam_sentinel/beam_1.ogg`: am:farseer_beam_0, minecraft:mob/guardian/attack_loop
+- `entity/voidslate_beam_sentinel/beam_2.ogg`: am:farseer_beam_1, minecraft:mob/guardian/attack_loop
+- `entity/chain_warden/ambient_1.ogg`: minecraft:mob/warden/ambient_1, minecraft:block/chain/step1
+- `entity/chain_warden/ambient_2.ogg`: minecraft:mob/warden/ambient_2, minecraft:block/chain/step2
+- `entity/chain_warden/ambient_3.ogg`: minecraft:mob/warden/ambient_3, minecraft:block/chain/step3
+- `entity/chain_warden/hurt_1.ogg`: minecraft:mob/warden/hurt_1, minecraft:block/chain/break1
+- `entity/chain_warden/hurt_2.ogg`: minecraft:mob/warden/hurt_2, minecraft:block/chain/break2
+- `entity/chain_warden/hurt_3.ogg`: minecraft:mob/warden/hurt_3, minecraft:block/chain/break3
+- `entity/chain_warden/death_1.ogg`: minecraft:mob/warden/death_1, minecraft:block/chain/break1
+- `entity/chain_warden/death_2.ogg`: minecraft:mob/warden/death_2, minecraft:block/chain/break2
+- `entity/chain_warden/attack_1.ogg`: minecraft:mob/warden/attack_impact_1, minecraft:block/chain/break1
+- `entity/chain_warden/attack_2.ogg`: minecraft:mob/warden/attack_impact_2, minecraft:block/chain/break2
+- `entity/chain_warden/attack_3.ogg`: minecraft:mob/warden/attack_impact_1, minecraft:block/chain/break3
+- `entity/reliquary_warden/ambient_1.ogg`: ac:mob/underzealot/underzealot_idle_0
+- `entity/reliquary_warden/ambient_2.ogg`: ac:mob/underzealot/underzealot_idle_1
+- `entity/reliquary_warden/ambient_3.ogg`: ac:mob/underzealot/underzealot_idle_2
+- `entity/reliquary_warden/hurt_1.ogg`: ac:mob/underzealot/underzealot_hurt_0
+- `entity/reliquary_warden/hurt_2.ogg`: ac:mob/underzealot/underzealot_hurt_1
+- `entity/reliquary_warden/hurt_3.ogg`: ac:mob/underzealot/underzealot_hurt_2
+- `entity/reliquary_warden/death_1.ogg`: ac:mob/underzealot/underzealot_death_0
+- `entity/reliquary_warden/death_2.ogg`: ac:mob/underzealot/underzealot_death_1
+- `entity/reliquary_warden/attack_1.ogg`: ac:mob/underzealot/underzealot_attack_0
+- `entity/reliquary_warden/attack_2.ogg`: ac:mob/underzealot/underzealot_attack_1
+- `entity/reliquary_warden/attack_3.ogg`: ac:mob/underzealot/underzealot_attack_2
+- `entity/orrery/ambient_1.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/beacon/ambient
+- `entity/orrery/ambient_2.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/beacon/ambient
+- `entity/orrery/ambient_3.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/beacon/ambient
+- `entity/orrery/hurt_1.ogg`: minecraft:block/amethyst/break1, minecraft:random/glass1
+- `entity/orrery/hurt_2.ogg`: minecraft:block/amethyst/break2, minecraft:random/glass2
+- `entity/orrery/hurt_3.ogg`: minecraft:block/amethyst/break3, minecraft:random/glass3
+- `entity/orrery/death_1.ogg`: minecraft:block/beacon/deactivate, minecraft:block/amethyst_cluster/break1, minecraft:random/glass1
+- `entity/orrery/death_2.ogg`: minecraft:block/beacon/deactivate, minecraft:block/amethyst_cluster/break2, minecraft:random/glass2
+- `entity/orrery/ring_break_1.ogg`: minecraft:block/amethyst_cluster/break1, minecraft:random/glass1
+- `entity/orrery/ring_break_2.ogg`: minecraft:block/amethyst_cluster/break2, minecraft:random/glass2
+- `entity/orrery/ring_break_3.ogg`: minecraft:block/amethyst_cluster/break3, minecraft:random/glass3
+- `entity/orrery/ring_hit_1.ogg`: minecraft:block/amethyst/resonate1, minecraft:block/amethyst/break1
+- `entity/orrery/ring_hit_2.ogg`: minecraft:block/amethyst/resonate2, minecraft:block/amethyst/break2
+- `entity/orrery/ring_hit_3.ogg`: minecraft:block/amethyst/resonate3, minecraft:block/amethyst/break3
+- `entity/citadel/bolt_1.ogg`: minecraft:entity/shulker/shoot1, minecraft:block/amethyst/shimmer
+- `entity/citadel/bolt_2.ogg`: minecraft:entity/shulker/shoot2, minecraft:block/amethyst/shimmer
+- `entity/citadel/bolt_3.ogg`: minecraft:entity/shulker/shoot3, minecraft:block/amethyst/shimmer
+- `entity/citadel/summon_1.ogg`: minecraft:mob/evocation_illager/prepare_summon, minecraft:enchant/soulspeed/soulspeed1
+- `entity/citadel/summon_2.ogg`: minecraft:mob/evocation_illager/prepare_summon, minecraft:enchant/soulspeed/soulspeed2
+- `entity/citadel/chain_snap_1.ogg`: minecraft:block/chain/break1, minecraft:entity/player/attack/knockback1
+- `entity/citadel/chain_snap_2.ogg`: minecraft:block/chain/break2, minecraft:entity/player/attack/knockback2
+- `entity/citadel/chain_snap_3.ogg`: minecraft:block/chain/break3, minecraft:entity/player/attack/knockback3
+- `entity/citadel/chime_1.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot1
+- `entity/citadel/chime_2.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot2
+- `entity/citadel/chime_3.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot3
+- `entity/citadel/chain_call_1.ogg`: minecraft:block/chain/step1, minecraft:block/chain/break1, minecraft:block/chain/step2
+- `entity/citadel/chain_call_2.ogg`: minecraft:block/chain/step2, minecraft:block/chain/break2, minecraft:block/chain/step3
+- `entity/nacre_crab/ambient_1.ogg`: am:mantis_shrimp_snap_0
+- `entity/nacre_crab/ambient_2.ogg`: am:mantis_shrimp_snap_1
+- `entity/nacre_crab/ambient_3.ogg`: am:mantis_shrimp_snap_2
+- `entity/nacre_crab/hurt_1.ogg`: am:lobster_hurt_0
+- `entity/nacre_crab/hurt_2.ogg`: am:lobster_hurt_1
+- `entity/nacre_crab/hurt_3.ogg`: am:lobster_hurt_0
+- `entity/nacre_crab/death_1.ogg`: am:lobster_hurt_0, minecraft:block/amethyst/break1
+- `entity/nacre_crab/death_2.ogg`: am:lobster_hurt_1, minecraft:block/amethyst/break2
+- `entity/vertebra_crab/ambient_1.ogg`: am:mantis_shrimp_snap_0, minecraft:mob/skeleton/step1
+- `entity/vertebra_crab/ambient_2.ogg`: am:mantis_shrimp_snap_1, minecraft:mob/skeleton/step2
+- `entity/vertebra_crab/ambient_3.ogg`: am:mantis_shrimp_snap_2, minecraft:mob/skeleton/step3
+- `entity/vertebra_crab/hurt_1.ogg`: am:lobster_hurt_0, minecraft:mob/skeleton/hurt1
+- `entity/vertebra_crab/hurt_2.ogg`: am:lobster_hurt_1, minecraft:mob/skeleton/hurt2
+- `entity/vertebra_crab/hurt_3.ogg`: am:lobster_hurt_0, minecraft:mob/skeleton/hurt3
+- `entity/vertebra_crab/death_1.ogg`: minecraft:mob/skeleton/death, am:lobster_hurt_0
+- `entity/vertebra_crab/death_2.ogg`: minecraft:mob/skeleton/death, am:lobster_hurt_1
+- `entity/bell_jelly/ambient_1.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/bell/resonate
+- `entity/bell_jelly/ambient_2.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/bell/resonate
+- `entity/bell_jelly/ambient_3.ogg`: minecraft:block/amethyst/shimmer, minecraft:block/bell/resonate
+- `entity/bell_jelly/hurt_1.ogg`: am:comb_jelly_hurt_0
+- `entity/bell_jelly/hurt_2.ogg`: am:comb_jelly_hurt_1
+- `entity/bell_jelly/hurt_3.ogg`: am:comb_jelly_hurt_0
+- `entity/bell_jelly/death_1.ogg`: am:comb_jelly_hurt_0, minecraft:block/amethyst/break1
+- `entity/bell_jelly/death_2.ogg`: am:comb_jelly_hurt_1, minecraft:block/amethyst/break2
+- `entity/bone_moth/ambient_1.ogg`: ac:mob/gloomoth/gloomoth_flap_0
+- `entity/bone_moth/ambient_2.ogg`: ac:mob/gloomoth/gloomoth_flap_1
+- `entity/bone_moth/ambient_3.ogg`: ac:mob/gloomoth/gloomoth_flap_2
+- `entity/bone_moth/hurt_1.ogg`: ac:mob/gloomoth/gloomoth_hurt_0
+- `entity/bone_moth/hurt_2.ogg`: ac:mob/gloomoth/gloomoth_hurt_1
+- `entity/bone_moth/hurt_3.ogg`: ac:mob/gloomoth/gloomoth_hurt_2
+- `entity/bone_moth/death_1.ogg`: ac:mob/gloomoth/gloomoth_death_0
+- `entity/bone_moth/death_2.ogg`: ac:mob/gloomoth/gloomoth_death_1
+- `entity/glow_ink_squid/ambient_1.ogg`: am:mimic_octopus_idle_0
+- `entity/glow_ink_squid/ambient_2.ogg`: am:mimic_octopus_idle_1
+- `entity/glow_ink_squid/ambient_3.ogg`: am:mimic_octopus_idle_2
+- `entity/glow_ink_squid/hurt_1.ogg`: am:mimic_octopus_hurt_0
+- `entity/glow_ink_squid/hurt_2.ogg`: am:mimic_octopus_hurt_1
+- `entity/glow_ink_squid/hurt_3.ogg`: am:mimic_octopus_hurt_0
+- `entity/glow_ink_squid/death_1.ogg`: minecraft:mob/glow_squid/death1
+- `entity/glow_ink_squid/death_2.ogg`: minecraft:mob/glow_squid/death2
+- `entity/marrow_mite/ambient_1.ogg`: minecraft:mob/silverfish/say1, minecraft:block/bone_block/step1
+- `entity/marrow_mite/ambient_2.ogg`: minecraft:mob/silverfish/say2, minecraft:block/bone_block/step2
+- `entity/marrow_mite/ambient_3.ogg`: minecraft:mob/silverfish/say3, minecraft:block/bone_block/step3
+- `entity/marrow_mite/hurt_1.ogg`: minecraft:mob/silverfish/hit1
+- `entity/marrow_mite/hurt_2.ogg`: minecraft:mob/silverfish/hit2
+- `entity/marrow_mite/hurt_3.ogg`: minecraft:mob/silverfish/hit3
+- `entity/marrow_mite/death_1.ogg`: minecraft:mob/silverfish/kill, minecraft:block/bone_block/break1
+- `entity/marrow_mite/death_2.ogg`: minecraft:mob/silverfish/kill, minecraft:block/bone_block/break2
+- `entity/marrow_mite/attack_1.ogg`: minecraft:mob/silverfish/say2, minecraft:block/bone_block/break1
+- `entity/marrow_mite/attack_2.ogg`: minecraft:mob/silverfish/say3, minecraft:block/bone_block/break2
+- `entity/marrow_mite/attack_3.ogg`: minecraft:mob/silverfish/say4, minecraft:block/bone_block/break3
+- `entity/shore_skitter/ambient_1.ogg`: minecraft:mob/silverfish/say1, am:mudskipper_walk_0, am:mudskipper_walk_0
+- `entity/shore_skitter/ambient_2.ogg`: minecraft:mob/silverfish/say2, am:mudskipper_walk_1, am:mudskipper_walk_1
+- `entity/shore_skitter/ambient_3.ogg`: minecraft:mob/silverfish/say3, am:mudskipper_walk_2, am:mudskipper_walk_2
+- `entity/shore_skitter/hurt_1.ogg`: am:mudskipper_hurt_0
+- `entity/shore_skitter/hurt_2.ogg`: am:mudskipper_hurt_1
+- `entity/shore_skitter/hurt_3.ogg`: am:mudskipper_hurt_2
+- `entity/shore_skitter/death_1.ogg`: am:mudskipper_hurt_0, minecraft:mob/silverfish/kill
+- `entity/shore_skitter/death_2.ogg`: am:mudskipper_hurt_1, minecraft:mob/silverfish/kill
+- `entity/void_louse/ambient_1.ogg`: am:endergrade_idle_0
+- `entity/void_louse/ambient_2.ogg`: am:endergrade_idle_1
+- `entity/void_louse/ambient_3.ogg`: am:endergrade_idle_2
+- `entity/void_louse/hurt_1.ogg`: am:enderiophage_hurt_0
+- `entity/void_louse/hurt_2.ogg`: am:enderiophage_hurt_1
+- `entity/void_louse/hurt_3.ogg`: am:enderiophage_hurt_0
+- `entity/void_louse/death_1.ogg`: am:enderiophage_squish_0
+- `entity/void_louse/death_2.ogg`: am:enderiophage_squish_1
+- `entity/void_fish/ambient_1.ogg`: minecraft:entity/fish/swim1
+- `entity/void_fish/ambient_2.ogg`: minecraft:entity/fish/swim2
+- `entity/void_fish/ambient_3.ogg`: minecraft:entity/fish/swim3
+- `entity/void_fish/hurt_1.ogg`: am:cosmic_cod_hurt_0
+- `entity/void_fish/hurt_2.ogg`: am:cosmic_cod_hurt_1
+- `entity/void_fish/hurt_3.ogg`: am:cosmic_cod_hurt_2
+- `entity/void_fish/death_1.ogg`: am:cosmic_cod_hurt_0, minecraft:entity/fish/flop1
+- `entity/void_fish/death_2.ogg`: am:cosmic_cod_hurt_1, minecraft:entity/fish/flop2
+- `item/void_fish_bucket/fill_1.ogg`: minecraft:item/bucket/fill_fish1, minecraft:block/end_portal/eyeplace1
+- `item/void_fish_bucket/fill_2.ogg`: minecraft:item/bucket/fill_fish2, minecraft:block/end_portal/eyeplace2
+- `item/void_fish_bucket/fill_3.ogg`: minecraft:item/bucket/fill_fish3, minecraft:block/end_portal/eyeplace3
+- `item/void_fish_bucket/empty_1.ogg`: minecraft:item/bucket/empty_fish1, minecraft:block/end_portal/eyeplace1
+- `item/void_fish_bucket/empty_2.ogg`: minecraft:item/bucket/empty_fish2, minecraft:block/end_portal/eyeplace2
+- `item/void_fish_bucket/empty_3.ogg`: minecraft:item/bucket/empty_fish3, minecraft:block/end_portal/eyeplace3
+- `entity/drift_ray/ambient_1.ogg`: am:cosmaw_idle_0
+- `entity/drift_ray/ambient_2.ogg`: am:cosmaw_idle_1
+- `entity/drift_ray/ambient_3.ogg`: am:cosmaw_idle_2
+- `entity/drift_ray/hurt_1.ogg`: am:cosmaw_hurt_0
+- `entity/drift_ray/hurt_2.ogg`: am:cosmaw_hurt_1
+- `entity/drift_ray/hurt_3.ogg`: am:cosmaw_hurt_0
+- `entity/drift_ray/death_1.ogg`: am:cosmaw_hurt_0, minecraft:mob/glow_squid/death1
+- `entity/drift_ray/death_2.ogg`: am:cosmaw_hurt_1, minecraft:mob/glow_squid/death2
+- `entity/drift_ray/take_1.ogg`: minecraft:mob/allay/item_taken1, am:cosmaw_idle_0
+- `entity/drift_ray/take_2.ogg`: minecraft:mob/allay/item_taken2, am:cosmaw_idle_1
+- `entity/drift_ray/take_3.ogg`: minecraft:mob/allay/item_taken3, am:cosmaw_idle_2
+- `entity/drift_ray/drink_1.ogg`: minecraft:random/drink
+- `entity/veilwing/ambient_1.ogg`: am:soul_vulture_idle_0
+- `entity/veilwing/ambient_2.ogg`: am:soul_vulture_idle_1
+- `entity/veilwing/ambient_3.ogg`: am:soul_vulture_idle_2
+- `entity/veilwing/hurt_1.ogg`: am:soul_vulture_hurt_0
+- `entity/veilwing/hurt_2.ogg`: am:soul_vulture_hurt_1
+- `entity/veilwing/hurt_3.ogg`: am:soul_vulture_hurt_0
+- `entity/veilwing/death_1.ogg`: am:soul_vulture_hurt_0, minecraft:mob/phantom/death1
+- `entity/veilwing/death_2.ogg`: am:soul_vulture_hurt_1, minecraft:mob/phantom/death2
+- `entity/rimhook/ambient_1.ogg`: ac:mob/gossamer_worm/gossamer_worm_idle_0
+- `entity/rimhook/ambient_2.ogg`: ac:mob/gossamer_worm/gossamer_worm_idle_1
+- `entity/rimhook/ambient_3.ogg`: ac:mob/gossamer_worm/gossamer_worm_idle_2
+- `entity/rimhook/hurt_1.ogg`: ac:mob/gossamer_worm/gossamer_worm_hurt_0, minecraft:entity/shulker/hurt_closed1
+- `entity/rimhook/hurt_2.ogg`: ac:mob/gossamer_worm/gossamer_worm_hurt_1, minecraft:entity/shulker/hurt_closed2
+- `entity/rimhook/hurt_3.ogg`: ac:mob/gossamer_worm/gossamer_worm_hurt_2, minecraft:entity/shulker/hurt_closed3
+- `entity/rimhook/death_1.ogg`: ac:mob/gossamer_worm/gossamer_worm_death_0, minecraft:entity/shulker/close1
+- `entity/rimhook/death_2.ogg`: ac:mob/gossamer_worm/gossamer_worm_death_1, minecraft:entity/shulker/close2
+- `entity/rimhook/attack_1.ogg`: am:crocodile_bite_0
+- `entity/rimhook/attack_2.ogg`: am:crocodile_bite_1
+- `entity/rimhook/attack_3.ogg`: am:crocodile_bite_0
+- `entity/rune_wisp/ambient_1.ogg`: minecraft:mob/vex/idle1, minecraft:block/amethyst/shimmer
+- `entity/rune_wisp/ambient_2.ogg`: minecraft:mob/vex/idle2, minecraft:block/amethyst/shimmer
+- `entity/rune_wisp/ambient_3.ogg`: minecraft:mob/vex/idle3, minecraft:block/amethyst/shimmer
+- `entity/rune_wisp/hurt_1.ogg`: minecraft:mob/vex/hurt1, minecraft:block/amethyst/break1
+- `entity/rune_wisp/hurt_2.ogg`: minecraft:mob/vex/hurt2, minecraft:block/amethyst/break2
+- `entity/rune_wisp/hurt_3.ogg`: minecraft:mob/vex/hurt1, minecraft:block/amethyst/break3
+- `entity/rune_wisp/death_1.ogg`: minecraft:mob/vex/death1, minecraft:block/amethyst_cluster/break1
+- `entity/rune_wisp/death_2.ogg`: minecraft:mob/vex/death2, minecraft:block/amethyst_cluster/break2
+- `entity/rune_wisp/shoot_1.ogg`: minecraft:entity/shulker/shoot1, minecraft:block/amethyst/shimmer
+- `entity/rune_wisp/shoot_2.ogg`: minecraft:entity/shulker/shoot2, minecraft:block/amethyst/shimmer
+- `entity/rune_wisp/shoot_3.ogg`: minecraft:entity/shulker/shoot3, minecraft:block/amethyst/shimmer
+- `entity/rift_narwhal/ambient_1.ogg`: am:cachalot_whale_idle_0
+- `entity/rift_narwhal/ambient_2.ogg`: am:cachalot_whale_idle_1
+- `entity/rift_narwhal/ambient_3.ogg`: am:cachalot_whale_idle_2
+- `entity/rift_narwhal/hurt_1.ogg`: am:cachalot_whale_hurt_0
+- `entity/rift_narwhal/hurt_2.ogg`: am:cachalot_whale_hurt_1
+- `entity/rift_narwhal/hurt_3.ogg`: am:cachalot_whale_hurt_2
+- `entity/rift_narwhal/death_1.ogg`: am:cachalot_whale_hurt_0, minecraft:block/end_portal/eyeplace1
+- `entity/rift_narwhal/death_2.ogg`: am:cachalot_whale_hurt_1, minecraft:block/end_portal/eyeplace2
+- `entity/rift_narwhal/attack_1.ogg`: am:cachalot_whale_click_0, minecraft:entity/player/attack/strong1
+- `entity/rift_narwhal/attack_2.ogg`: am:cachalot_whale_click_1, minecraft:entity/player/attack/strong2
+- `entity/rift_narwhal/attack_3.ogg`: am:cachalot_whale_click_2, minecraft:entity/player/attack/strong3
+- `entity/rift_narwhal/charge_1.ogg`: am:cachalot_whale_click_0, minecraft:mob/phantom/swoop1
+- `entity/rift_narwhal/charge_2.ogg`: am:cachalot_whale_click_1, minecraft:mob/phantom/swoop2
+- `entity/rift_narwhal/charge_3.ogg`: am:cachalot_whale_click_2, minecraft:mob/phantom/swoop3
+- `entity/rift_narwhal/take_1.ogg`: minecraft:mob/allay/item_taken1, am:cachalot_whale_click_0
+- `entity/rift_narwhal/take_2.ogg`: minecraft:mob/allay/item_taken2, am:cachalot_whale_click_1
+- `entity/rift_narwhal/take_3.ogg`: minecraft:mob/allay/item_taken3, am:cachalot_whale_click_2
+- `entity/rift_narwhal/blink_1.ogg`: minecraft:mob/endermen/portal, am:void_portal_close
+- `entity/rift_narwhal/blink_2.ogg`: minecraft:mob/endermen/portal2, am:void_portal_close
+- `entity/void_serpent/ambient_1.ogg`: am:void_worm_idle_0
+- `entity/void_serpent/ambient_2.ogg`: am:void_worm_idle_1
+- `entity/void_serpent/ambient_3.ogg`: am:void_worm_idle_2
+- `entity/void_serpent/hurt_1.ogg`: am:void_worm_hurt_0
+- `entity/void_serpent/hurt_2.ogg`: am:void_worm_hurt_1
+- `entity/void_serpent/hurt_3.ogg`: am:void_worm_hurt_0
+- `entity/void_serpent/death_1.ogg`: am:void_worm_hurt_0, minecraft:mob/enderdragon/growl1
+- `entity/void_serpent/death_2.ogg`: am:void_worm_hurt_1, minecraft:mob/enderdragon/growl2
+- `entity/void_serpent/roar_1.ogg`: am:void_worm_idle_0, minecraft:mob/enderdragon/growl1
+- `entity/void_serpent/roar_2.ogg`: am:void_worm_idle_1, minecraft:mob/enderdragon/growl2
+- `entity/void_serpent/roar_3.ogg`: am:void_worm_idle_2, minecraft:mob/enderdragon/growl3
+- `entity/void_serpent/swoop_1.ogg`: minecraft:mob/phantom/swoop1, am:void_worm_idle_0
+- `entity/void_serpent/swoop_2.ogg`: minecraft:mob/phantom/swoop2, am:void_worm_idle_1
+- `entity/void_serpent/swoop_3.ogg`: minecraft:mob/phantom/swoop3, am:void_worm_idle_2
+- `entity/void_serpent/bite_1.ogg`: am:crocodile_bite_0
+- `entity/void_serpent/bite_2.ogg`: am:crocodile_bite_1
+- `entity/outer_coil/ambient_1.ogg`: am:void_worm_idle_0, minecraft:mob/warden/ambient_1
+- `entity/outer_coil/ambient_2.ogg`: am:void_worm_idle_1, minecraft:mob/warden/ambient_2
+- `entity/outer_coil/ambient_3.ogg`: am:void_worm_idle_2, minecraft:mob/warden/ambient_3
+- `entity/outer_coil/hurt_1.ogg`: am:void_worm_hurt_0
+- `entity/outer_coil/hurt_2.ogg`: am:void_worm_hurt_1
+- `entity/outer_coil/hurt_3.ogg`: am:void_worm_hurt_0
+- `entity/outer_coil/death_1.ogg`: am:void_worm_hurt_0, minecraft:mob/warden/death_1
+- `entity/outer_coil/death_2.ogg`: am:void_worm_hurt_1, minecraft:mob/warden/death_2
+- `entity/outer_coil/roar_1.ogg`: am:void_worm_idle_0, minecraft:mob/enderdragon/growl1
+- `entity/outer_coil/roar_2.ogg`: am:void_worm_idle_1, minecraft:mob/enderdragon/growl2
+- `entity/outer_coil/bite_1.ogg`: am:crocodile_bite_0, minecraft:mob/evocation_illager/fangs
+- `entity/outer_coil/bite_2.ogg`: am:crocodile_bite_1, minecraft:mob/evocation_illager/fangs
+- `entity/void_hunter/ambient_1.ogg`: ac:mob/hullbreaker/hullbreaker_idle_0
+- `entity/void_hunter/ambient_2.ogg`: ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_hunter/ambient_3.ogg`: ac:mob/hullbreaker/hullbreaker_idle_2
+- `entity/void_hunter/hurt_1.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_0
+- `entity/void_hunter/hurt_2.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_1
+- `entity/void_hunter/hurt_3.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_2
+- `entity/void_hunter/death_1.ogg`: ac:mob/hullbreaker/hullbreaker_death_0
+- `entity/void_hunter/death_2.ogg`: ac:mob/hullbreaker/hullbreaker_death_1
+- `entity/void_leviathan/ambient_1.ogg`: ac:mob/hullbreaker/hullbreaker_idle_0
+- `entity/void_leviathan/ambient_2.ogg`: ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_leviathan/ambient_3.ogg`: ac:mob/hullbreaker/hullbreaker_idle_2
+- `entity/void_leviathan/hurt_1.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_0
+- `entity/void_leviathan/hurt_2.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_1
+- `entity/void_leviathan/hurt_3.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_2
+- `entity/void_leviathan/death_1.ogg`: ac:mob/hullbreaker/hullbreaker_death_0
+- `entity/void_leviathan/death_2.ogg`: ac:mob/hullbreaker/hullbreaker_death_1
+- `entity/void_shell/ambient_1.ogg`: ac:mob/hullbreaker/hullbreaker_idle_0
+- `entity/void_shell/ambient_2.ogg`: ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_shell/ambient_3.ogg`: ac:mob/hullbreaker/hullbreaker_idle_2
+- `entity/void_shell/hurt_1.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_0
+- `entity/void_shell/hurt_2.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_1
+- `entity/void_shell/hurt_3.ogg`: ac:mob/hullbreaker/hullbreaker_hurt_2
+- `entity/void_shell/death_1.ogg`: ac:mob/hullbreaker/hullbreaker_death_0
+- `entity/void_shell/death_2.ogg`: ac:mob/hullbreaker/hullbreaker_death_1
+- `entity/void_boss/shatter_1.ogg`: minecraft:random/glass1, ac:mob/hullbreaker/hullbreaker_hurt_0
+- `entity/void_boss/shatter_2.ogg`: minecraft:random/glass2, ac:mob/hullbreaker/hullbreaker_hurt_1
+- `entity/void_boss/curse_1.ogg`: minecraft:mob/guardian/curse, ac:mob/hullbreaker/hullbreaker_idle_0
+- `entity/void_boss/curse_2.ogg`: minecraft:mob/guardian/curse, ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_hunter/call_1.ogg`: ac:mob/hullbreaker/hullbreaker_idle_0
+- `entity/void_hunter/call_2.ogg`: ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_hunter/call_3.ogg`: ac:mob/hullbreaker/hullbreaker_idle_2
+- `entity/void_leviathan/curse_1.ogg`: minecraft:mob/guardian/curse, ac:mob/hullbreaker/hullbreaker_attack_0
+- `entity/void_leviathan/curse_2.ogg`: minecraft:mob/guardian/curse, ac:mob/hullbreaker/hullbreaker_attack_1
+- `entity/void_shell/retrieve_1.ogg`: minecraft:entity/bobber/retrieve1, minecraft:block/chain/step1
+- `entity/void_shell/retrieve_2.ogg`: minecraft:entity/bobber/retrieve2, minecraft:block/chain/step2
+- `entity/void_shell/call_1.ogg`: ac:mob/hullbreaker/hullbreaker_idle_1
+- `entity/void_shell/call_2.ogg`: ac:mob/hullbreaker/hullbreaker_idle_2
+- `entity/shulker_golem/ambient_1.ogg`: minecraft:entity/shulker/ambient1, minecraft:random/anvil_land
+- `entity/shulker_golem/ambient_2.ogg`: minecraft:entity/shulker/ambient2, minecraft:random/anvil_land
+- `entity/shulker_golem/ambient_3.ogg`: minecraft:entity/shulker/ambient3, minecraft:random/anvil_land
+- `entity/shulker_golem/hurt_1.ogg`: minecraft:entity/shulker/hurt1, minecraft:item/armor/equip_iron1
+- `entity/shulker_golem/hurt_2.ogg`: minecraft:entity/shulker/hurt2, minecraft:item/armor/equip_iron2
+- `entity/shulker_golem/hurt_3.ogg`: minecraft:entity/shulker/hurt3, minecraft:item/armor/equip_iron3
+- `entity/shulker_golem/death_1.ogg`: minecraft:entity/shulker/death1, minecraft:random/anvil_break
+- `entity/shulker_golem/death_2.ogg`: minecraft:entity/shulker/death2, minecraft:random/anvil_break
+- `entity/shulker_golem/hurt_closed_1.ogg`: minecraft:entity/shulker/hurt_closed1, minecraft:random/anvil_land
+- `entity/shulker_golem/hurt_closed_2.ogg`: minecraft:entity/shulker/hurt_closed2, minecraft:random/anvil_land
+- `entity/shulker_golem/hurt_closed_3.ogg`: minecraft:entity/shulker/hurt_closed3, minecraft:random/anvil_land
+- `entity/shulker_golem/open_1.ogg`: minecraft:entity/shulker/open1, minecraft:tile/piston/out
+- `entity/shulker_golem/open_2.ogg`: minecraft:entity/shulker/open2, minecraft:tile/piston/out
+- `entity/shulker_golem/close_1.ogg`: minecraft:entity/shulker/close1, minecraft:random/anvil_land
+- `entity/shulker_golem/close_2.ogg`: minecraft:entity/shulker/close2, minecraft:random/anvil_land
+- `entity/shulker_golem/shoot_1.ogg`: minecraft:entity/shulker/shoot1
+- `entity/shulker_golem/shoot_2.ogg`: minecraft:entity/shulker/shoot2
+- `entity/shulker_golem/shoot_3.ogg`: minecraft:entity/shulker/shoot3
+- `entity/shulker_golem/slam_1.ogg`: minecraft:item/trident/ground_impact1, minecraft:random/explode1
+- `entity/shulker_golem/slam_2.ogg`: minecraft:item/trident/ground_impact2, minecraft:random/explode2
+- `entity/shulker_golem/land_1.ogg`: minecraft:random/anvil_land, minecraft:random/explode1
+- `entity/shulker_golem/power_up_1.ogg`: minecraft:block/beacon/activate, minecraft:entity/shulker/open1
+- `entity/shulker_golem/power_select_1.ogg`: minecraft:block/beacon/power1
+- `entity/shulker_golem/power_select_2.ogg`: minecraft:block/beacon/power2
+- `entity/shulker_golem/power_down_1.ogg`: minecraft:block/beacon/deactivate, minecraft:entity/shulker/close1
+- `entity/bone_deckhand/ambient_1.ogg`: am:skelewag_idle_0
+- `entity/bone_deckhand/ambient_2.ogg`: am:skelewag_idle_1
+- `entity/bone_deckhand/ambient_3.ogg`: am:skelewag_idle_0
+- `entity/bone_deckhand/hurt_1.ogg`: am:skelewag_hurt_0
+- `entity/bone_deckhand/hurt_2.ogg`: am:skelewag_hurt_1
+- `entity/bone_deckhand/hurt_3.ogg`: am:skelewag_hurt_0
+- `entity/bone_deckhand/death_1.ogg`: minecraft:mob/skeleton/death, minecraft:dig/wood1
+- `entity/bone_deckhand/death_2.ogg`: minecraft:mob/skeleton/death, minecraft:dig/wood2
+- `entity/bone_deckhand/attack_1.ogg`: minecraft:entity/player/attack/strong1, minecraft:mob/skeleton/step1
+- `entity/bone_deckhand/attack_2.ogg`: minecraft:entity/player/attack/strong2, minecraft:mob/skeleton/step2
+- `entity/bone_deckhand/attack_3.ogg`: minecraft:entity/player/attack/strong3, minecraft:mob/skeleton/step3
+- `entity/deckhand_shade/ambient_1.ogg`: am:spectre_idle_0
+- `entity/deckhand_shade/ambient_2.ogg`: am:spectre_idle_1
+- `entity/deckhand_shade/ambient_3.ogg`: am:spectre_idle_2
+- `entity/deckhand_shade/hurt_1.ogg`: am:spectre_hurt_0
+- `entity/deckhand_shade/hurt_2.ogg`: am:spectre_hurt_1
+- `entity/deckhand_shade/hurt_3.ogg`: am:spectre_hurt_2
+- `entity/deckhand_shade/death_1.ogg`: am:spectre_hurt_0, minecraft:enchant/soulspeed/soulspeed1
+- `entity/deckhand_shade/death_2.ogg`: am:spectre_hurt_1, minecraft:enchant/soulspeed/soulspeed2
+- `entity/deckhand_shade/attack_1.ogg`: minecraft:entity/player/attack/sweep1, am:spectre_idle_0
+- `entity/deckhand_shade/attack_2.ogg`: minecraft:entity/player/attack/sweep2, am:spectre_idle_1
+- `entity/deckhand_shade/attack_3.ogg`: minecraft:entity/player/attack/sweep3, am:spectre_idle_2
+- `entity/lantern_wisp/ambient_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:mob/vex/idle1
+- `entity/lantern_wisp/ambient_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:mob/vex/idle2
+- `entity/lantern_wisp/ambient_3.ogg`: minecraft:enchant/soulspeed/soulspeed3, minecraft:mob/vex/idle3
+- `entity/lantern_wisp/hurt_1.ogg`: minecraft:mob/vex/hurt1, minecraft:block/lantern/place1
+- `entity/lantern_wisp/hurt_2.ogg`: minecraft:mob/vex/hurt2, minecraft:block/lantern/place2
+- `entity/lantern_wisp/hurt_3.ogg`: minecraft:mob/vex/hurt1, minecraft:block/lantern/place3
+- `entity/lantern_wisp/death_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:block/lantern/break1
+- `entity/lantern_wisp/death_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:block/lantern/break2
+- `entity/lantern_wisp/shoot_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:mob/ghast/fireball4
+- `entity/lantern_wisp/shoot_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:mob/ghast/fireball4
+- `entity/lantern_wisp/shoot_3.ogg`: minecraft:enchant/soulspeed/soulspeed3, minecraft:mob/ghast/fireball4
+- `entity/pale_wraith_captain/ambient_1.ogg`: minecraft:mob/wither/idle1, am:spectre_idle_0
+- `entity/pale_wraith_captain/ambient_2.ogg`: minecraft:mob/wither/idle2, am:spectre_idle_1
+- `entity/pale_wraith_captain/ambient_3.ogg`: minecraft:mob/wither/idle3, am:spectre_idle_2
+- `entity/pale_wraith_captain/hurt_1.ogg`: minecraft:mob/wither/hurt1, am:spectre_hurt_0
+- `entity/pale_wraith_captain/hurt_2.ogg`: minecraft:mob/wither/hurt2, am:spectre_hurt_1
+- `entity/pale_wraith_captain/hurt_3.ogg`: minecraft:mob/wither/hurt3, am:spectre_hurt_2
+- `entity/pale_wraith_captain/death_1.ogg`: minecraft:mob/wither/death, am:spectre_idle_0
+- `entity/pale_wraith_captain/death_2.ogg`: minecraft:mob/wither/death, am:spectre_idle_1
+- `entity/pale_wraith_captain/attack_1.ogg`: minecraft:entity/player/attack/sweep1, am:spectre_hurt_0
+- `entity/pale_wraith_captain/attack_2.ogg`: minecraft:entity/player/attack/sweep2, am:spectre_hurt_1
+- `entity/pale_wraith_captain/attack_3.ogg`: minecraft:entity/player/attack/sweep3, am:spectre_hurt_2
+- `entity/pale_wraith_captain/hook_1.ogg`: minecraft:item/trident/throw1, minecraft:block/chain/step1
+- `entity/pale_wraith_captain/hook_2.ogg`: minecraft:item/trident/throw2, minecraft:block/chain/step2
+- `entity/pale_wraith_captain/cannon_call_1.ogg`: minecraft:block/bell/bell_use01, minecraft:mob/wither/idle1
+- `entity/pale_wraith_captain/cannon_call_2.ogg`: minecraft:block/bell/bell_use02, minecraft:mob/wither/idle2
+- `entity/pale_wraith_captain/cannon_fire_1.ogg`: minecraft:random/explode1, minecraft:enchant/soulspeed/soulspeed1
+- `entity/pale_wraith_captain/cannon_fire_2.ogg`: minecraft:random/explode2, minecraft:enchant/soulspeed/soulspeed2
+- `entity/pale_wraith_captain/cannon_fire_3.ogg`: minecraft:random/explode3, minecraft:enchant/soulspeed/soulspeed3
+- `entity/pale_wraith_captain/tail_1.ogg`: minecraft:entity/player/attack/sweep1, minecraft:mob/blaze/breathe1
+- `entity/pale_wraith_captain/tail_2.ogg`: minecraft:entity/player/attack/sweep2, minecraft:mob/blaze/breathe2
+- `entity/pale_wraith_captain/tail_3.ogg`: minecraft:entity/player/attack/sweep3, minecraft:mob/blaze/breathe3
+- `entity/pale_wraith_captain/sink_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:ambient/underwater/enter1
+- `entity/pale_wraith_captain/sink_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:ambient/underwater/enter2
+- `entity/pale_wraith_captain/chains_1.ogg`: minecraft:block/chain/break1, minecraft:block/chain/step1
+- `entity/pale_wraith_captain/chains_2.ogg`: minecraft:block/chain/break2, minecraft:block/chain/step2
+- `entity/pale_wraith_captain/chains_3.ogg`: minecraft:block/chain/break3, minecraft:block/chain/step3
+- `entity/ghost_ship/dock_1.ogg`: minecraft:block/bell/resonate, minecraft:block/bell/bell_use01, minecraft:dig/wood1
+- `entity/ghost_ship/dock_2.ogg`: minecraft:block/bell/resonate, minecraft:block/bell/bell_use02, minecraft:dig/wood2
+- `entity/ghost_ship/creak_1.ogg`: minecraft:mob/creaking/creaking_sway1, minecraft:block/wooden_door/open1
+- `entity/ghost_ship/creak_2.ogg`: minecraft:mob/creaking/creaking_sway2, minecraft:block/wooden_door/open2
+- `entity/ghost_ship/creak_3.ogg`: minecraft:mob/creaking/creaking_sway3, minecraft:block/wooden_door/open1
+- `entity/ghost_ship/captain_rise_1.ogg`: minecraft:mob/wither/spawn, minecraft:enchant/soulspeed/soulspeed1
+- `entity/ghost_ship/crew_rise_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:dig/wood1, minecraft:mob/skeleton/step1
+- `entity/ghost_ship/crew_rise_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:dig/wood2, minecraft:mob/skeleton/step2
+- `entity/ghost_ship/crew_rise_3.ogg`: minecraft:enchant/soulspeed/soulspeed3, minecraft:dig/wood3, minecraft:mob/skeleton/step3
+- `entity/ghost_ship/list_1.ogg`: minecraft:dig/wood1, minecraft:mob/creaking/creaking_sway1
+- `entity/ghost_ship/list_2.ogg`: minecraft:dig/wood2, minecraft:mob/creaking/creaking_sway2
+- `entity/ghost_ship/sink_1.ogg`: minecraft:dig/wood1, minecraft:ambient/underwater/enter1, minecraft:random/explode1
+- `entity/ghost_ship/sink_2.ogg`: minecraft:dig/wood2, minecraft:ambient/underwater/enter2, minecraft:random/explode2
+- `entity/ghost_ship/hold_appear_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:block/chest/open, minecraft:block/amethyst/shimmer
+- `entity/rift/wave_1.ogg`: am:void_portal_open
+- `entity/rift/close_1.ogg`: am:void_portal_close
+- `entity/void_merchant/ambient_1.ogg`: ug:entity/stoneborn_chant_1
+- `entity/void_merchant/ambient_2.ogg`: ug:entity/stoneborn_chant_2
+- `entity/void_merchant/hurt_1.ogg`: ug:entity/stoneborn_hurt_1
+- `entity/void_merchant/hurt_2.ogg`: ug:entity/stoneborn_hurt_2
+- `entity/void_merchant/death_1.ogg`: ug:entity/stoneborn_death
+- `entity/void_merchant/death_2.ogg`: ug:entity/stoneborn_death
+- `entity/void_merchant/yes_1.ogg`: ug:entity/stoneborn_pleased_1
+- `entity/void_merchant/yes_2.ogg`: ug:entity/stoneborn_pleased_2
+- `entity/void_merchant/yes_3.ogg`: ug:entity/stoneborn_pleased_3
+- `entity/void_merchant/no_1.ogg`: ug:entity/stoneborn_confused_1
+- `entity/void_merchant/no_2.ogg`: ug:entity/stoneborn_confused_2
+- `entity/void_merchant/no_3.ogg`: ug:entity/stoneborn_confused_3
+- `entity/void_merchant/trade_1.ogg`: ug:entity/stoneborn_pleased_2, minecraft:block/amethyst/shimmer
+- `entity/void_merchant/trade_2.ogg`: ug:entity/stoneborn_pleased_3, minecraft:block/amethyst/shimmer
+- `entity/void_merchant/trade_3.ogg`: ug:entity/stoneborn_pleased_1, minecraft:block/amethyst/shimmer
+- `block/void_brine/fill_1.ogg`: minecraft:item/bucket/fill1, minecraft:block/bubble_column/bubble1
+- `block/void_brine/fill_2.ogg`: minecraft:item/bucket/fill2, minecraft:block/bubble_column/bubble2
+- `block/void_brine/fill_3.ogg`: minecraft:item/bucket/fill3, minecraft:block/bubble_column/bubble3
+- `block/void_brine/empty_1.ogg`: minecraft:item/bucket/empty1, minecraft:block/bubble_column/bubble1
+- `block/void_brine/empty_2.ogg`: minecraft:item/bucket/empty2, minecraft:block/bubble_column/bubble2
+- `block/void_brine/empty_3.ogg`: minecraft:item/bucket/empty3, minecraft:block/bubble_column/bubble3
+- `block/lighthouse_wick/resonate_1.ogg`: minecraft:block/amethyst/resonate1, minecraft:block/beacon/ambient
+- `block/lighthouse_wick/resonate_2.ogg`: minecraft:block/amethyst/resonate2, minecraft:block/beacon/ambient
+- `block/lighthouse_wick/resonate_3.ogg`: minecraft:block/amethyst/resonate3, minecraft:block/beacon/ambient
+- `block/lighthouse_wick/ignite_1.ogg`: minecraft:fire/ignite, minecraft:block/beacon/activate
+- `block/lighthouse_wick/summon_1.ogg`: minecraft:mob/guardian/curse, minecraft:block/bell/resonate
+- `block/anchor_stone/charge_1.ogg`: minecraft:block/respawn_anchor/charge1, minecraft:block/end_portal/eyeplace1
+- `block/anchor_stone/charge_2.ogg`: minecraft:block/respawn_anchor/charge2, minecraft:block/end_portal/eyeplace2
+- `block/anchor_stone/charge_3.ogg`: minecraft:block/respawn_anchor/charge3, minecraft:block/end_portal/eyeplace3
+- `block/anchor_stone/burst_1.ogg`: minecraft:mob/breeze/wind_burst1, minecraft:block/respawn_anchor/deplete1
+- `block/anchor_stone/burst_2.ogg`: minecraft:mob/breeze/wind_burst2, minecraft:block/respawn_anchor/deplete2
+- `block/anchor_stone/burst_3.ogg`: minecraft:mob/breeze/wind_burst3, minecraft:block/respawn_anchor/deplete1
+- `block/seal_socket/fill_1.ogg`: minecraft:block/end_portal/eyeplace1, minecraft:block/amethyst/resonate1
+- `block/seal_socket/fill_2.ogg`: minecraft:block/end_portal/eyeplace2, minecraft:block/amethyst/resonate2
+- `block/seal_socket/fill_3.ogg`: minecraft:block/end_portal/eyeplace3, minecraft:block/amethyst/resonate3
+- `block/seal_socket/open_1.ogg`: minecraft:block/end_portal/endportal, minecraft:block/vault/open_shutter
+- `block/lift_pad/use_1.ogg`: minecraft:mob/endermen/portal, minecraft:block/beacon/power1
+- `block/lift_pad/use_2.ogg`: minecraft:mob/endermen/portal2, minecraft:block/beacon/power2
+- `block/ship_soul_lantern/release_1.ogg`: minecraft:enchant/soulspeed/soulspeed1, minecraft:block/lantern/place1
+- `block/ship_soul_lantern/release_2.ogg`: minecraft:enchant/soulspeed/soulspeed2, minecraft:block/lantern/place2
+- `block/ship_soul_lantern/release_3.ogg`: minecraft:enchant/soulspeed/soulspeed3, minecraft:block/lantern/place3
+- `block/scorch/pour_1.ogg`: minecraft:item/bottle/empty1, minecraft:block/campfire/crackle1
+- `block/scorch/pour_2.ogg`: minecraft:item/bottle/empty2, minecraft:block/campfire/crackle2
+- `block/scorch/ignite_1.ogg`: minecraft:fire/ignite, minecraft:mob/blaze/breathe1
+- `block/scorch/ignite_2.ogg`: minecraft:fire/ignite, minecraft:mob/blaze/breathe2
+- `block/void_oil/brew_1.ogg`: minecraft:block/brewing_stand/brew1, minecraft:block/bubble_column/bubble1
+- `block/void_oil/brew_2.ogg`: minecraft:block/brewing_stand/brew2, minecraft:block/bubble_column/bubble2
+- `block/void_transmutation/turn_1.ogg`: minecraft:block/end_portal/eyeplace1, minecraft:block/amethyst/shimmer, minecraft:mob/endermen/portal
+- `block/void_transmutation/turn_2.ogg`: minecraft:block/end_portal/eyeplace2, minecraft:block/amethyst/shimmer, minecraft:mob/endermen/portal2
+- `block/void_transmutation/turn_3.ogg`: minecraft:block/end_portal/eyeplace3, minecraft:block/amethyst/shimmer, minecraft:mob/endermen/portal
+- `block/void_transmutation/settle_1.ogg`: minecraft:block/amethyst/resonate1
+- `block/void_transmutation/settle_2.ogg`: minecraft:block/amethyst/resonate2
+- `item/spectral_bell/ring_1.ogg`: minecraft:block/bell/bell_use01, minecraft:enchant/soulspeed/soulspeed1
+- `item/spectral_bell/ring_2.ogg`: minecraft:block/bell/bell_use02, minecraft:enchant/soulspeed/soulspeed2
+- `item/leviathan_harpoon/hook_1.ogg`: minecraft:item/trident/pierce1, minecraft:block/chain/break1
+- `item/leviathan_harpoon/hook_2.ogg`: minecraft:item/trident/pierce2, minecraft:block/chain/break2
+- `item/leviathan_harpoon/hook_3.ogg`: minecraft:item/trident/pierce3, minecraft:block/chain/break3
+- `item/leviathan_harpoon/reel_1.ogg`: minecraft:block/chain/step1, minecraft:entity/bobber/retrieve1
+- `item/leviathan_harpoon/reel_2.ogg`: minecraft:block/chain/step2, minecraft:entity/bobber/retrieve2
+- `item/leviathan_harpoon/reel_3.ogg`: minecraft:block/chain/step3, minecraft:entity/bobber/retrieve3
+- `item/spine_whip/swing_1.ogg`: minecraft:entity/player/attack/sweep1, minecraft:block/bone_block/step1
+- `item/spine_whip/swing_2.ogg`: minecraft:entity/player/attack/sweep2, minecraft:block/bone_block/step2
+- `item/spine_whip/swing_3.ogg`: minecraft:entity/player/attack/sweep3, minecraft:block/bone_block/step3
+- `item/spine_whip/crack_1.ogg`: minecraft:entity/player/attack/crit1, minecraft:block/bone_block/break1
+- `item/spine_whip/crack_2.ogg`: minecraft:entity/player/attack/crit2, minecraft:block/bone_block/break2
+- `item/spine_whip/crack_3.ogg`: minecraft:entity/player/attack/crit3, minecraft:block/bone_block/break3
+- `item/fallow_longbow/shoot_1.ogg`: minecraft:random/bow, minecraft:item/crossbow/loading_end
+- `item/chorus_crook/swap_1.ogg`: minecraft:mob/endermen/portal, minecraft:block/amethyst/shimmer
+- `item/chorus_crook/swap_2.ogg`: minecraft:mob/endermen/portal2, minecraft:block/amethyst/shimmer
+- `item/void_astrolabe/lock_1.ogg`: minecraft:block/lodestone/lock1, minecraft:block/amethyst/shimmer
+- `item/void_astrolabe/lock_2.ogg`: minecraft:block/lodestone/lock2, minecraft:block/amethyst/shimmer
+- `item/boss_bag/open_1.ogg`: minecraft:item/bundle/drop_contents1, minecraft:block/amethyst/shimmer
+- `item/boss_bag/open_2.ogg`: minecraft:item/bundle/drop_contents2, minecraft:block/amethyst/shimmer
+- `item/captains_cutlass/ghost_slash_1.ogg`: minecraft:entity/player/attack/sweep1, minecraft:enchant/soulspeed/soulspeed1
+- `item/captains_cutlass/ghost_slash_2.ogg`: minecraft:entity/player/attack/sweep2, minecraft:enchant/soulspeed/soulspeed2
+- `item/captains_cutlass/ghost_slash_3.ogg`: minecraft:entity/player/attack/sweep3, minecraft:enchant/soulspeed/soulspeed3
+- `item/grapple_chain/pull_1.ogg`: minecraft:block/chain/break1, minecraft:block/chain/step1
+- `item/grapple_chain/pull_2.ogg`: minecraft:block/chain/break2, minecraft:block/chain/step2
+- `item/grapple_chain/pull_3.ogg`: minecraft:block/chain/break3, minecraft:block/chain/step3
+- `item/starshard/shoot_1.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot1
+- `item/starshard/shoot_2.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot2
+- `item/starshard/shoot_3.ogg`: minecraft:block/amethyst/shimmer, minecraft:entity/shulker/shoot3
+- `item/void_rod/cast_1.ogg`: minecraft:entity/bobber/castfast, minecraft:enchant/soulspeed/soulspeed1
+- `item/void_rod/reel_1.ogg`: minecraft:entity/bobber/retrieve1
+- `item/void_rod/reel_2.ogg`: minecraft:entity/bobber/retrieve2
+- `item/void_rod/bite_1.ogg`: minecraft:block/amethyst/resonate1, minecraft:block/end_portal/eyeplace1
+- `item/void_rod/bite_2.ogg`: minecraft:block/amethyst/resonate2, minecraft:block/end_portal/eyeplace2
+- `item/void_rod/bite_3.ogg`: minecraft:block/amethyst/resonate3, minecraft:block/end_portal/eyeplace3
+- `item/void_rod/snap_1.ogg`: minecraft:random/break, minecraft:entity/bobber/retrieve1
+- `item/void_rod/catch_1.ogg`: minecraft:random/pop, minecraft:mob/endermen/portal
+- `item/void_rod/catch_2.ogg`: minecraft:random/pop, minecraft:mob/endermen/portal2
+- `music/biome/shallows_1.ogg`: minecraft:music/game/end/alpha, minecraft:music/game/end/alpha
+- `music/biome/ashen_1.ogg`: minecraft:music/game/end/the_end
+- `music/biome/bone_1.ogg`: minecraft:music/game/eld_unknown
+- `music/biome/light_1.ogg`: minecraft:music/game/echo_in_the_wind
+- `music/boss/ghost_ship_1.ogg`: minecraft:music/game/end/boss, synthesized drone, minecraft:music/game/end/boss
+- `music/boss/citadel_1.ogg`: minecraft:music/game/end/boss, minecraft:music/game/end/boss
+- `music/boss/void_1.ogg`: minecraft:music/game/nether/concrete_halls, synthesized drone

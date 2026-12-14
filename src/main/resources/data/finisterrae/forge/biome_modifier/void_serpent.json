@@ -1,0 +1,25 @@
+{
+  "forge:conditions": [
+    {
+      "type": "finisterrae:module",
+      "module": "void_mobs"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands",
+    "minecraft:end_barrens",
+    "minecraft:small_end_islands",
+    "finisterrae:rimward_shallows",
+    "finisterrae:drift_isles"
+  ],
+  "spawners": [
+    {
+      "type": "finisterrae:void_serpent",
+      "weight": 4,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

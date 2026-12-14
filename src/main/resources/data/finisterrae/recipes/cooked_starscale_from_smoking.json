@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:starscale"
+  },
+  "result": "finisterrae:cooked_starscale",
+  "experience": 0.35,
+  "cookingtime": 100
+}

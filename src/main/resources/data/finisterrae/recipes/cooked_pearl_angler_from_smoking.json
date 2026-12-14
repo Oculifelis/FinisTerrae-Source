@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:pearl_angler"
+  },
+  "result": "finisterrae:cooked_pearl_angler",
+  "experience": 0.35,
+  "cookingtime": 100
+}

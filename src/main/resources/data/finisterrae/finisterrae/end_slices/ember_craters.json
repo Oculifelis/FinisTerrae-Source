@@ -1,0 +1,15 @@
+{
+  "biome": "finisterrae:ember_craters",
+  "share": [
+    "minecraft:end_highlands",
+    "minecraft:end_midlands"
+  ],
+  "height": [
+    0.0,
+    10.0
+  ],
+  "weight": 0.3,
+  "side": "high",
+  "scale": 240,
+  "enabled": true
+}

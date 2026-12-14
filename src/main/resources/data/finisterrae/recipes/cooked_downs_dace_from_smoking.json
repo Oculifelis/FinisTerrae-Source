@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:downs_dace"
+  },
+  "result": "finisterrae:cooked_downs_dace",
+  "experience": 0.35,
+  "cookingtime": 100
+}

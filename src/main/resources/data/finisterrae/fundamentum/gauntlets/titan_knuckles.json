@@ -1,0 +1,14 @@
+{
+  "item": "finisterrae:titan_knuckles",
+  "combo_length": 4,
+  "combo_window": 20,
+  "punch_rate": 2.4,
+  "dual_wield": false,
+  "finisher": {
+    "damage_multiplier": 2.2,
+    "effect": "minecraft:slowness",
+    "effect_duration": 40,
+    "effect_amplifier": 1,
+    "knockback": 1.2
+  }
+}

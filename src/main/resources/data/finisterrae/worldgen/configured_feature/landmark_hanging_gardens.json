@@ -1,0 +1,45 @@
+{
+  "type": "finisterrae:landmark",
+  "config": {
+    "kind": "hanging_gardens",
+    "size": {
+      "type": "minecraft:uniform",
+      "value": {
+        "min_inclusive": 5,
+        "max_inclusive": 11
+      }
+    },
+    "blocks": {
+      "body": {
+        "Name": "finisterrae:driftstone"
+      },
+      "top": {
+        "Name": "finisterrae:end_moss"
+      },
+      "strand": {
+        "Name": "finisterrae:driftstone"
+      },
+      "strand_alt": {
+        "Name": "finisterrae:driftstone",
+        "Properties": {
+          "shade": "5"
+        }
+      }
+    },
+    "plants": [
+      {
+        "Name": "finisterrae:sea_thrift"
+      },
+      {
+        "Name": "finisterrae:pearlgrass"
+      }
+    ],
+    "hanging": [
+      {
+        "Name": "finisterrae:tassel_vine"
+      }
+    ],
+    "plant_chance": 0.35,
+    "hang_chance": 0.12
+  }
+}

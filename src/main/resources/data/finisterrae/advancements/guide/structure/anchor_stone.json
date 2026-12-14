@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "anchor_stone_chained": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:anchor_stone_chained"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "anchor_stone_mooring": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:anchor_stone_mooring"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "anchor_stone_planted": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structure": "finisterrae:anchor_stone_planted"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "anchor_stone_chained",
+      "anchor_stone_mooring",
+      "anchor_stone_planted"
+    ]
+  ]
+}

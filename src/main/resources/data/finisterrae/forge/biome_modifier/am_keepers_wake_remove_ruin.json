@@ -1,0 +1,14 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "arsmoriendi"
+    }
+  ],
+  "type": "forge:remove_features",
+  "biomes": "finisterrae:lantern_cliffs",
+  "features": "finisterrae:shore_keeper_ruin",
+  "steps": [
+    "surface_structures"
+  ]
+}

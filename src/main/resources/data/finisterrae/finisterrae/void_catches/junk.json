@@ -1,0 +1,14 @@
+{
+  "weight": 10,
+  "loot_table": "finisterrae:gameplay/void_fishing/junk",
+  "biomes": [
+    "#minecraft:is_end"
+  ],
+  "display": [
+    "minecraft:chorus_fruit",
+    "minecraft:popped_chorus_fruit",
+    "minecraft:end_stone",
+    "minecraft:shulker_shell",
+    "finisterrae:void_sand"
+  ]
+}

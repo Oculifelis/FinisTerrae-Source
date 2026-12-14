@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "finisterrae:item/glow_ink_squid_spawn_egg"
+  }
+}

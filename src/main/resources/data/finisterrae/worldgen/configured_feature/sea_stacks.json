@@ -1,0 +1,21 @@
+{
+  "type": "finisterrae:sea_stacks",
+  "config": {
+    "chalk": {
+      "Name": "finisterrae:bone_chalk"
+    },
+    "flint": {
+      "Name": "finisterrae:black_flint"
+    },
+    "min_height": 30,
+    "max_height": 52,
+    "min_radius": 4,
+    "max_radius": 6,
+    "twin_chance": 55,
+    "arch_chance": 60,
+    "seam_spacing": 7,
+    "lean_every": 16,
+    "search": 16,
+    "base_offset": 14
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "forge:conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "arsmoriendi"
+    }
+  ],
+  "type": "forge:add_spawns",
+  "biomes": [
+    "finisterrae:lantern_cliffs",
+    "finisterrae:rimward_shallows"
+  ],
+  "spawners": [
+    {
+      "type": "arsmoriendi:revenant_wisp",
+      "weight": 2,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

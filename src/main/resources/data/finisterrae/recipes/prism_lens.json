@@ -1,0 +1,31 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "glimmerdeep"
+    },
+    {
+      "type": "finisterrae:module",
+      "module": "glimmerdeep_link"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " S ",
+    "SLS",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "glimmerdeep:prism_shard"
+    },
+    "L": {
+      "item": "finisterrae:lighthouse_lens"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "finisterrae:prism_lens"
+  }
+}

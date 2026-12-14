@@ -1,0 +1,11 @@
+{
+  "respawn_minutes": 60,
+  "range": 24,
+  "bag": "finisterrae:reliquary_warden_bag",
+  "raise_interval_seconds": 20,
+  "raise_count": 2,
+  "max_raised": 4,
+  "tether_interval_seconds": 12,
+  "tether_pull": 6,
+  "close_threat_distance": 4
+}

@@ -1,0 +1,35 @@
+{
+  "bucket": "finisterrae:flint_bass_bucket",
+  "conditions": [
+    {
+      "type": "tide:dimension",
+      "dimensions": [
+        "minecraft:the_end"
+      ]
+    },
+    {
+      "type": "tide:fluid",
+      "fluid": "void"
+    },
+    {
+      "type": "tide:found_in",
+      "biomes": [
+        "minecraft:end_midlands"
+      ]
+    }
+  ],
+  "fish": "finisterrae:flint_bass",
+  "journal_profile": {
+    "description": "journal.description.finisterrae.flint_bass",
+    "group": "void",
+    "location": "journal.info.location.void"
+  },
+  "selection_weight": 35.0,
+  "size": {
+    "record_high_cm": 80,
+    "typical_high_cm": 60,
+    "typical_low_cm": 35
+  },
+  "speed": 1.1,
+  "strength": 0.6
+}

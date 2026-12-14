@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "finisterrae:starscale"
+    },
+    "title": {
+      "translate": "advancement.finisterrae.story.starscale"
+    },
+    "description": {
+      "translate": "advancement.finisterrae.story.starscale.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "x": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "finisterrae:starscale"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "finisterrae:story/pike",
+  "requirements": [
+    [
+      "x"
+    ]
+  ]
+}

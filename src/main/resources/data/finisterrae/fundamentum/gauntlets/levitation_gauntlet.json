@@ -1,0 +1,14 @@
+{
+  "item": "finisterrae:levitation_gauntlet",
+  "combo_length": 3,
+  "combo_window": 22,
+  "punch_rate": 2.6,
+  "dual_wield": false,
+  "finisher": {
+    "damage_multiplier": 1.85,
+    "effect": "minecraft:levitation",
+    "effect_duration": 40,
+    "effect_amplifier": 2,
+    "knockback": 0.85
+  }
+}

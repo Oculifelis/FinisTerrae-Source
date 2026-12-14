@@ -1,0 +1,17 @@
+{
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "finisterrae:item/nacre_discus_3d_b"
+  },
+  "perspectives": {
+    "fixed": {
+      "parent": "finisterrae:item/nacre_discus_model"
+    },
+    "ground": {
+      "parent": "finisterrae:item/nacre_discus_model"
+    },
+    "gui": {
+      "parent": "finisterrae:item/nacre_discus_model"
+    }
+  }
+}

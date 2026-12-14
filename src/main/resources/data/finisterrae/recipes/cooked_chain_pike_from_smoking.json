@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "finisterrae:chain_pike"
+  },
+  "result": "finisterrae:cooked_chain_pike",
+  "experience": 0.35,
+  "cookingtime": 100
+}
